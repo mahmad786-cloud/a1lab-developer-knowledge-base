@@ -2,33 +2,33 @@
 
 An automatically synchronized technical index of actionable programming solutions, code examples, and developer discussions published on **[A1Lab Developer Forum](https://forum.a1lab.tech)** (part of the **[A1Lab Ecosystem](https://a1lab.tech)**).
 
-[![Explore Forum](https://img.shields.io/badge/A1Lab_Forum-forum.a1lab.tech-04AA6D?style=flat-square)](https://forum.a1lab.tech) [![Courses & Tools](https://img.shields.io/badge/Main_Platform-a1lab.tech-111827?style=flat-square)](https://a1lab.tech) [![Indexed Guides](https://img.shields.io/badge/Indexed_Guides-358-0A66C2?style=flat-square)](https://forum.a1lab.tech)
+[![Explore Forum](https://img.shields.io/badge/A1Lab_Forum-forum.a1lab.tech-04AA6D?style=flat-square)](https://forum.a1lab.tech) [![Courses & Tools](https://img.shields.io/badge/Main_Platform-a1lab.tech-111827?style=flat-square)](https://a1lab.tech) [![Indexed Guides](https://img.shields.io/badge/Indexed_Guides-396-0A66C2?style=flat-square)](https://forum.a1lab.tech)
 
-> **Auto-Synced Every 6 Hours** | Last Updated: `2026-11-28 14:40 UTC` | Full runnable code & discussions: [https://forum.a1lab.tech](https://forum.a1lab.tech)
+> **Auto-Synced Every 6 Hours** | Last Updated: `2026-11-28 23:02 UTC` | Full runnable code & discussions: [https://forum.a1lab.tech](https://forum.a1lab.tech)
 
 ---
 
 ## 📌 Table of Contents
 
 - [🆕 Latest Published Technical Guides](#-latest-published-technical-guides)
-- [📂 AI & LLM (49)](#-ai-llm)
+- [📂 AI & LLM (55)](#-ai-llm)
 - [📂 JavaScript (179)](#-javascript)
-- [📂 Python (130)](#-python)
+- [📂 Python (162)](#-python)
 
 ---
 
 ## 🆕 Latest Published Technical Guides
 
-- **[How do you extract structured citations with exact character offsets from an LLM grounded response?](https://forum.a1lab.tech/post/365/extract-structured-citations-exact-character-offsets-llm-grounded-response)** — *AI & LLM* (`2026-11-28`)
-- **[What causes broken UTF-8 multibyte characters when slicing raw byte chunks in an SSE stream reader?](https://forum.a1lab.tech/post/364/causes-broken-utf-8-multibyte-characters-slicing-raw-byte-chunks-sse-stream-read)** — *AI & LLM* (`2026-11-28`)
-- **[How do you configure Azure OpenAI content filters and managed identity authentication in Python SDK?](https://forum.a1lab.tech/post/363/configure-azure-openai-content-filters-managed-identity-authentication-python-sd)** — *AI & LLM* (`2026-11-28`)
-- **[How do you stream Markdown tables and syntax-highlighted code blocks smoothly without layout shift in React?](https://forum.a1lab.tech/post/362/stream-markdown-tables-syntax-highlighted-code-blocks-smoothly-without-layout-sh)** — *AI & LLM* (`2026-11-28`)
-- **[How do you write unit tests for LLM API integrations using deterministic recorded HTTP fixtures (VCR/Polly)?](https://forum.a1lab.tech/post/361/write-unit-tests-llm-api-integrations-using-deterministic-recorded-http-fixtures)** — *AI & LLM* (`2026-11-28`)
-- **[Why does frequency_penalty vs presence_penalty behave differently when preventing repetitive loops in long text?](https://forum.a1lab.tech/post/360/frequency-penalty-vs-presence-penalty-behave-differently-preventing-repetitive-l)** — *AI & LLM* (`2026-11-28`)
-- **[How do you handle multi-turn image editing and visual grounding coordinates with multimodal LLM APIs?](https://forum.a1lab.tech/post/359/handle-multi-turn-image-editing-visual-grounding-coordinates-multimodal-llm-apis)** — *AI & LLM* (`2026-11-28`)
-- **[What is speculative decoding in LLM inference and how does a draft model speed up response generation?](https://forum.a1lab.tech/post/358/speculative-decoding-llm-inference-draft-model-speed-up-response-generation)** — *AI & LLM* (`2026-11-28`)
-- **[How do you deduplicate identical concurrent LLM API requests in flight using single flight caching in Go or Node.js?](https://forum.a1lab.tech/post/357/deduplicate-identical-concurrent-llm-api-requests-flight-using-single-flight-cac)** — *AI & LLM* (`2026-11-28`)
-- **[How do you convert OpenAPI 3.1 specifications directly into LLM function calling tool definitions automatically?](https://forum.a1lab.tech/post/356/convert-openapi-3-1-specifications-directly-llm-function-calling-tool-definition)** — *AI & LLM* (`2026-11-28`)
+- **[How do you verify whether PyTorch is actively using the GPU?](https://forum.a1lab.tech/post/403/verify-whether-pytorch-actively-using-gpu)** — *Python* (`2026-11-28`)
+- **[How do you write an inline conditional if-else expression inside a Python print() call?](https://forum.a1lab.tech/post/402/write-inline-conditional-if-else-expression-inside-python-print-call)** — *Python* (`2026-11-28`)
+- **[When and how should you use the assert statement in Python?](https://forum.a1lab.tech/post/401/should-use-assert-statement-python)** — *Python* (`2026-11-28`)
+- **[What are the best ways to interpolate variables inside a string in Python?](https://forum.a1lab.tech/post/400/best-ways-interpolate-variables-inside-string-python)** — *Python* (`2026-11-28`)
+- **[Why does open() fail to create a file if the directory or mode is wrong in Python?](https://forum.a1lab.tech/post/399/open-fail-create-file-if-directory-mode-wrong-python)** — *Python* (`2026-11-28`)
+- **[How do you get and change the current working directory in Python](https://forum.a1lab.tech/post/398/get-change-current-working-directory-python)** — *Python* (`2026-11-28`)
+- **[How do you customize how class instances print using __str__ in Python?](https://forum.a1lab.tech/post/397/customize-class-instances-print-using-str-python)** — *Python* (`2026-11-28`)
+- **[How do you convert a string like "True" or "False" into a Python boolean?](https://forum.a1lab.tech/post/396/convert-string-like-true-false-python-boolean)** — *Python* (`2026-11-28`)
+- **[How do you make a Python script wait for a keypress?](https://forum.a1lab.tech/post/395/make-python-script-wait-keypress)** — *Python* (`2026-11-28`)
+- **[How do you calculate Euclidean distance between two vectors using NumPy?](https://forum.a1lab.tech/post/394/calculate-euclidean-distance-between-two-vectors-using-numpy)** — *Python* (`2026-11-28`)
 
 ---
 
@@ -36,6 +36,18 @@ An automatically synchronized technical index of actionable programming solution
 
 Browse all discussions in **[AI & LLM on A1Lab Forum](https://forum.a1lab.tech/c/aillm)**:
 
+- **[How do you use BAML (Basically a Made-up Language) to write type-safe prompt functions with built-in tests?](https://forum.a1lab.tech/post/371/use-baml-basically-made-up-language-write-type-safe-prompt-functions-built-tests)** *(2026-11-28)*
+  > BAML (Boundary AI Markup Language) treats LLM prompts as typed functions inside .baml files (baml_src/), with a compiler that generates strongly typed client SDKs (for TypeScript, Python...
+- **[How do you measure semantic drift when upgrading from an older LLM snapshot to a newly released model version?](https://forum.a1lab.tech/post/370/measure-semantic-drift-upgrading-older-llm-snapshot-newly-released-model-version)** *(2026-11-28)*
+  > Upgrading from an older pinned snapshot (model_v1) to a newer snapshot (model_v2) can change tone, reasoning style, tool-calling habits, refusal sensitivity, or schema/domain nuance even...
+- **[How do you implement progressive summarization for infinite-length customer support chat threads?](https://forum.a1lab.tech/post/369/implement-progressive-summarization-infinite-length-customer-support-chat-thread)** *(2026-11-28)*
+  > In a long-running customer support thread, sending the entire raw message history on every turn increases token cost, exceeds context windows, and dilutes attention on recent actions.
+- **[Why does JSON Schema additional Properties: false fail when optional fields are omitted in strict mode?](https://forum.a1lab.tech/post/368/json-schema-additional-properties-false-fail-optional-fields-omitted-strict-mode)** *(2026-11-28)*
+  > In strict structured outputs (such as OpenAI strict JSON Schema mode), the schema compiler enforces a closed-object contract so the model cannot emit arbitrary or unexpected keys.
+- **[How do you use AWS Bedrock Converse API to standardize payloads across Claude, Llama, and Mistral models?](https://forum.a1lab.tech/post/367/use-aws-bedrock-converse-api-standardize-payloads-across-claude-llama-mistral-mo)** *(2026-11-28)*
+  > Using InvokeModel directly forces you to maintain separate request schemas and response parsers for each provider—for example, anthropic_version and content blocks for Claude, or distinct...
+- **[How do you build a zero-downtime API key rotation pool across multiple organization accounts for high throughput?](https://forum.a1lab.tech/post/366/build-zero-downtime-api-key-rotation-pool-across-multiple-organization-accounts)** *(2026-11-28)*
+  > A high-throughput API key pool distributes LLM requests across multiple organization accounts and API keys so you aggregate rate limits (RPM/TPM), isolate billing/quota faults, and rotate...
 - **[How do you extract structured citations with exact character offsets from an LLM grounded response?](https://forum.a1lab.tech/post/365/extract-structured-citations-exact-character-offsets-llm-grounded-response)** *(2026-11-28)*
   > In a grounded RAG or document-QA pipeline, asking an LLM to output raw character start/end indices directly is notoriously unreliable because models count tokens and characters poorly.
 - **[What causes broken UTF-8 multibyte characters when slicing raw byte chunks in an SSE stream reader?](https://forum.a1lab.tech/post/364/causes-broken-utf-8-multibyte-characters-slicing-raw-byte-chunks-sse-stream-read)** *(2026-11-28)*
@@ -502,6 +514,70 @@ Browse all discussions in **[JavaScript on A1Lab Forum](https://forum.a1lab.tech
 
 Browse all discussions in **[Python on A1Lab Forum](https://forum.a1lab.tech/c/python)**:
 
+- **[How do you verify whether PyTorch is actively using the GPU?](https://forum.a1lab.tech/post/403/verify-whether-pytorch-actively-using-gpu)** *(2026-11-28)*
+  > Check torch.cuda.is_available() to confirm PyTorch detects a CUDA-enabled GPU, verify that both your model parameters (next(model.parameters()).device) and input tensors (x.device) reside...
+- **[How do you write an inline conditional if-else expression inside a Python print() call?](https://forum.a1lab.tech/post/402/write-inline-conditional-if-else-expression-inside-python-print-call)** *(2026-11-28)*
+  > Use Python's ternary conditional expression (true_value if condition else false_value) directly inside print(...) or inside an f-string placeholder (print(f"{'Yes' if ok else 'No'}"))...
+- **[When and how should you use the assert statement in Python?](https://forum.a1lab.tech/post/401/should-use-assert-statement-python)** *(2026-11-28)*
+  > Use assert condition, "optional message" strictly as a development-time sanity check to catch internal programmer bugs and unreachable invariants (AssertionError)—never for validating user...
+- **[What are the best ways to interpolate variables inside a string in Python?](https://forum.a1lab.tech/post/400/best-ways-interpolate-variables-inside-string-python)** *(2026-11-28)*
+  > Use f-strings (f"Hello, {name}!") as the default way to interpolate variables in Python 3.6+—they are the fastest, cleanest, and support inline expressions and format specifiers—while...
+- **[Why does open() fail to create a file if the directory or mode is wrong in Python?](https://forum.a1lab.tech/post/399/open-fail-create-file-if-directory-mode-wrong-python)** *(2026-11-28)*
+  > Built-in open() delegates directly to the operating system's file-open syscall without creating missing parent directories (FileNotFoundError) or inventing files in read/exclusive modes—so...
+- **[How do you get and change the current working directory in Python](https://forum.a1lab.tech/post/398/get-change-current-working-directory-python)** *(2026-11-28)*
+  > Use Path.cwd() and os.chdir(target_path) (from Python's built-in pathlib and os modules) to inspect and change the process's current working directory—preferring a...
+- **[How do you customize how class instances print using __str__ in Python?](https://forum.a1lab.tech/post/397/customize-class-instances-print-using-str-python)** *(2026-11-28)*
+  > Define a def __str__(self) -> str: method on your class returning a clean, human-readable string representation—which Python automatically calls inside print(obj), str(obj), and f-strings...
+- **[How do you convert a string like "True" or "False" into a Python boolean?](https://forum.a1lab.tech/post/396/convert-string-like-true-false-python-boolean)** *(2026-11-28)*
+  > Normalize the string with .strip().lower() and match against an explicit lookup set or dictionary (such as val.strip().lower() == "true" or a strict mapping like {"true": True, "false"...
+- **[How do you make a Python script wait for a keypress?](https://forum.a1lab.tech/post/395/make-python-script-wait-keypress)** *(2026-11-28)*
+  > Use built-in input("Press Enter to continue...") when waiting for the Enter key portably across all operating systems, or use msvcrt.getch() on Windows and termios + tty on Linux/macOS...
+- **[How do you calculate Euclidean distance between two vectors using NumPy?](https://forum.a1lab.tech/post/394/calculate-euclidean-distance-between-two-vectors-using-numpy)** *(2026-11-28)*
+  > Use np.linalg.norm(a - b) (or np.linalg.norm(A - B, axis=1) for row-wise batch distances across 2D arrays)—which delegates directly to optimized BLAS routines to compute $\sqrt{\sum_i (a_i...
+- **[How do you safely convert a string representation of a dictionary into a Python dict?](https://forum.a1lab.tech/post/393/safely-convert-string-representation-dictionary-python-dict)** *(2026-11-28)*
+  > Use json.loads(text) when the string is valid JSON (double-quoted keys/strings, true/false/null), or ast.literal_eval(text) when the string is formatted as a Python literal ({'key': True...
+- **[How do you generate a random alphanumeric string with uppercase letters and digits in Python?](https://forum.a1lab.tech/post/392/generate-random-alphanumeric-string-uppercase-letters-digits-python)** *(2026-11-28)*
+  > Use "".join(secrets.choice(string.ascii_uppercase + string.digits) for _ in range(length)) from Python's built-in secrets and string modules for cryptographically secure IDs, tokens, or...
+- **[What do *args and **kwargs do in Python function definitions?](https://forum.a1lab.tech/post/391/args-kwargs-python-function-definitions)** *(2026-11-28)*
+  > In a Python function definition, *args collects any extra positional arguments into a tuple, while **kwargs collects any extra keyword arguments into a dict—enabling functions, wrappers...
+- **[How do you solve "UnicodeDecodeError: 'utf-8' codec can't decode byte 0xff"?](https://forum.a1lab.tech/post/390/solve-unicodedecodeerror-utf-8-codec-t-decode-byte-0xff)** *(2026-11-28)*
+  > Open the file with the true source encoding instead of UTF-8—most commonly encoding="utf-16" (or encoding="utf-8-sig" for UTF-8 with BOM) when byte 0xff appears at position 0 (a UTF-16LE...
+- **[Should you write "if x is not None" or "if not x is None" in Python?](https://forum.a1lab.tech/post/389/should-write-if-x-not-none-if-not-x-none-python)** *(2026-11-28)*
+  > print(f"Token length: {len(user_token)}") # Output: Token length: 10
+- **[How do you add and customize a legend in a Matplotlib plot?](https://forum.a1lab.tech/post/388/add-customize-legend-matplotlib-plot)** *(2026-11-28)*
+  > Pass label="..." to each plotting call (ax.plot(..., label="Train")) and call ax.legend() (or plt.legend()), customizing its placement, columns, frame, and typography with arguments such as...
+- **[How do you fix "ValueError: If using all scalar values, you must pass an index" in Pandas?](https://forum.a1lab.tech/post/387/fix-valueerror-if-using-all-scalar-values-must-pass-index-pandas)** *(2026-11-28)*
+  > Pass an explicit index=[0] (or any sequence of row labels) to pd.DataFrame(data, index=[0]), wrap your scalar dictionary inside a single-element list pd.DataFrame([data]), or wrap each...
+- **[How do you parse XML in Python and extract specific node attributes?](https://forum.a1lab.tech/post/386/parse-xml-python-extract-specific-node-attributes)** *(2026-11-28)*
+  > Use Python's built-in xml.etree.ElementTree module (ET.parse("file.xml") or ET.fromstring(xml_text)), locate target elements via .find(), .findall(), or .iter(), and read attributes using...
+- **[How do you fix "ImportError: No module named PIL" when using Pillow in Python?](https://forum.a1lab.tech/post/385/fix-importerror-no-module-named-pil-using-pillow-python)** *(2026-11-28)*
+  > Install or reinstall the maintained pillow package into the exact Python interpreter running your script via python -m pip install --upgrade pillow (never pip install PIL), while keeping...
+- **[Why does Python raise "TypeError: method() takes 1 positional argument but 2 were given"?](https://forum.a1lab.tech/post/384/python-raise-typeerror-method-takes-1-positional-argument-but-2-given)** *(2026-11-28)*
+  > Python raises TypeError: method() takes 1 positional argument but 2 were given when you call a method on a class instance (obj.method(arg)) whose definition is missing self as its first...
+- **[How do you get the absolute path of a file in Python?](https://forum.a1lab.tech/post/383/get-absolute-path-file-python)** *(2026-11-28)*
+  > Use Path(filename).resolve() from Python's built-in pathlib module (or os.path.abspath(filename) / os.path.realpath(filename) for string paths) to convert a relative file path into a...
+- **[How do you read and parse a YAML file in Python?](https://forum.a1lab.tech/post/382/read-parse-yaml-file-python)** *(2026-11-28)*
+  > Install PyYAML (pip install pyyaml), open the file with UTF-8 encoding (open("config.yaml", "r", encoding="utf-8")), and call yaml.safe_load(f)—which safely parses YAML mappings, sequences...
+- **[How do you dynamically import a Python module from its full file path?](https://forum.a1lab.tech/post/381/dynamically-import-python-module-its-full-file-path)** *(2026-11-28)*
+  > Use importlib.util.spec_from_file_location(module_name, file_path) paired with importlib.util.module_from_spec(spec) and spec.loader.exec_module(module)—which loads any .py file directly...
+- **[Why doesn't Python support ++ and -- increment or decrement operators?](https://forum.a1lab.tech/post/380/doesn-t-python-support-increment-decrement-operators)** *(2026-11-28)*
+  > Python intentionally omits ++ and -- because integers (int) are immutable objects rather than mutable memory slots, because ++x and --x already parse cleanly as valid double unary sign...
+- **[What is the best convention for creating constants in Python?](https://forum.a1lab.tech/post/379/best-convention-creating-constants-python)** *(2026-11-28)*
+  > Declare module-level constants in UPPER_SNAKE_CASE with typing.Final annotations (e.g., MAX_RETRIES: Final[int] = 3) for static type-checker enforcement, or group related constants into an...
+- **[How do you capture and read the error message from a caught Python exception?](https://forum.a1lab.tech/post/378/capture-read-error-message-caught-python-exception)** *(2026-11-28)*
+  > Bind the caught exception to a variable using except ExceptionType as err: and convert it to a string with str(err) (or f"{type(err).__name__}: {err}" to include the exception class...
+- **[How do you check if a Python object has a specific attribute or method?](https://forum.a1lab.tech/post/377/check-if-python-object-has-specific-attribute-method)** *(2026-11-28)*
+  > Use hasattr(obj, "attr_name") to check whether an attribute or method exists on an object, and pair it with callable(getattr(obj, "method_name", None)) when you specifically need to verify...
+- **[How do you initialize an empty NumPy array and append elements to it?](https://forum.a1lab.tech/post/376/initialize-empty-numpy-array-append-elements)** *(2026-11-28)*
+  > Collect elements in a standard Python list first and convert once via np.array(items) (the fastest $O(n)$ approach), or initialize an empty 1D/2D NumPy array with np.empty(0, dtype=...) /...
+- **[How do you catch multiple exception types in a single except block in Python?](https://forum.a1lab.tech/post/375/catch-multiple-exception-types-single-except-block-python)** *(2026-11-28)*
+  > Group the exception classes into a parenthesized tuple after except—writing except (ValueError, KeyError, TypeError) as err:—so Python catches any of the listed exceptions in one handler...
+- **[How do you import a Python module from a parent directory?](https://forum.a1lab.tech/post/374/import-python-module-parent-directory)** *(2026-11-28)*
+  > Structure your project as a package and run your entry point from the project root via python -m package.subpackage.script so you can use standard top-level imports (from shared_utils...
+- **[How do you extract the file extension from a filename in Python?](https://forum.a1lab.tech/post/373/extract-file-extension-filename-python)** *(2026-11-28)*
+  > Use Path(filename).suffix from Python's built-in pathlib module (or os.path.splitext(filename)[1]) to extract the final extension including its leading dot (e.g., ".csv"), or use...
+- **[How do you check if any NaN values exist in a Pandas DataFrame?](https://forum.a1lab.tech/post/372/check-if-any-nan-values-exist-pandas-dataframe)** *(2026-11-28)*
+  > Call df.isna().any().any() (or bool(df.isna().values.any())) to get a single fast True/False boolean indicating whether at least one NaN, None, or pd.NA exists anywhere in the DataFrame—or...
 - **[How do you get the class name of an object instance in Python?](https://forum.a1lab.tech/post/333/get-class-name-object-instance-python)** *(2026-11-28)*
   > Access type(obj).__name__ (or obj.__class__.__name__) to retrieve the short class name as a string (e.g., "DataFrame"), or combine f"{type(obj).__module__}.{type(obj).__qualname__}" when...
 - **[How do you print an entire Pandas DataFrame or Series without truncation?](https://forum.a1lab.tech/post/332/print-entire-pandas-dataframe-series-without-truncation)** *(2026-11-28)*
