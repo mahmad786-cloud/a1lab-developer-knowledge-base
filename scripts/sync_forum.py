@@ -18,7 +18,7 @@ LINKS_PER_SHARD = 500
 DIGEST_BATCH_SIZE = 10
 
 DEVTO_API_URL = "https://" + "dev.to/api/articles"
-HASHNODE_API_URL = "https://" + "gql.hashnode.com"
+HASHNODE_API_URL = "https://" + "gql.hashnode.com/"
 
 DEVTO_API_KEY = os.environ.get("DEVTO_API_KEY", "").strip()
 HASHNODE_TOKEN = os.environ.get("HASHNODE_TOKEN", "").strip()
@@ -320,6 +320,7 @@ def publish_to_hashnode(title: str, markdown_body: str, canonical_url: str) -> b
         "Content-Type": "application/json",
         "Accept": "application/json",
         "Authorization": HASHNODE_TOKEN,
+        "User-Agent": "A1Lab-Syndication-Client/1.0",
     }
 
     try:
@@ -329,7 +330,7 @@ def publish_to_hashnode(title: str, markdown_body: str, canonical_url: str) -> b
             headers=headers,
             timeout=25,
         )
-        print(f"Hashnode HTTP {resp.status_code} | Content-Type: {resp.headers.get('Content-Type')}")
+        print(f"Hashnode HTTP {resp.status_code} | Final URL: {resp.url} | Content-Type: {resp.headers.get('Content-Type')}")
         if not resp.text.strip():
             print("Hashnode returned empty body.")
             return False
