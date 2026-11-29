@@ -43,11 +43,22 @@
     18,
     19,
     20,
-    21
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
   ],
-  "telegraph_issue": 2,
+  "telegraph_issue": 3,
   "telegraph_pages": [
     "https://telegra.ph/A1Lab-Engineering-Digest-1-10-New-Developer-Solutions-Nov-29-2026-11-29",
-    "https://telegra.ph/A1Lab-Engineering-Digest-2-10-New-Developer-Solutions-Nov-29-2026-11-29"
+    "https://telegra.ph/A1Lab-Engineering-Digest-2-10-New-Developer-Solutions-Nov-29-2026-11-29",
+    "https://telegra.ph/A1Lab-Engineering-Digest-3-10-New-Developer-Solutions-Nov-29-2026-11-29"
   ]
 }

@@ -6,246 +6,246 @@
     <atom:link href="https://raw.githubusercontent.com/mahmad786-cloud/a1lab-developer-knowledge-base/main/feed.xml" rel="self" type="application/rss+xml" />
     <description>Curated programming solutions, debugging guides, and system design discussions from A1Lab Developer Forum.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 14:41:10 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 23:25:47 +0000</lastBuildDate>
     <item>
-      <title>How do you validate that an LLM summary contains zero unsupported claims against the provided source text?</title>
-      <link>https://forum.a1lab.tech/post/631/validate-llm-summary-contains-zero-unsupported-claims-against-provided-source-te</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/631/validate-llm-summary-contains-zero-unsupported-claims-against-provided-source-te</guid>
-      <category>AI &amp; LLM</category>
-      <pubDate>Sun, 29 Nov 2026 14:28:57 +0000</pubDate>
-      <description><![CDATA[<p>An LLM summary can add facts, numbers, or names that do not appear in the source text.</p><p><strong>Category:</strong> AI &amp; LLM</p><p><a href="https://forum.a1lab.tech/post/631/validate-llm-summary-contains-zero-unsupported-claims-against-provided-source-te">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you fix &quot;&quot;TypeError: &#x27;NoneType&#x27; object is not iterable&quot;&quot; in Python?</title>
+      <link>https://forum.a1lab.tech/post/731/fix-typeerror-nonetype-object-not-iterable-python</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/731/fix-typeerror-nonetype-object-not-iterable-python</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 17:51:51 +0000</pubDate>
+      <description><![CDATA[<p>Inspect the variable or function call on the failing line that unexpectedly evaluated to None—most commonly from assigning the result of an in-place mutating method (list.sort(), list.append(), dict.update())...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/731/fix-typeerror-nonetype-object-not-iterable-python">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you implement a semantic cache in Redis that returns cached LLM answers for paraphrased user queries?</title>
-      <link>https://forum.a1lab.tech/post/630/implement-semantic-cache-redis-returns-cached-llm-answers-paraphrased-user-queri</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/630/implement-semantic-cache-redis-returns-cached-llm-answers-paraphrased-user-queri</guid>
-      <category>AI &amp; LLM</category>
-      <pubDate>Sun, 29 Nov 2026 14:28:06 +0000</pubDate>
-      <description><![CDATA[<p>A semantic cache stores past LLM responses alongside their vector embeddings so paraphrased queries can reuse an existing answer.</p><p><strong>Category:</strong> AI &amp; LLM</p><p><a href="https://forum.a1lab.tech/post/630/implement-semantic-cache-redis-returns-cached-llm-answers-paraphrased-user-queri">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you calculate the time difference between two Python datetime objects?</title>
+      <link>https://forum.a1lab.tech/post/730/calculate-time-difference-between-two-python-datetime-objects</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/730/calculate-time-difference-between-two-python-datetime-objects</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 17:50:23 +0000</pubDate>
+      <description><![CDATA[<p>Subtract one datetime object from another—delta = end_dt - start_dt—to obtain a datetime.timedelta object, then call delta.total_seconds() for the exact elapsed duration in seconds (or divide by 60, 3600, or...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/730/calculate-time-difference-between-two-python-datetime-objects">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>What causes quadratic attention slowdown at 128k context length and how do Flash Attention and ring attention solve it?</title>
-      <link>https://forum.a1lab.tech/post/629/causes-quadratic-attention-slowdown-128k-context-length-flash-attention-ring-att</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/629/causes-quadratic-attention-slowdown-128k-context-length-flash-attention-ring-att</guid>
-      <category>AI &amp; LLM</category>
-      <pubDate>Sun, 29 Nov 2026 14:27:11 +0000</pubDate>
-      <description><![CDATA[<p>Standard self-attention compares every token with every other token, which takes $O(N^2)$ compute and memory for $N$ tokens.</p><p><strong>Category:</strong> AI &amp; LLM</p><p><a href="https://forum.a1lab.tech/post/629/causes-quadratic-attention-slowdown-128k-context-length-flash-attention-ring-att">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you fix &quot;&quot;SyntaxError: Missing parentheses in call to &#x27;print&#x27;&quot;&quot; in Python 3?</title>
+      <link>https://forum.a1lab.tech/post/729/fix-syntaxerror-missing-parentheses-call-print-python-3</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/729/fix-syntaxerror-missing-parentheses-call-print-python-3</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 17:49:06 +0000</pubDate>
+      <description><![CDATA[<p>Wrap the arguments of every print statement in parentheses—changing Python 2&#x27;s print &quot;Hello&quot; syntax to Python 3&#x27;s function call print(&quot;Hello&quot;)—because print became a built-in function in Python 3.0+, or...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/729/fix-syntaxerror-missing-parentheses-call-print-python-3">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you use WebRTC instead of WebSockets for low-latency browser-to-LLM voice conversations?</title>
-      <link>https://forum.a1lab.tech/post/628/use-webrtc-instead-websockets-low-latency-browser-llm-voice-conversations</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/628/use-webrtc-instead-websockets-low-latency-browser-llm-voice-conversations</guid>
-      <category>AI &amp; LLM</category>
-      <pubDate>Sun, 29 Nov 2026 14:25:50 +0000</pubDate>
-      <description><![CDATA[<p>WebRTC uses UDP media transport with built-in jitter buffers, packet-loss recovery, and acoustic echo cancellation.</p><p><strong>Category:</strong> AI &amp; LLM</p><p><a href="https://forum.a1lab.tech/post/628/use-webrtc-instead-websockets-low-latency-browser-llm-voice-conversations">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you print all column names of a wide Pandas DataFrame?</title>
+      <link>https://forum.a1lab.tech/post/728/print-all-column-names-wide-pandas-dataframe</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/728/print-all-column-names-wide-pandas-dataframe</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 17:48:04 +0000</pubDate>
+      <description><![CDATA[<p>Convert df.columns to a standard Python list via list(df.columns) (or df.columns.tolist()) to print every column name without ...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/728/print-all-column-names-wide-pandas-dataframe">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you handle timezone-aware date reasoning in LLM prompts by injecting structured temporal context?</title>
-      <link>https://forum.a1lab.tech/post/627/handle-timezone-aware-date-reasoning-llm-prompts-injecting-structured-temporal-c</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/627/handle-timezone-aware-date-reasoning-llm-prompts-injecting-structured-temporal-c</guid>
-      <category>AI &amp; LLM</category>
-      <pubDate>Sun, 29 Nov 2026 14:24:15 +0000</pubDate>
-      <description><![CDATA[<p>LLMs do not know the current clock or user timezone unless you inject them into the prompt.</p><p><strong>Category:</strong> AI &amp; LLM</p><p><a href="https://forum.a1lab.tech/post/627/handle-timezone-aware-date-reasoning-llm-prompts-injecting-structured-temporal-c">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you normalize numeric columns in a Pandas DataFrame?</title>
+      <link>https://forum.a1lab.tech/post/727/normalize-numeric-columns-pandas-dataframe</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/727/normalize-numeric-columns-pandas-dataframe</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 17:44:04 +0000</pubDate>
+      <description><![CDATA[<p>Select the numeric columns via num_cols = df.select_dtypes(include=&quot;number&quot;).columns and apply vectorized arithmetic directly—using (df[num_cols] - df[num_cols].min()) / (df[num_cols].max() -...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/727/normalize-numeric-columns-pandas-dataframe">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you reset all form fields using jQuery?</title>
-      <link>https://forum.a1lab.tech/post/626/reset-all-form-fields-using-jquery</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/626/reset-all-form-fields-using-jquery</guid>
-      <category>JavaScript</category>
-      <pubDate>Sun, 29 Nov 2026 14:22:55 +0000</pubDate>
-      <description><![CDATA[<p>To reset all form fields using jQuery, call the native HTMLFormElement.prototype.reset() method on the underlying DOM element inside the matched jQuery collection (such as $form[0].reset() or $form.each((_...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/626/reset-all-form-fields-using-jquery">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you get or rename the index name of a Pandas DataFrame?</title>
+      <link>https://forum.a1lab.tech/post/726/get-rename-index-name-pandas-dataframe</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/726/get-rename-index-name-pandas-dataframe</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 17:43:18 +0000</pubDate>
+      <description><![CDATA[<p>Inspect df.index.name (or df.index.names for a MultiIndex) to read the current index label, and call df = df.rename_axis(&quot;new_name&quot;) (or assign df.index.name = &quot;new_name&quot; directly) to rename it—preferring...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/726/get-rename-index-name-pandas-dataframe">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you fix &quot;Invariant Violation: Element type is invalid: expected a string or class/function&quot; in React?</title>
-      <link>https://forum.a1lab.tech/post/625/fix-invariant-violation-element-type-invalid-expected-string-class-function-reac</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/625/fix-invariant-violation-element-type-invalid-expected-string-class-function-reac</guid>
-      <category>JavaScript</category>
-      <pubDate>Sun, 29 Nov 2026 14:22:10 +0000</pubDate>
-      <description><![CDATA[<p>To fix Invariant Violation: Element type is invalid: expected a string or class/function (or in modern React, Element type is invalid: expected a string (for built-in components) or a class/function (for...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/625/fix-invariant-violation-element-type-invalid-expected-string-class-function-reac">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you fix &quot;&quot;ImportError: No module named setuptools&quot;&quot; in Python 3?</title>
+      <link>https://forum.a1lab.tech/post/725/fix-importerror-no-module-named-setuptools-python-3</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/725/fix-importerror-no-module-named-setuptools-python-3</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 17:42:35 +0000</pubDate>
+      <description><![CDATA[<p>Install or upgrade setuptools inside the exact Python interpreter or virtual environment running your command via python -m pip install --upgrade setuptools (or recreate your virtual environment if pip itself...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/725/fix-importerror-no-module-named-setuptools-python-3">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you generate deterministic SVG charts and Mermaid diagrams from database metrics using schema validation?</title>
-      <link>https://forum.a1lab.tech/post/624/generate-deterministic-svg-charts-mermaid-diagrams-database-metrics-using-schema</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/624/generate-deterministic-svg-charts-mermaid-diagrams-database-metrics-using-schema</guid>
-      <category>AI &amp; LLM</category>
-      <pubDate>Sun, 29 Nov 2026 14:21:24 +0000</pubDate>
-      <description><![CDATA[<p>To generate reliable SVG charts and Mermaid diagrams from database metrics, validate the raw database rows and chart/diagram specs with a strict schema first.</p><p><strong>Category:</strong> AI &amp; LLM</p><p><a href="https://forum.a1lab.tech/post/624/generate-deterministic-svg-charts-mermaid-diagrams-database-metrics-using-schema">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you fix &quot;&quot;ImportError: No module named Crypto.Cipher&quot;&quot; using PyCryptodome?</title>
+      <link>https://forum.a1lab.tech/post/724/fix-importerror-no-module-named-crypto-cipher-using-pycryptodome</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/724/fix-importerror-no-module-named-crypto-cipher-using-pycryptodome</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 17:41:50 +0000</pubDate>
+      <description><![CDATA[<p>Uninstall the unmaintained pycrypto and any conflicting crypto packages (python -m pip uninstall -y pycrypto crypto pycryptodome) and install pycryptodome (python -m pip install pycryptodome)—because...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/724/fix-importerror-no-module-named-crypto-cipher-using-pycryptodome">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>Why does OpenRouter return different provider routing latencies and how do you pin specific quantizations?</title>
-      <link>https://forum.a1lab.tech/post/623/openrouter-return-different-provider-routing-latencies-pin-specific-quantization</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/623/openrouter-return-different-provider-routing-latencies-pin-specific-quantization</guid>
-      <category>AI &amp; LLM</category>
-      <pubDate>Sun, 29 Nov 2026 14:20:27 +0000</pubDate>
-      <description><![CDATA[<p>OpenRouter routes a single model slug across multiple backend providers, and each provider runs different hardware, load levels, and weight precisions.</p><p><strong>Category:</strong> AI &amp; LLM</p><p><a href="https://forum.a1lab.tech/post/623/openrouter-return-different-provider-routing-latencies-pin-specific-quantization">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you get the size of a file in bytes using Python?</title>
+      <link>https://forum.a1lab.tech/post/723/get-size-file-bytes-using-python</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/723/get-size-file-bytes-using-python</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 17:41:04 +0000</pubDate>
+      <description><![CDATA[<p>Call Path(&quot;file.bin&quot;).stat().st_size from the built-in pathlib module (or os.path.getsize(&quot;file.bin&quot;)) to retrieve the exact file size in bytes as an int in $O(1)$ time via a single OS stat() syscall—without...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/723/get-size-file-bytes-using-python">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>What is JavaScript&#x27;s equivalent to PHP&#x27;s isset() function?</title>
-      <link>https://forum.a1lab.tech/post/622/javascript-s-equivalent-php-s-isset-function</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/622/javascript-s-equivalent-php-s-isset-function</guid>
-      <category>JavaScript</category>
-      <pubDate>Sun, 29 Nov 2026 14:20:26 +0000</pubDate>
-      <description><![CDATA[<p>JavaScript has no single built-in isset() function like PHP, so the closest equivalent depends on what you are checking: value !== undefined &amp;&amp; value !== null (often written concisely with nullish coalescing...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/622/javascript-s-equivalent-php-s-isset-function">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you merge or join two Pandas DataFrames on multiple columns?&quot;</title>
+      <link>https://forum.a1lab.tech/post/722/merge-join-two-pandas-dataframes-multiple-columns</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/722/merge-join-two-pandas-dataframes-multiple-columns</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 17:40:14 +0000</pubDate>
+      <description><![CDATA[<p>Call pd.merge(left_df, right_df, on=[&quot;col_a&quot;, &quot;col_b&quot;], how=&quot;inner&quot;) (or pass left_on=[...] and right_on=[...] when the key columns have different names in each DataFrame) to combine two DataFrames using a...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/722/merge-join-two-pandas-dataframes-multiple-columns">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you handle server redirects after a jQuery AJAX request?</title>
-      <link>https://forum.a1lab.tech/post/621/handle-server-redirects-after-jquery-ajax-request</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/621/handle-server-redirects-after-jquery-ajax-request</guid>
-      <category>JavaScript</category>
-      <pubDate>Sun, 29 Nov 2026 14:19:35 +0000</pubDate>
-      <description><![CDATA[<p>To handle server redirects after a jQuery AJAX request ($.ajax() / $.get() / $.post()), understand first that browser XMLHttpRequest / fetch automatically follows 301 / 302 / 307 / 308 HTTP redirects to the...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/621/handle-server-redirects-after-jquery-ajax-request">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you clear the Python interactive interpreter console screen?</title>
+      <link>https://forum.a1lab.tech/post/721/clear-python-interactive-interpreter-console-screen</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/721/clear-python-interactive-interpreter-console-screen</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 17:39:08 +0000</pubDate>
+      <description><![CDATA[<p>Press Ctrl + L in most modern terminals and Python 3.13+&#x27;s interactive shell (PyREPL) to clear the viewport without invoking a subprocess, or run os.system(&quot;cls&quot; if os.name == &quot;nt&quot; else &quot;clear&quot;) (wrapped in a...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/721/clear-python-interactive-interpreter-console-screen">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you stream both tool execution status updates and final text tokens over a single SSE connection?</title>
-      <link>https://forum.a1lab.tech/post/620/stream-both-tool-execution-status-updates-final-text-tokens-over-single-sse-conn</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/620/stream-both-tool-execution-status-updates-final-text-tokens-over-single-sse-conn</guid>
-      <category>AI &amp; LLM</category>
-      <pubDate>Sun, 29 Nov 2026 14:19:32 +0000</pubDate>
-      <description><![CDATA[<p>You can send both tool status updates and final text tokens over one Server-Sent Events (SSE) stream by using typed JSON events.</p><p><strong>Category:</strong> AI &amp; LLM</p><p><a href="https://forum.a1lab.tech/post/620/stream-both-tool-execution-status-updates-final-text-tokens-over-single-sse-conn">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you manage pip across multiple installed Python versions on the same machine?&quot;</title>
+      <link>https://forum.a1lab.tech/post/720/manage-pip-across-multiple-installed-python-versions-same-machine</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/720/manage-pip-across-multiple-installed-python-versions-same-machine</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 17:38:18 +0000</pubDate>
+      <description><![CDATA[<p>Always invoke pip as a module bound to the specific Python interpreter you intend to target—for example, python3.12 -m pip install &lt;pkg&gt; on Linux/macOS or py -3.12 -m pip install &lt;pkg&gt; on Windows—and isolate...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/720/manage-pip-across-multiple-installed-python-versions-same-machine">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you fix &quot;TypeError: Converting circular structure to JSON&quot; in JavaScript?</title>
-      <link>https://forum.a1lab.tech/post/619/fix-typeerror-converting-circular-structure-json-javascript</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/619/fix-typeerror-converting-circular-structure-json-javascript</guid>
-      <category>JavaScript</category>
-      <pubDate>Sun, 29 Nov 2026 14:18:37 +0000</pubDate>
-      <description><![CDATA[<p>To fix TypeError: Converting circular structure to JSON in JavaScript, break or exclude circular object references (such as an object referencing itself, a parent/child DOM node pair, or a Map/Set with...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/619/fix-typeerror-converting-circular-structure-json-javascript">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you safely uninstall legacy Python 2.7 on macOS?</title>
+      <link>https://forum.a1lab.tech/post/719/safely-uninstall-legacy-python-2-7-macos</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/719/safely-uninstall-legacy-python-2-7-macos</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 17:37:03 +0000</pubDate>
+      <description><![CDATA[<p>Remove the third-party Python 2.7 framework directory (/Library/Frameworks/Python.framework/Versions/2.7), its /Applications/Python 2.7 folder, and any broken symbolic links inside /usr/local/bin pointing to...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/719/safely-uninstall-legacy-python-2-7-macos">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you remove an inline CSS style previously applied with jQuery .css()?</title>
-      <link>https://forum.a1lab.tech/post/618/remove-inline-css-style-previously-applied-jquery-css</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/618/remove-inline-css-style-previously-applied-jquery-css</guid>
-      <category>JavaScript</category>
-      <pubDate>Sun, 29 Nov 2026 14:17:51 +0000</pubDate>
-      <description><![CDATA[<p>To remove an inline CSS style previously applied with jQuery .css(), pass an empty string (&quot;&quot;) (or null) as the property value—such as $el.css(&quot;color&quot;, &quot;&quot;) or $el.css(&quot;background-color&quot;, &quot;&quot;)—which instructs...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/618/remove-inline-css-style-previously-applied-jquery-css">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you reset the index of a Pandas DataFrame cleanly?</title>
+      <link>https://forum.a1lab.tech/post/718/reset-index-pandas-dataframe-cleanly</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/718/reset-index-pandas-dataframe-cleanly</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 17:35:22 +0000</pubDate>
+      <description><![CDATA[<p>Call df = df.reset_index(drop=True) after filtering, sorting, dropping rows, or concatenating DataFrames to discard the old fragmented index and replace it with a clean, sequential 0, 1, 2, ...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/718/reset-index-pandas-dataframe-cleanly">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you disable and re-enable an HTML button in JavaScript?</title>
-      <link>https://forum.a1lab.tech/post/617/disable-re-enable-html-button-javascript</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/617/disable-re-enable-html-button-javascript</guid>
-      <category>JavaScript</category>
-      <pubDate>Sun, 29 Nov 2026 14:17:09 +0000</pubDate>
-      <description><![CDATA[<p>To disable and re-enable an HTML &lt;button&gt; (or form control) in JavaScript, set its boolean disabled property (button.disabled = true to disable and button.disabled = false to re-enable)—and for accessibility...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/617/disable-re-enable-html-button-javascript">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you normalize a NumPy vector or array to a unit vector?</title>
+      <link>https://forum.a1lab.tech/post/717/normalize-numpy-vector-array-unit-vector</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/717/normalize-numpy-vector-array-unit-vector</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 17:34:28 +0000</pubDate>
+      <description><![CDATA[<p>Divide the array by its Euclidean ($L_2$) norm computed via np.linalg.norm(v)—for example, unit_v = v / np.linalg.norm(v) for a 1D vector or unit_rows = X / np.linalg.norm(X, axis=1, keepdims=True) for...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/717/normalize-numpy-vector-array-unit-vector">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you pick a random element from a JavaScript array?</title>
-      <link>https://forum.a1lab.tech/post/616/pick-random-element-javascript-array</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/616/pick-random-element-javascript-array</guid>
-      <category>JavaScript</category>
-      <pubDate>Sun, 29 Nov 2026 14:16:21 +0000</pubDate>
-      <description><![CDATA[<p>To pick a random element from a JavaScript array, compute a uniformly distributed random index between 0 and array.length - 1 using **Math.floor(Math.random() * array.length) for standard UI/simulation...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/616/pick-random-element-javascript-array">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you calculate the exact number of days between two dates in Python?</title>
+      <link>https://forum.a1lab.tech/post/716/calculate-exact-number-days-between-two-dates-python</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/716/calculate-exact-number-days-between-two-dates-python</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 17:33:27 +0000</pubDate>
+      <description><![CDATA[<p>Subtract one datetime.date (or datetime.datetime) object from another—(end_date - start_date).days—to get a datetime.timedelta object and access its .days integer attribute (or parse ISO strings with...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/716/calculate-exact-number-days-between-two-dates-python">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>Why does an onchange handler on radio buttons only fire for the newly selected option?</title>
-      <link>https://forum.a1lab.tech/post/615/onchange-handler-radio-buttons-only-fire-newly-selected-option</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/615/onchange-handler-radio-buttons-only-fire-newly-selected-option</guid>
-      <category>JavaScript</category>
-      <pubDate>Sun, 29 Nov 2026 14:15:36 +0000</pubDate>
-      <description><![CDATA[<p>An onchange handler on a group of radio buttons (&lt;input type=&quot;radio&quot; name=&quot;...&quot;&gt;) fires only for the newly selected (checked) radio button—and not for the previously selected radio button that became...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/615/onchange-handler-radio-buttons-only-fire-newly-selected-option">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you delete all files and subfolders inside a directory without deleting the folder itself?</title>
+      <link>https://forum.a1lab.tech/post/715/delete-all-files-subfolders-inside-directory-without-deleting-folder-itself</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/715/delete-all-files-subfolders-inside-directory-without-deleting-folder-itself</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 17:31:28 +0000</pubDate>
+      <description><![CDATA[<p>Iterate over pathlib.Path(target_dir).iterdir() and call shutil.rmtree(item) on subdirectories while calling item.unlink() on files and symlinks—which cleanly empties the folder in-place while preserving the...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/715/delete-all-files-subfolders-inside-directory-without-deleting-folder-itself">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you configure X-Frame-Options or CSP frame-ancestors for iframes?</title>
-      <link>https://forum.a1lab.tech/post/614/configure-x-frame-options-csp-frame-ancestors-iframes</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/614/configure-x-frame-options-csp-frame-ancestors-iframes</guid>
-      <category>JavaScript</category>
-      <pubDate>Sun, 29 Nov 2026 14:14:55 +0000</pubDate>
-      <description><![CDATA[<p>To control whether external or same-origin pages can embed your site inside an &lt;iframe&gt; (protecting against clickjacking), configure HTTP response headers on your web server, reverse proxy (Nginx, Apache...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/614/configure-x-frame-options-csp-frame-ancestors-iframes">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you fix &quot;&#x27;conda&#x27; is not recognized as an internal or external command&quot; on Windows?</title>
+      <link>https://forum.a1lab.tech/post/714/fix-conda-not-recognized-internal-external-command-windows</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/714/fix-conda-not-recognized-internal-external-command-windows</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 17:28:39 +0000</pubDate>
+      <description><![CDATA[<p>Initialize Conda for your Windows shell by launching Anaconda Prompt from the Start Menu and running conda init (e.g., conda init powershell or conda init cmd.exe), or add your Anaconda/Miniconda installation...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/714/fix-conda-not-recognized-internal-external-command-windows">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you subtract days from a JavaScript Date object cleanly?</title>
-      <link>https://forum.a1lab.tech/post/613/subtract-days-javascript-date-object-cleanly</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/613/subtract-days-javascript-date-object-cleanly</guid>
-      <category>JavaScript</category>
-      <pubDate>Sun, 29 Nov 2026 14:14:10 +0000</pubDate>
-      <description><![CDATA[<p>To subtract days from a JavaScript Date object cleanly without mutating the original instance in place, clone the Date first (new Date(date.getTime())) and adjust the calendar day using setDate(date.getDate()...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/613/subtract-days-javascript-date-object-cleanly">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you install a Python package from a specific Git branch using pip?</title>
+      <link>https://forum.a1lab.tech/post/713/install-python-package-specific-git-branch-using-pip</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/713/install-python-package-specific-git-branch-using-pip</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 17:27:53 +0000</pubDate>
+      <description><![CDATA[<p>Pass the VCS URL prefixed with git+ and suffixed with @&lt;branch_name&gt; to python -m pip install—for example, python -m pip install &quot;git+https://github.com/org/repo.git@feature-branch&quot; (or append...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/713/install-python-package-specific-git-branch-using-pip">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>Why can&#x27;t client-side JavaScript send emails directly and what are the best solutions?</title>
-      <link>https://forum.a1lab.tech/post/612/t-client-side-javascript-send-emails-directly-best-solutions</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/612/t-client-side-javascript-send-emails-directly-best-solutions</guid>
-      <category>JavaScript</category>
-      <pubDate>Sun, 29 Nov 2026 14:13:28 +0000</pubDate>
-      <description><![CDATA[<p>Client-side JavaScript cannot send emails directly because email delivery relies on authenticated SMTP/mail-transfer servers and network protocols (such as SMTP ports 25/465/587) that browsers do not expose...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/612/t-client-side-javascript-send-emails-directly-best-solutions">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you pass multiple arguments to a function using multiprocessing Pool.map in Python?</title>
+      <link>https://forum.a1lab.tech/post/712/pass-multiple-arguments-function-using-multiprocessing-pool-map-python</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/712/pass-multiple-arguments-function-using-multiprocessing-pool-map-python</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 17:27:04 +0000</pubDate>
+      <description><![CDATA[<p>Use pool.starmap(func, iterable_of_tuples) (built into Python 3.3+) to unpack each tuple of positional arguments as func(*args) across worker processes, functools.partial(func, fixed_arg=val) with pool.map()...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/712/pass-multiple-arguments-function-using-multiprocessing-pool-map-python">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>What is the difference between window.onload and jQuery $(document).ready()?</title>
-      <link>https://forum.a1lab.tech/post/611/difference-between-window-onload-jquery-document-ready</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/611/difference-between-window-onload-jquery-document-ready</guid>
-      <category>JavaScript</category>
-      <pubDate>Sun, 29 Nov 2026 14:12:43 +0000</pubDate>
-      <description><![CDATA[<p>The main difference between window.onload and jQuery $(document).ready() is when each event fires during page loading and which resources must finish before execution: $(document).ready() (equivalent to native...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/611/difference-between-window-onload-jquery-document-ready">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>What is Python&#x27;s default recursion limit and how can you increase it safely?</title>
+      <link>https://forum.a1lab.tech/post/711/python-s-default-recursion-limit-increase-safely</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/711/python-s-default-recursion-limit-increase-safely</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 17:26:22 +0000</pubDate>
+      <description><![CDATA[<p>Python&#x27;s default recursion limit is 1000 stack frames (checkable via sys.getrecursionlimit()), which prevents infinite recursion from exhausting the C call stack and crashing the interpreter with a...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/711/python-s-default-recursion-limit-increase-safely">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you compress system prompts using prompt distillation without losing edge-case formatting rules?</title>
-      <link>https://forum.a1lab.tech/post/610/compress-system-prompts-using-prompt-distillation-without-losing-edge-case-forma</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/610/compress-system-prompts-using-prompt-distillation-without-losing-edge-case-forma</guid>
-      <category>AI &amp; LLM</category>
-      <pubDate>Sun, 29 Nov 2026 14:12:40 +0000</pubDate>
-      <description><![CDATA[<p>Prompt distillation shrinks a long, wordy system prompt into a compact version while keeping rare edge-case formatting rules intact.</p><p><strong>Category:</strong> AI &amp; LLM</p><p><a href="https://forum.a1lab.tech/post/610/compress-system-prompts-using-prompt-distillation-without-losing-edge-case-forma">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you completely uninstall Python and remove leftover paths on Windows?</title>
+      <link>https://forum.a1lab.tech/post/710/completely-uninstall-python-remove-leftover-paths-windows</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/710/completely-uninstall-python-remove-leftover-paths-windows</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 17:25:28 +0000</pubDate>
+      <description><![CDATA[<p>Uninstall every Python version and the Python Launcher (py.exe) through Windows Installed apps, delete leftover installation folders (%LocalAppData%\Programs\Python and C:\Python*), clear global pip caches...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/710/completely-uninstall-python-remove-leftover-paths-windows">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you generate a SHA-256 or MD5 hash from a string in JavaScript?</title>
-      <link>https://forum.a1lab.tech/post/609/generate-sha-256-md5-hash-string-javascript</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/609/generate-sha-256-md5-hash-string-javascript</guid>
-      <category>JavaScript</category>
-      <pubDate>Sun, 29 Nov 2026 14:12:03 +0000</pubDate>
-      <description><![CDATA[<p>To generate a SHA-256 or MD5 hash from a string in JavaScript, use the runtime&#x27;s native cryptographic APIs rather than hand-rolling hash logic: in Node.js, use node:crypto (crypto.createHash(&quot;sha256&quot;) or...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/609/generate-sha-256-md5-hash-string-javascript">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you convert a Pandas GroupBy MultiIndex Series back into a flat DataFrame?</title>
+      <link>https://forum.a1lab.tech/post/709/convert-pandas-groupby-multiindex-series-back-flat-dataframe</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/709/convert-pandas-groupby-multiindex-series-back-flat-dataframe</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 17:24:19 +0000</pubDate>
+      <description><![CDATA[<p>Call .reset_index() (or .reset_index(name=&quot;value_col&quot;) when the aggregated Series has no column name, such as .size()) on the MultiIndex Series to move every grouping index level back into regular columns and...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/709/convert-pandas-groupby-multiindex-series-back-flat-dataframe">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you temporarily disable page scrolling using CSS and JavaScript?</title>
-      <link>https://forum.a1lab.tech/post/608/temporarily-disable-page-scrolling-using-css-javascript</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/608/temporarily-disable-page-scrolling-using-css-javascript</guid>
-      <category>JavaScript</category>
-      <pubDate>Sun, 29 Nov 2026 14:11:19 +0000</pubDate>
-      <description><![CDATA[<p>To temporarily disable page scrolling in JavaScript and CSS—such as while a modal dialog, drawer, or fullscreen overlay is open—toggle a overflow: hidden lock class on document.documentElement (&lt;html&gt;) or...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/608/temporarily-disable-page-scrolling-using-css-javascript">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you install a Python package into a custom target directory using pip?</title>
+      <link>https://forum.a1lab.tech/post/708/install-python-package-custom-target-directory-using-pip</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/708/install-python-package-custom-target-directory-using-pip</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 17:23:35 +0000</pubDate>
+      <description><![CDATA[<p>Pass the --target &lt;directory&gt; (or -t &lt;directory&gt;) flag to python -m pip install—for example, python -m pip install --target ./vendor requests—to unpack the package and its dependencies directly into that...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/708/install-python-package-custom-target-directory-using-pip">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you prevent an LLM from hallucinating nonexistent function names when given 50+ available tools?</title>
-      <link>https://forum.a1lab.tech/post/607/prevent-llm-hallucinating-nonexistent-function-names-given-50-available-tools</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/607/prevent-llm-hallucinating-nonexistent-function-names-given-50-available-tools</guid>
-      <category>AI &amp; LLM</category>
-      <pubDate>Sun, 29 Nov 2026 14:10:43 +0000</pubDate>
-      <description><![CDATA[<p>When an LLM sees 50+ tools at once, its context gets crowded and similar tool names overlap. The model can easily invent a plausible-sounding function name that is not in your registry.</p><p><strong>Category:</strong> AI &amp; LLM</p><p><a href="https://forum.a1lab.tech/post/607/prevent-llm-hallucinating-nonexistent-function-names-given-50-available-tools">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you copy selected columns from one Pandas DataFrame into a new DataFrame?</title>
+      <link>https://forum.a1lab.tech/post/707/copy-selected-columns-one-pandas-dataframe-new-dataframe</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/707/copy-selected-columns-one-pandas-dataframe-new-dataframe</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 17:22:15 +0000</pubDate>
+      <description><![CDATA[<p>Use new_df = df[[&quot;col_a&quot;, &quot;col_b&quot;]].copy() (or df.loc[:, [&quot;col_a&quot;, &quot;col_b&quot;]].copy()) to extract a subset of columns as an independent DataFrame—always chaining .copy() so subsequent modifications to new_df...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/707/copy-selected-columns-one-pandas-dataframe-new-dataframe">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you implement smooth scrolling for anchor links using CSS and JavaScript?</title>
-      <link>https://forum.a1lab.tech/post/606/implement-smooth-scrolling-anchor-links-using-css-javascript</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/606/implement-smooth-scrolling-anchor-links-using-css-javascript</guid>
-      <category>JavaScript</category>
-      <pubDate>Sun, 29 Nov 2026 14:10:38 +0000</pubDate>
-      <description><![CDATA[<p>To implement smooth scrolling for anchor links (&lt;a href=&quot;#section&quot;&gt;), combine CSS scroll-behavior: smooth and scroll-margin-top (to account for fixed/sticky headers) with JavaScript event delegation and...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/606/implement-smooth-scrolling-anchor-links-using-css-javascript">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you add a live progress bar to loops in Python?</title>
+      <link>https://forum.a1lab.tech/post/706/add-live-progress-bar-loops-python</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/706/add-live-progress-bar-loops-python</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 17:21:26 +0000</pubDate>
+      <description><![CDATA[<p>Wrap any iterable with tqdm(iterable) from the tqdm library (pip install tqdm) for an instant, zero-configuration terminal/Jupyter progress bar with live ETA and iteration speed, rich.progress.track(iterable)...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/706/add-live-progress-bar-loops-python">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>What is the best data structure to store key-value pairs in JavaScript?</title>
-      <link>https://forum.a1lab.tech/post/605/best-data-structure-store-key-value-pairs-javascript</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/605/best-data-structure-store-key-value-pairs-javascript</guid>
-      <category>JavaScript</category>
-      <pubDate>Sun, 29 Nov 2026 14:09:55 +0000</pubDate>
-      <description><![CDATA[<p>In modern JavaScript, Map is generally the best general-purpose data structure for storing key-value pairs when keys are dynamic, frequently added or deleted, non-string/object/symbol values, or when you need...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/605/best-data-structure-store-key-value-pairs-javascript">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you find the index of the first occurrence of a value in a NumPy array?</title>
+      <link>https://forum.a1lab.tech/post/705/find-index-first-occurrence-value-numpy-array</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/705/find-index-first-occurrence-value-numpy-array</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 17:20:35 +0000</pubDate>
+      <description><![CDATA[<p>Use int(np.flatnonzero(arr == target)[0]) (or np.argmax(arr == target) after checking (arr == target).any()) to get the index of the first matching element in a 1D NumPy array without scanning or converting...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/705/find-index-first-occurrence-value-numpy-array">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you fix &quot;FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memory&quot; in Node.js?</title>
-      <link>https://forum.a1lab.tech/post/604/fix-fatal-error-reached-heap-limit-allocation-failed-javascript-heap-out-memory</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/604/fix-fatal-error-reached-heap-limit-allocation-failed-javascript-heap-out-memory</guid>
-      <category>JavaScript</category>
-      <pubDate>Sun, 29 Nov 2026 14:09:15 +0000</pubDate>
-      <description><![CDATA[<p>To fix FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memory in Node.js, first increase the V8 heap ceiling via NODE_OPTIONS=&quot;--max-old-space-size=4096&quot; (or...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/604/fix-fatal-error-reached-heap-limit-allocation-failed-javascript-heap-out-memory">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>What is the most memory-efficient way to count lines in a large file in Python?</title>
+      <link>https://forum.a1lab.tech/post/704/most-memory-efficient-way-count-lines-large-file-python</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/704/most-memory-efficient-way-count-lines-large-file-python</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 17:19:43 +0000</pubDate>
+      <description><![CDATA[<p>Iterate lazily over the open file object inside a generator expression passed to sum(1 for _ in f) (or read fixed-size binary chunks via iter(lambda: f.read(1024 * 1024), b&quot;&quot;) and count b&quot;\n&quot; occurrences in...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/704/most-memory-efficient-way-count-lines-large-file-python">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>What is the difference between top_k, top_p, and min_p sampling in open-source LLM APIs?</title>
-      <link>https://forum.a1lab.tech/post/603/difference-between-top-k-top-p-min-p-sampling-open-source-llm-apis</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/603/difference-between-top-k-top-p-min-p-sampling-open-source-llm-apis</guid>
-      <category>AI &amp; LLM</category>
-      <pubDate>Sun, 29 Nov 2026 14:09:10 +0000</pubDate>
-      <description><![CDATA[<p>In open-source LLM runtimes (like vLLM, llama.cpp, or SGLang), top_k, top_p, and min_p filter which candidate tokens survive before sampling the next token.</p><p><strong>Category:</strong> AI &amp; LLM</p><p><a href="https://forum.a1lab.tech/post/603/difference-between-top-k-top-p-min-p-sampling-open-source-llm-apis">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>What is the key difference between @staticmethod and @classmethod in Python?</title>
+      <link>https://forum.a1lab.tech/post/703/key-difference-between-staticmethod-classmethod-python</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/703/key-difference-between-staticmethod-classmethod-python</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 17:18:53 +0000</pubDate>
+      <description><![CDATA[<p>A @classmethod receives the class itself (cls) as its implicit first argument—allowing it to access or mutate class-level state and construct instances polymorphically in subclasses (return cls(...))—whereas a...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/703/key-difference-between-staticmethod-classmethod-python">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>What does &quot;use strict&quot; do in JavaScript and why should you enable it?</title>
-      <link>https://forum.a1lab.tech/post/602/use-strict-javascript-should-enable</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/602/use-strict-javascript-should-enable</guid>
-      <category>JavaScript</category>
-      <pubDate>Sun, 29 Nov 2026 14:07:56 +0000</pubDate>
-      <description><![CDATA[<p>To enable strict mode in JavaScript, place the exact directive &quot;use strict&quot;; at the top of a script or at the very beginning of a function body—though ES modules (&lt;script type=&quot;module&quot;&gt; or import/export) and...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/602/use-strict-javascript-should-enable">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>Why does pip install an older cached package version and how do you bypass the cache?</title>
+      <link>https://forum.a1lab.tech/post/702/pip-install-older-cached-package-version-bypass-cache</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/702/pip-install-older-cached-package-version-bypass-cache</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 17:17:55 +0000</pubDate>
+      <description><![CDATA[<p>pip installs an older cached package version when an offline/local cache (--find-links), pinned constraint file, outdated index metadata, or a locally built wheel in pip&#x27;s cache directory matches your...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/702/pip-install-older-cached-package-version-bypass-cache">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
   </channel>
 </rss>
