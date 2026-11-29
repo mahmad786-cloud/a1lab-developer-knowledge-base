@@ -2,9 +2,9 @@
 
 An automatically synchronized technical index of actionable programming solutions, code examples, and developer discussions published on **[A1Lab Developer Forum](https://forum.a1lab.tech)** (part of the **[A1Lab Ecosystem](https://a1lab.tech)**).
 
-[![Explore Forum](https://img.shields.io/badge/A1Lab_Forum-forum.a1lab.tech-04AA6D?style=flat-square)](https://forum.a1lab.tech) [![Courses & Tools](https://img.shields.io/badge/Main_Platform-a1lab.tech-111827?style=flat-square)](https://a1lab.tech) [![Indexed Guides](https://img.shields.io/badge/Indexed_Guides-524-0A66C2?style=flat-square)](https://forum.a1lab.tech)
+[![Explore Forum](https://img.shields.io/badge/A1Lab_Forum-forum.a1lab.tech-04AA6D?style=flat-square)](https://forum.a1lab.tech) [![Courses & Tools](https://img.shields.io/badge/Main_Platform-a1lab.tech-111827?style=flat-square)](https://a1lab.tech) [![Indexed Guides](https://img.shields.io/badge/Indexed_Guides-538-0A66C2?style=flat-square)](https://forum.a1lab.tech)
 
-> **Auto-Synced Every 6 Hours** | Last Updated: `2026-11-29 12:27 UTC` | Full runnable code & discussions: [https://forum.a1lab.tech](https://forum.a1lab.tech)
+> **Auto-Synced Every 6 Hours** | Last Updated: `2026-11-29 12:43 UTC` | Full runnable code & discussions: [https://forum.a1lab.tech](https://forum.a1lab.tech)
 
 ---
 
@@ -12,13 +12,27 @@ An automatically synchronized technical index of actionable programming solution
 
 - **AI & LLM (55 Guides):** [Part 1](docs/aillm.md) — [Live Forum](https://forum.a1lab.tech/c/aillm)
 - **JavaScript (252 Guides):** [Part 1](docs/javascript.md) — [Live Forum](https://forum.a1lab.tech/c/javascript)
-- **Python (216 Guides):** [Part 1](docs/python.md) — [Live Forum](https://forum.a1lab.tech/c/python)
+- **Python (230 Guides):** [Part 1](docs/python.md) — [Live Forum](https://forum.a1lab.tech/c/python)
 - **SQL (1 Guides):** [Part 1](docs/sql.md) — [Live Forum](https://forum.a1lab.tech/c/sql)
 
 ---
 
 ## 🆕 Latest 25 Published Technical Guides
 
+- **[How do you replace or modify a character at a specific index in a Python string?](https://forum.a1lab.tech/post/547/replace-modify-character-specific-index-python-string)** — *Python* (`2026-11-29`)
+- **[What are metaclasses in Python and when should you use them?](https://forum.a1lab.tech/post/546/metaclasses-python-should-use-them)** — *Python* (`2026-11-29`)
+- **[How do you check the installed version of TensorFlow in Python?](https://forum.a1lab.tech/post/545/check-installed-version-tensorflow-python)** — *Python* (`2026-11-29`)
+- **[How do you URL-encode a dictionary into a query string in Python?](https://forum.a1lab.tech/post/544/url-encode-dictionary-query-string-python)** — *Python* (`2026-11-29`)
+- **[Does Python's time.time() return UTC or local epoch time?](https://forum.a1lab.tech/post/543/python-s-time-time-return-utc-local-epoch-time)** — *Python* (`2026-11-29`)
+- **[How do you resize an image in Pillow (PIL) while preserving its aspect ratio?](https://forum.a1lab.tech/post/542/resize-image-pillow-pil-while-preserving-its-aspect-ratio)** — *Python* (`2026-11-29`)
+- **[How do you slice and access the i-th column of a 2D NumPy array?](https://forum.a1lab.tech/post/541/slice-access-th-column-2d-numpy-array)** — *Python* (`2026-11-29`)
+- **[How do you count the frequency of unique values in a Pandas DataFrame column?](https://forum.a1lab.tech/post/540/count-frequency-unique-values-pandas-dataframe-column)** — *Python* (`2026-11-29`)
+- **[What is the cleanest way to check if a Python dictionary is empty?](https://forum.a1lab.tech/post/539/cleanest-way-check-if-python-dictionary-empty)** — *Python* (`2026-11-29`)
+- **[How do you perform a case-insensitive string comparison in Python?](https://forum.a1lab.tech/post/538/perform-case-insensitive-string-comparison-python)** — *Python* (`2026-11-29`)
+- **[How do you convert a Pandas DataFrame column to datetime dtype?](https://forum.a1lab.tech/post/537/convert-pandas-dataframe-column-datetime-dtype)** — *Python* (`2026-11-29`)
+- **[How do you print a full NumPy array without ellipsis truncation?"](https://forum.a1lab.tech/post/536/print-full-numpy-array-without-ellipsis-truncation)** — *Python* (`2026-11-29`)
+- **[How do you generate an alphabetical range of letters in Python?](https://forum.a1lab.tech/post/535/generate-alphabetical-range-letters-python)** — *Python* (`2026-11-29`)
+- **[How do you find the file path of an imported Python module?](https://forum.a1lab.tech/post/534/find-file-path-imported-python-module)** — *Python* (`2026-11-29`)
 - **[How do you adjust tick label font sizes in Matplotlib plots?](https://forum.a1lab.tech/post/533/adjust-tick-label-font-sizes-matplotlib-plots)** — *Python* (`2026-11-29`)
 - **[How do you subtract days from a date or datetime object in Python?](https://forum.a1lab.tech/post/532/subtract-days-date-datetime-object-python)** — *Python* (`2026-11-29`)
 - **[How does the % modulo operator work with positive and negative numbers in Python?](https://forum.a1lab.tech/post/531/modulo-operator-work-positive-negative-numbers-python)** — *Python* (`2026-11-29`)
@@ -30,20 +44,6 @@ An automatically synchronized technical index of actionable programming solution
 - **["How do you extract Month and Year as separate columns from a Pandas datetime column?](https://forum.a1lab.tech/post/525/extract-month-year-separate-columns-pandas-datetime-column)** — *Python* (`2026-11-29`)
 - **[How do you write a try-except block that safely handles all exceptions in Python?](https://forum.a1lab.tech/post/524/write-try-except-block-safely-handles-all-exceptions-python)** — *Python* (`2026-11-29`)
 - **[How do you define and use Enum types in Python?](https://forum.a1lab.tech/post/523/define-use-enum-types-python)** — *Python* (`2026-11-29`)
-- **[How do you load CSV data into a NumPy structured or record array?](https://forum.a1lab.tech/post/522/load-csv-data-numpy-structured-record-array)** — *Python* (`2026-11-29`)
-- **[How do you declare and append items to arrays and lists in Python?](https://forum.a1lab.tech/post/521/declare-append-items-arrays-lists-python)** — *Python* (`2026-11-29`)
-- **[How do @staticmethod decorators work in Python classes?](https://forum.a1lab.tech/post/520/staticmethod-decorators-work-python-classes)** — *Python* (`2026-11-29`)
-- **[How do you convert a Python string to all uppercase letters?](https://forum.a1lab.tech/post/519/convert-python-string-all-uppercase-letters)** — *Python* (`2026-11-29`)
-- **[Why does running "pip install" inside the Python interpreter cause a SyntaxError?](https://forum.a1lab.tech/post/518/running-pip-install-inside-python-interpreter-cause-syntaxerror)** — *Python* (`2026-11-29`)
-- **[How do you trim spaces, tabs, and newlines from strings in Python?](https://forum.a1lab.tech/post/517/trim-spaces-tabs-newlines-strings-python)** — *Python* (`2026-11-29`)
-- **[How do you resolve "UnicodeEncodeError: 'charmap' codec can't encode characters" in Python?](https://forum.a1lab.tech/post/516/resolve-unicodeencodeerror-charmap-codec-t-encode-characters-python)** — *Python* (`2026-11-29`)
-- **[What does the 'b' prefix before a string literal mean in Python 3?](https://forum.a1lab.tech/post/515/b-prefix-before-string-literal-mean-python-3)** — *Python* (`2026-11-29`)
-- **[How do you fix "ModuleNotFoundError: No module named 'pkg_resources'" in Python?](https://forum.a1lab.tech/post/514/fix-modulenotfounderror-no-module-named-pkg-resources-python)** — *Python* (`2026-11-29`)
-- **[How do you permanently add a custom directory to PYTHONPATH?](https://forum.a1lab.tech/post/513/permanently-add-custom-directory-pythonpath)** — *Python* (`2026-11-29`)
-- **[How do you append a string on a new line every time you write to a file in Python?](https://forum.a1lab.tech/post/512/append-string-new-line-every-time-write-file-python)** — *Python* (`2026-11-29`)
-- **[How do you force pip to reinstall an already-installed package version?](https://forum.a1lab.tech/post/511/force-pip-reinstall-already-installed-package-version)** — *Python* (`2026-11-29`)
-- **[How do you print error messages directly to stderr in Python?](https://forum.a1lab.tech/post/510/print-error-messages-directly-stderr-python)** — *Python* (`2026-11-29`)
-- **[How do you disable SSL certificate verification in Python Requests?](https://forum.a1lab.tech/post/509/disable-ssl-certificate-verification-python-requests)** — *Python* (`2026-11-29`)
 
 ---
 
@@ -139,8 +139,36 @@ View all **252 guides** in **[docs/javascript.md](docs/javascript.md)** or live 
 
 ## 📂 Python
 
-View all **216 guides** in **[docs/python.md](docs/python.md)** or live on **[Python Forum](https://forum.a1lab.tech/c/python)**:
+View all **230 guides** in **[docs/python.md](docs/python.md)** or live on **[Python Forum](https://forum.a1lab.tech/c/python)**:
 
+- **[How do you replace or modify a character at a specific index in a Python string?](https://forum.a1lab.tech/post/547/replace-modify-character-specific-index-python-string)** *(2026-11-29)*
+  > Because Python strings (str) are immutable, you cannot assign directly to an index (s[i] = "x" raises TypeError); instead, build a new string via slicing concatenation (s[:i] + new_char + s[i + 1:]) for...
+- **[What are metaclasses in Python and when should you use them?](https://forum.a1lab.tech/post/546/metaclasses-python-should-use-them)** *(2026-11-29)*
+  > A metaclass in Python is the "class of a class"—an object (by default type) whose instances are classes themselves, controlling how a class statement's name, base classes, and namespace dictionary are...
+- **[How do you check the installed version of TensorFlow in Python?](https://forum.a1lab.tech/post/545/check-installed-version-tensorflow-python)** *(2026-11-29)*
+  > Inspect tf.__version__ (import tensorflow as tf; print(tf.__version__)) inside Python, or run importlib.metadata.version("tensorflow") (or python -m pip show tensorflow in your terminal) to check the installed...
+- **[How do you URL-encode a dictionary into a query string in Python?](https://forum.a1lab.tech/post/544/url-encode-dictionary-query-string-python)** *(2026-11-29)*
+  > Pass the dictionary to urllib.parse.urlencode(params) from Python's built-in urllib.parse module to serialize keys and values into a percent-encoded query string ("key1=val1&key2=val2"), setting doseq=True...
+- **[Does Python's time.time() return UTC or local epoch time?](https://forum.a1lab.tech/post/543/python-s-time-time-return-utc-local-epoch-time)** *(2026-11-29)*
+  > time.time() returns UTC-based Unix epoch seconds—specifically the number of seconds (as a float) elapsed since 1970-01-01T00:00:00Z (UTC), completely independent of your machine's local timezone or Daylight...
+- **[How do you resize an image in Pillow (PIL) while preserving its aspect ratio?](https://forum.a1lab.tech/post/542/resize-image-pillow-pil-while-preserving-its-aspect-ratio)** *(2026-11-29)*
+  > Call img.thumbnail((max_width, max_height), Image.Resampling.LANCZOS) to shrink an image in-place so it fits cleanly inside a bounding box without distorting proportions, or use ImageOps.contain(img...
+- **[How do you slice and access the i-th column of a 2D NumPy array?](https://forum.a1lab.tech/post/541/slice-access-th-column-2d-numpy-array)** *(2026-11-29)*
+  > Index the 2D array with arr[:, i] (using : to select all rows along axis 0 and integer i along axis 1) to obtain a zero-copy 1D view of the $i$-th column in $O(1)$ time, or use arr[:, i:i+1] (or arr[:, [i]])...
+- **[How do you count the frequency of unique values in a Pandas DataFrame column?](https://forum.a1lab.tech/post/540/count-frequency-unique-values-pandas-dataframe-column)** *(2026-11-29)*
+  > Call df["col"].value_counts(dropna=False) on the target Series to return a descending-sorted Series mapping each unique value to its occurrence count, passing normalize=True when you want relative proportions...
+- **[What is the cleanest way to check if a Python dictionary is empty?](https://forum.a1lab.tech/post/539/cleanest-way-check-if-python-dictionary-empty)** *(2026-11-29)*
+  > Use truth-value testing directly with if not my_dict: (or if my_dict: to check if non-empty), which is the idiomatic PEP 8 standard in Python and runs in $O(1)$ constant time by inspecting the dictionary's...
+- **[How do you perform a case-insensitive string comparison in Python?](https://forum.a1lab.tech/post/538/perform-case-insensitive-string-comparison-python)** *(2026-11-29)*
+  > Normalize both strings with .casefold() (a.casefold() == b.casefold()) for accurate Unicode-wide case-insensitive equality (including characters like German "ß" $\leftrightarrow$ "ss" and Greek "ς"...
+- **[How do you convert a Pandas DataFrame column to datetime dtype?](https://forum.a1lab.tech/post/537/convert-pandas-dataframe-column-datetime-dtype)** *(2026-11-29)*
+  > Call pd.to_datetime(df["col"], errors="coerce") and assign it back to the column (df["col"] = pd.to_datetime(df["col"], errors="coerce")), passing format="%Y-%m-%d" (or format="ISO8601" / format="mixed" in...
+- **[How do you print a full NumPy array without ellipsis truncation?"](https://forum.a1lab.tech/post/536/print-full-numpy-array-without-ellipsis-truncation)** *(2026-11-29)*
+  > Wrap your print() call in NumPy's with np.printoptions(threshold=np.inf): context manager (or call np.set_printoptions(threshold=np.inf) globally) so NumPy prints every element instead of inserting ...
+- **[How do you generate an alphabetical range of letters in Python?](https://forum.a1lab.tech/post/535/generate-alphabetical-range-letters-python)** *(2026-11-29)*
+  > Import string.ascii_lowercase ('abcdefghijklmnopqrstuvwxyz') or string.ascii_uppercase ('ABCDEFGHIJKLMNOPQRSTUVWXYZ') from Python's built-in string module and slice it for standard English alphabets—or build a...
+- **[How do you find the file path of an imported Python module?](https://forum.a1lab.tech/post/534/find-file-path-imported-python-module)** *(2026-11-29)*
+  > Inspect the module's __file__ attribute (import requests; print(requests.__file__)) or call importlib.util.find_spec("module_name").origin (which resolves the file path *without* executing or importing the...
 - **[How do you adjust tick label font sizes in Matplotlib plots?](https://forum.a1lab.tech/post/533/adjust-tick-label-font-sizes-matplotlib-plots)** *(2026-11-29)*
   > Call ax.tick_params(axis="both", labelsize=12) (or plt.xticks(fontsize=12) / plt.yticks(fontsize=12) in pyplot state-machine code) to resize tick labels on a specific plot, or set...
 - **[How do you subtract days from a date or datetime object in Python?](https://forum.a1lab.tech/post/532/subtract-days-date-datetime-object-python)** *(2026-11-29)*
@@ -153,34 +181,6 @@ View all **216 guides** in **[docs/python.md](docs/python.md)** or live on **[Py
   > setup.py is the legacy Python build-script entry point used by setuptools to declare package metadata (name, version, dependencies, console scripts) and run build/install commands—now largely replaced by...
 - **[Why does ""SyntaxError: EOL while scanning string literal"" happen in Python?](https://forum.a1lab.tech/post/528/syntaxerror-eol-while-scanning-string-literal-happen-python)** *(2026-11-29)*
   > SyntaxError: EOL while scanning string literal (reported as SyntaxError: unterminated string literal in Python 3.10+) occurs when Python reaches the End Of Line (EOL) before finding the matching closing quote...
-- **[How do you loop through and print key-value pairs from a Python dictionary?](https://forum.a1lab.tech/post/527/loop-through-print-key-value-pairs-python-dictionary)** *(2026-11-29)*
-  > Iterate over dictionary.items() using tuple unpacking (for key, value in data.items(): print(f"{key}: {value}")) to access both the key and its associated value directly in $O(1)$ per step without extra hash...
-- **[How do you escape curly braces {} inside Python str.format() and f-strings?](https://forum.a1lab.tech/post/526/escape-curly-braces-inside-python-str-format-f-strings)** *(2026-11-29)*
-  > Double each literal curly brace—writing {{ for { and }} for }—inside both f-strings (f"{{key: {val}}}") and str.format() templates ("{{key: {}}}".format(val)) so Python treats them as literal characters...
-- **["How do you extract Month and Year as separate columns from a Pandas datetime column?](https://forum.a1lab.tech/post/525/extract-month-year-separate-columns-pandas-datetime-column)** *(2026-11-29)*
-  > Ensure the column has a datetime64 dtype with pd.to_datetime(), then access the vectorized .dt accessor—using df["date"].dt.year and df["date"].dt.month for integer numbers (2026, 11), or...
-- **[How do you write a try-except block that safely handles all exceptions in Python?](https://forum.a1lab.tech/post/524/write-try-except-block-safely-handles-all-exceptions-python)** *(2026-11-29)*
-  > Catch except Exception as exc: (and never a bare except: or except BaseException:) so standard runtime errors are caught and logged without swallowing system-level control signals like KeyboardInterrupt...
-- **[How do you define and use Enum types in Python?](https://forum.a1lab.tech/post/523/define-use-enum-types-python)** *(2026-11-29)*
-  > Subclass enum.Enum (class Status(Enum): PENDING = "pending") from Python's built-in enum module—or enum.StrEnum (Python 3.11+) / enum.IntEnum when members must serialize directly to JSON or compare equal to...
-- **[How do you load CSV data into a NumPy structured or record array?](https://forum.a1lab.tech/post/522/load-csv-data-numpy-structured-record-array)** *(2026-11-29)*
-  > Use np.genfromtxt("data.csv", delimiter=",", names=True, dtype=None, encoding="utf-8") to load a mixed-type CSV with a header row directly into a NumPy structured array (where columns are accessed by field...
-- **[How do you declare and append items to arrays and lists in Python?](https://forum.a1lab.tech/post/521/declare-append-items-arrays-lists-python)** *(2026-11-29)*
-  > Use a built-in Python list (items = [] or items = [1, 2, 3]) with .append(x) (to add a single element in amortized $O(1)$ time) or .extend(iterable) (to append multiple items) for almost all general-purpose...
-- **[How do @staticmethod decorators work in Python classes?](https://forum.a1lab.tech/post/520/staticmethod-decorators-work-python-classes)** *(2026-11-29)*
-  > Applying @staticmethod wraps a function inside a staticmethod descriptor object so Python does not bind self (the instance) or cls (the class) as the implicit first argument when called via either...
-- **[How do you convert a Python string to all uppercase letters?](https://forum.a1lab.tech/post/519/convert-python-string-all-uppercase-letters)** *(2026-11-29)*
-  > Because pip is an operating system command-line executable (run in your OS terminal/shell like Bash, zsh, PowerShell, or Command Prompt), not a Python language statement or keyword—so typing pip install...
-- **[Why does running "pip install" inside the Python interpreter cause a SyntaxError?](https://forum.a1lab.tech/post/518/running-pip-install-inside-python-interpreter-cause-syntaxerror)** *(2026-11-29)*
-  > Because pip is an operating system command-line executable (run in your OS terminal/shell like Bash, zsh, PowerShell, or Command Prompt), not a Python language statement or keyword—so typing pip install...
-- **[How do you trim spaces, tabs, and newlines from strings in Python?](https://forum.a1lab.tech/post/517/trim-spaces-tabs-newlines-strings-python)** *(2026-11-29)*
-  > Call .strip() on a string (text.strip()) with no arguments to remove all leading and trailing Unicode whitespace—including regular spaces (" "), tabs ("\t"), newlines ("\n"), carriage returns ("\r"), vertical...
-- **[How do you resolve "UnicodeEncodeError: 'charmap' codec can't encode characters" in Python?](https://forum.a1lab.tech/post/516/resolve-unicodeencodeerror-charmap-codec-t-encode-characters-python)** *(2026-11-29)*
-  > Explicitly pass encoding="utf-8" when opening files (open("out.txt", "w", encoding="utf-8")) or enable Python UTF-8 Mode (python -X utf8 / PYTHONUTF8=1) so Windows does not default to legacy single-byte code...
-- **[What does the 'b' prefix before a string literal mean in Python 3?](https://forum.a1lab.tech/post/515/b-prefix-before-string-literal-mean-python-3)** *(2026-11-29)*
-  > The b (or B) prefix before a string literal (b"hello") creates an immutable bytes object—a raw sequence of integer byte values (0–255) rather than a Unicode text string (str)—which is required in Python 3 for...
-- **[How do you fix "ModuleNotFoundError: No module named 'pkg_resources'" in Python?](https://forum.a1lab.tech/post/514/fix-modulenotfounderror-no-module-named-pkg-resources-python)** *(2026-11-29)*
-  > Install or upgrade setuptools inside your active Python environment (python -m pip install --upgrade setuptools), because pkg_resources is bundled inside setuptools and is no longer pre-installed by default in...
 
 ## 📂 SQL
 
