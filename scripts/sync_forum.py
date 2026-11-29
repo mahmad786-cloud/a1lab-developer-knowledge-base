@@ -15,7 +15,9 @@ INDEXNOW_KEY = "a3071ef3c90e4c4f8dc77102aba3d500"
 LINKS_PER_SHARD = 500
 DIGEST_BATCH_SIZE = 10
 
-# Yeh 5 values automatic aapke GitHub Secrets se load hongi
+DEVTO_API_URL = "https://" + "dev.to/api/articles"
+HASHNODE_API_URL = "https://" + "gql.hashnode.com"
+
 DEVTO_API_KEY = os.environ.get("DEVTO_API_KEY", "").strip()
 HASHNODE_TOKEN = os.environ.get("HASHNODE_TOKEN", "").strip()
 HASHNODE_PUB_ID = os.environ.get("HASHNODE_PUB_ID", "").strip()
@@ -257,7 +259,7 @@ def publish_to_devto(title: str, markdown_body: str, canonical_url: str) -> bool
     }).encode("utf-8")
 
     req = urllib.request.Request(
-        "[https://dev.to/api/articles](https://dev.to/api/articles)",
+        DEVTO_API_URL,
         data=payload,
         headers={
             "Content-Type": "application/json",
@@ -310,7 +312,7 @@ def publish_to_hashnode(title: str, markdown_body: str, canonical_url: str) -> b
 
     payload = json.dumps({"query": query, "variables": variables}).encode("utf-8")
     req = urllib.request.Request(
-        "[https://gql.hashnode.com](https://gql.hashnode.com)",
+        HASHNODE_API_URL,
         data=payload,
         headers={
             "Content-Type": "application/json",
