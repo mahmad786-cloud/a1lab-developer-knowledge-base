@@ -7,6 +7,8 @@ import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
+import requests
+
 SITE_URL = "https://forum.a1lab.tech"
 MAIN_SITE_URL = "https://a1lab.tech"
 API_BASE = f"{SITE_URL}/api/v3/post/list"
@@ -258,7 +260,7 @@ def publish_to_devto(title: str, markdown_body: str, canonical_url: str) -> bool
         print("DEVTO_API_KEY not configured; skipping Dev.to.")
         return False
 
-    payload = json.dumps({
+    payload = {
         "article": {
             "title": title,
             "published": True,
@@ -266,25 +268,19 @@ def publish_to_devto(title: str, markdown_body: str, canonical_url: str) -> bool
             "canonical_url": canonical_url,
             "tags": ["programming", "webdev", "javascript", "python"],
         }
-    }).encode("utf-8")
+    }
+    headers = {
+        "Content-Type": "application/json",
+        "api-key": DEVTO_API_KEY,
+        "User-Agent": "A1Lab-Digest-Publisher/1.0",
+    }
 
-    req = urllib.request.Request(
-        DEVTO_API_URL,
-        data=payload,
-        headers={
-            "Content-Type": "application/json",
-            "api-key": DEVTO_API_KEY,
-            "User-Agent": "A1Lab-Digest-Publisher/1.0",
-        },
-        method="POST",
-    )
     try:
-        with urllib.request.urlopen(req, timeout=25) as resp:
-            res = json.loads(resp.read().decode("utf-8"))
-            print(f"Dev.to digest published: {res.get('url')}")
+        resp = requests.post(DEVTO_API_URL, json=payload, headers=headers, timeout=25)
+        if resp.status_code in (200, 201):
+            print(f"Dev.to digest published: {resp.json().get('url')}")
             return True
-    except urllib.error.HTTPError as e:
-        print(f"Dev.to publish failed ({e.code}): {e.read().decode('utf-8', errors='ignore')}")
+        print(f"Dev.to publish failed ({resp.status_code}): {resp.text[:300]}")
         return False
     except Exception as e:
         print(f"Dev.to publish error: {e}")
@@ -320,34 +316,29 @@ def publish_to_hashnode(title: str, markdown_body: str, canonical_url: str) -> b
         }
     }
 
-    payload = json.dumps({"query": query, "variables": variables}).encode("utf-8")
-    req = urllib.request.Request(
-        HASHNODE_API_URL,
-        data=payload,
-        headers={
-            "Content-Type": "application/json",
-            "Accept": "application/json",
-            "Authorization": HASHNODE_TOKEN,
-            "User-Agent": "Mozilla/5.0 (compatible; A1LabBot/1.0; +[https://a1lab.tech](https://a1lab.tech))",
-        },
-        method="POST",
-    )
+    headers = {
+        "Content-Type": "application/json",
+        "Accept": "application/json",
+        "Authorization": HASHNODE_TOKEN,
+    }
+
     try:
-        with urllib.request.urlopen(req, timeout=25) as resp:
-            raw_text = resp.read().decode("utf-8", errors="ignore").strip()
-            if not raw_text:
-                print(f"Hashnode returned empty body (HTTP {resp.status})")
-                return False
-            res = json.loads(raw_text)
-            if "errors" in res:
-                print(f"Hashnode GraphQL error: {res['errors']}")
-                return False
-            post_url = res.get("data", {}).get("publishPost", {}).get("post", {}).get("url")
-            print(f"Hashnode digest published: {post_url}")
-            return True
-    except urllib.error.HTTPError as e:
-        print(f"Hashnode publish failed ({e.code}): {e.read().decode('utf-8', errors='ignore')}")
-        return False
+        resp = requests.post(
+            HASHNODE_API_URL,
+            json={"query": query, "variables": variables},
+            headers=headers,
+            timeout=25,
+        )
+        if not resp.text.strip():
+            print(f"Hashnode returned empty body (HTTP {resp.status_code})")
+            return False
+        res = resp.json()
+        if "errors" in res:
+            print(f"Hashnode GraphQL error: {res['errors']}")
+            return False
+        post_url = res.get("data", {}).get("publishPost", {}).get("post", {}).get("url")
+        print(f"Hashnode digest published: {post_url}")
+        return True
     except Exception as e:
         print(f"Hashnode publish error: {e}")
         return False
@@ -526,7 +517,7 @@ def main() -> None:
     else:
         print(f"Dev.to waiting for {DIGEST_BATCH_SIZE} new posts ({len(devto_undigested)} queued).")
 
-    # 2. Hashnode Digest (independent queue so missed issues catch up automatically)
+    # 2. Hashnode Digest (independent queue)
     hn_ids = set(state.get("hashnode_digested_ids", []))
     hn_undigested = [p for p in reversed(recent_posts) if p["id"] not in hn_ids]
     if len(hn_undigested) >= DIGEST_BATCH_SIZE:
