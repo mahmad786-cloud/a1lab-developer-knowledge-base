@@ -329,10 +329,16 @@ def publish_to_hashnode(title: str, markdown_body: str, canonical_url: str) -> b
             headers=headers,
             timeout=25,
         )
+        print(f"Hashnode HTTP {resp.status_code} | Content-Type: {resp.headers.get('Content-Type')}")
         if not resp.text.strip():
-            print(f"Hashnode returned empty body (HTTP {resp.status_code})")
+            print("Hashnode returned empty body.")
             return False
-        res = resp.json()
+        try:
+            res = resp.json()
+        except Exception:
+            print(f"Hashnode non-JSON response: {resp.text[:300]!r}")
+            return False
+
         if "errors" in res:
             print(f"Hashnode GraphQL error: {res['errors']}")
             return False
