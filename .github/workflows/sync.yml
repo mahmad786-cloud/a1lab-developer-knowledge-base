@@ -20,13 +20,22 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Sync latest forum Q&A and llms.txt
+      - name: Install Hugging Face Hub SDK
+        run: pip install --quiet huggingface_hub
+
+      - name: Sync GitHub, IndexNow, Hugging Face, Dev.to & Hashnode
+        env:
+          DEVTO_API_KEY: ${{ secrets.DEVTO_API_KEY }}
+          HASHNODE_TOKEN: ${{ secrets.HASHNODE_TOKEN }}
+          HASHNODE_PUB_ID: ${{ secrets.HASHNODE_PUB_ID }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_DATASET_REPO: ${{ secrets.HF_DATASET_REPO }}
         run: python scripts/sync_forum.py
 
       - name: Commit and push updated index
         run: |
           git config user.name "A1Lab Sync Bot"
           git config user.email "bot@a1lab.tech"
-          git add README.md llms.txt docs/
-          git diff --staged --quiet || git commit -m "chore: auto-sync technical Q&A from forum.a1lab.tech"
+          git add README.md llms.txt docs/ data/
+          git diff --staged --quiet || git commit -m "chore: auto-sync technical Q&A & syndication state"
           git push
