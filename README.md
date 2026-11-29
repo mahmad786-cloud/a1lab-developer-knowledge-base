@@ -2,9 +2,9 @@
 
 An automatically synchronized technical index of actionable programming solutions, code examples, and developer discussions published on **[A1Lab Developer Forum](https://forum.a1lab.tech)** (part of the **[A1Lab Ecosystem](https://a1lab.tech)**).
 
-[![Explore Forum](https://img.shields.io/badge/A1Lab_Forum-forum.a1lab.tech-04AA6D?style=flat-square)](https://forum.a1lab.tech) [![Courses & Tools](https://img.shields.io/badge/Main_Platform-a1lab.tech-111827?style=flat-square)](https://a1lab.tech) [![Indexed Guides](https://img.shields.io/badge/Indexed_Guides-543-0A66C2?style=flat-square)](https://forum.a1lab.tech)
+[![Explore Forum](https://img.shields.io/badge/A1Lab_Forum-forum.a1lab.tech-04AA6D?style=flat-square)](https://forum.a1lab.tech) [![Courses & Tools](https://img.shields.io/badge/Main_Platform-a1lab.tech-111827?style=flat-square)](https://a1lab.tech) [![Indexed Guides](https://img.shields.io/badge/Indexed_Guides-553-0A66C2?style=flat-square)](https://forum.a1lab.tech)
 
-> **Auto-Synced Every 6 Hours** | Last Updated: `2026-11-29 12:49 UTC` | Full runnable code & discussions: [https://forum.a1lab.tech](https://forum.a1lab.tech)
+> **Auto-Synced Every 6 Hours** | Last Updated: `2026-11-29 13:01 UTC` | Full runnable code & discussions: [https://forum.a1lab.tech](https://forum.a1lab.tech)
 
 ---
 
@@ -12,13 +12,23 @@ An automatically synchronized technical index of actionable programming solution
 
 - **AI & LLM (55 Guides):** [Part 1](docs/aillm.md) — [Live Forum](https://forum.a1lab.tech/c/aillm)
 - **JavaScript (252 Guides):** [Part 1](docs/javascript.md) — [Live Forum](https://forum.a1lab.tech/c/javascript)
-- **Python (235 Guides):** [Part 1](docs/python.md) — [Live Forum](https://forum.a1lab.tech/c/python)
+- **Python (245 Guides):** [Part 1](docs/python.md) — [Live Forum](https://forum.a1lab.tech/c/python)
 - **SQL (1 Guides):** [Part 1](docs/sql.md) — [Live Forum](https://forum.a1lab.tech/c/sql)
 
 ---
 
 ## 🆕 Latest 25 Published Technical Guides
 
+- **[What is the fastest way to remove all punctuation from a Python string?](https://forum.a1lab.tech/post/562/fastest-way-remove-all-punctuation-python-string)** — *Python* (`2026-11-29`)
+- **[How do you add an empty column with NaN or default values to a Pandas DataFrame?](https://forum.a1lab.tech/post/561/add-empty-column-nan-default-values-pandas-dataframe)** — *Python* (`2026-11-29`)
+- **[How do you group a Pandas DataFrame by two columns and get row counts?](https://forum.a1lab.tech/post/560/group-pandas-dataframe-two-columns-get-row-counts)** — *Python* (`2026-11-29`)
+- **[How do you install PyYAML to parse YAML files in Python?](https://forum.a1lab.tech/post/559/install-pyyaml-parse-yaml-files-python)** — *Python* (`2026-11-29`)
+- **[How do you generate a number sequence with decimal steps instead of Python's range()?](https://forum.a1lab.tech/post/558/generate-number-sequence-decimal-steps-instead-python-s-range)** — *Python* (`2026-11-29`)
+- **[What is the cleanest way to ignore expected exceptions in Python?](https://forum.a1lab.tech/post/557/cleanest-way-ignore-expected-exceptions-python)** — *Python* (`2026-11-29`)
+- **[How do you count occurrences of a specific value inside a NumPy ndarray?](https://forum.a1lab.tech/post/556/count-occurrences-specific-value-inside-numpy-ndarray)** — *Python* (`2026-11-29`)
+- **[How do you define optional and default arguments in a Python function?](https://forum.a1lab.tech/post/555/define-optional-default-arguments-python-function)** — *Python* (`2026-11-29`)
+- **[Always pass `encoding="utf-8"` explicitly to `open()` inside a `with` statement (`with open("file.txt", "w", encoding="utf-8") as f:` and `with open("file.txt", "r", encoding="utf-8") as f:`), or use](https://forum.a1lab.tech/post/554/always-pass-encoding-utf-8-explicitly-open-inside-statement-open-file-txt-w-enco)** — *Python* (`2026-11-29`)
+- **[How do you properly read and write UTF-8 encoded files in Python?](https://forum.a1lab.tech/post/553/properly-read-write-utf-8-encoded-files-python)** — *Python* (`2026-11-29`)
 - **[How do you build a Python dictionary using dictionary comprehension?](https://forum.a1lab.tech/post/552/build-python-dictionary-using-dictionary-comprehension)** — *Python* (`2026-11-29`)
 - **[How do you find HTML elements by CSS class name using BeautifulSoup or Selenium in Python?](https://forum.a1lab.tech/post/551/find-html-elements-css-class-name-using-beautifulsoup-selenium-python)** — *Python* (`2026-11-29`)
 - **[What does "object is not subscriptable" mean in Python and how do you fix it?](https://forum.a1lab.tech/post/550/object-not-subscriptable-mean-python-fix)** — *Python* (`2026-11-29`)
@@ -34,16 +44,6 @@ An automatically synchronized technical index of actionable programming solution
 - **[How do you count the frequency of unique values in a Pandas DataFrame column?](https://forum.a1lab.tech/post/540/count-frequency-unique-values-pandas-dataframe-column)** — *Python* (`2026-11-29`)
 - **[What is the cleanest way to check if a Python dictionary is empty?](https://forum.a1lab.tech/post/539/cleanest-way-check-if-python-dictionary-empty)** — *Python* (`2026-11-29`)
 - **[How do you perform a case-insensitive string comparison in Python?](https://forum.a1lab.tech/post/538/perform-case-insensitive-string-comparison-python)** — *Python* (`2026-11-29`)
-- **[How do you convert a Pandas DataFrame column to datetime dtype?](https://forum.a1lab.tech/post/537/convert-pandas-dataframe-column-datetime-dtype)** — *Python* (`2026-11-29`)
-- **[How do you print a full NumPy array without ellipsis truncation?"](https://forum.a1lab.tech/post/536/print-full-numpy-array-without-ellipsis-truncation)** — *Python* (`2026-11-29`)
-- **[How do you generate an alphabetical range of letters in Python?](https://forum.a1lab.tech/post/535/generate-alphabetical-range-letters-python)** — *Python* (`2026-11-29`)
-- **[How do you find the file path of an imported Python module?](https://forum.a1lab.tech/post/534/find-file-path-imported-python-module)** — *Python* (`2026-11-29`)
-- **[How do you adjust tick label font sizes in Matplotlib plots?](https://forum.a1lab.tech/post/533/adjust-tick-label-font-sizes-matplotlib-plots)** — *Python* (`2026-11-29`)
-- **[How do you subtract days from a date or datetime object in Python?](https://forum.a1lab.tech/post/532/subtract-days-date-datetime-object-python)** — *Python* (`2026-11-29`)
-- **[How does the % modulo operator work with positive and negative numbers in Python?](https://forum.a1lab.tech/post/531/modulo-operator-work-positive-negative-numbers-python)** — *Python* (`2026-11-29`)
-- **[How do you convert an integer to a binary string representation in Python?](https://forum.a1lab.tech/post/530/convert-integer-binary-string-representation-python)** — *Python* (`2026-11-29`)
-- **[What is setup.py used for in Python packaging and projects?](https://forum.a1lab.tech/post/529/setup-py-used-python-packaging-projects)** — *Python* (`2026-11-29`)
-- **[Why does ""SyntaxError: EOL while scanning string literal"" happen in Python?](https://forum.a1lab.tech/post/528/syntaxerror-eol-while-scanning-string-literal-happen-python)** — *Python* (`2026-11-29`)
 
 ---
 
@@ -139,8 +139,28 @@ View all **252 guides** in **[docs/javascript.md](docs/javascript.md)** or live 
 
 ## 📂 Python
 
-View all **235 guides** in **[docs/python.md](docs/python.md)** or live on **[Python Forum](https://forum.a1lab.tech/c/python)**:
+View all **245 guides** in **[docs/python.md](docs/python.md)** or live on **[Python Forum](https://forum.a1lab.tech/c/python)**:
 
+- **[What is the fastest way to remove all punctuation from a Python string?](https://forum.a1lab.tech/post/562/fastest-way-remove-all-punctuation-python-string)** *(2026-11-29)*
+  > Use text.translate(str.maketrans("", "", string.punctuation))—which builds a C-level lookup table once via str.maketrans() and strips every ASCII punctuation character in a single linear pass ($O(n)$) without...
+- **[How do you add an empty column with NaN or default values to a Pandas DataFrame?](https://forum.a1lab.tech/post/561/add-empty-column-nan-default-values-pandas-dataframe)** *(2026-11-29)*
+  > Assign a scalar value directly to a new column name—such as df["new_col"] = np.nan (or pd.NA for nullable dtypes) for missing values, or df["new_col"] = 0 / df["new_col"] = "" for a constant default—to...
+- **[How do you group a Pandas DataFrame by two columns and get row counts?](https://forum.a1lab.tech/post/560/group-pandas-dataframe-two-columns-get-row-counts)** *(2026-11-29)*
+  > Call df.groupby(["col1", "col2"], dropna=False).size().reset_index(name="count") (or df.value_counts(["col1", "col2"], dropna=False).reset_index()) to group a DataFrame by two columns and return a clean...
+- **[How do you install PyYAML to parse YAML files in Python?](https://forum.a1lab.tech/post/559/install-pyyaml-parse-yaml-files-python)** *(2026-11-29)*
+  > Install the PyYAML package from PyPI via python -m pip install PyYAML (note that the PyPI distribution name is PyYAML, while the Python import module name is lowercase yaml), and always parse YAML files with...
+- **[How do you generate a number sequence with decimal steps instead of Python's range()?](https://forum.a1lab.tech/post/558/generate-number-sequence-decimal-steps-instead-python-s-range)** *(2026-11-29)*
+  > Use numpy.linspace(start, stop, num) when you know the exact number of points you want (eliminating floating-point drift at endpoints), numpy.arange(start, stop, step) when you need a step-driven NumPy array...
+- **[What is the cleanest way to ignore expected exceptions in Python?](https://forum.a1lab.tech/post/557/cleanest-way-ignore-expected-exceptions-python)** *(2026-11-29)*
+  > Use contextlib.suppress(*exceptions) (with contextlib.suppress(FileNotFoundError): os.remove("temp.txt")) from Python's built-in contextlib module to cleanly ignore specific, expected exceptions without...
+- **[How do you count occurrences of a specific value inside a NumPy ndarray?](https://forum.a1lab.tech/post/556/count-occurrences-specific-value-inside-numpy-ndarray)** *(2026-11-29)*
+  > Use np.count_nonzero(arr == target) (or int((arr == target).sum())) to count how many elements in a NumPy ndarray equal target across the entire array in fast vectorized C code, passing axis=0 or axis=1 when...
+- **[How do you define optional and default arguments in a Python function?](https://forum.a1lab.tech/post/555/define-optional-default-arguments-python-function)** *(2026-11-29)*
+  > Assign a fallback value directly in the function signature (def greet(name: str, greeting: str = "Hello") -> str:) to make a parameter optional with a default value, placing all default parameters after...
+- **[Always pass `encoding="utf-8"` explicitly to `open()` inside a `with` statement (`with open("file.txt", "w", encoding="utf-8") as f:` and `with open("file.txt", "r", encoding="utf-8") as f:`), or use](https://forum.a1lab.tech/post/554/always-pass-encoding-utf-8-explicitly-open-inside-statement-open-file-txt-w-enco)** *(2026-11-29)*
+  > Pass encoding="utf-8" explicitly to open() inside a with context manager (with open("file.txt", "w", encoding="utf-8") as f: and with open("file.txt", "r", encoding="utf-8") as f:), or use...
+- **[How do you properly read and write UTF-8 encoded files in Python?](https://forum.a1lab.tech/post/553/properly-read-write-utf-8-encoded-files-python)** *(2026-11-29)*
+  > Always pass encoding="utf-8" explicitly to open() inside a with statement (with open("file.txt", "w", encoding="utf-8") as f: and with open("file.txt", "r", encoding="utf-8") as f:), or use...
 - **[How do you build a Python dictionary using dictionary comprehension?](https://forum.a1lab.tech/post/552/build-python-dictionary-using-dictionary-comprehension)** *(2026-11-29)*
   > Write {key_expr: value_expr for item in iterable} (optionally appending if condition at the end to filter entries) to construct a new Python dictionary in a single, readable, C-optimized expression without...
 - **[How do you find HTML elements by CSS class name using BeautifulSoup or Selenium in Python?](https://forum.a1lab.tech/post/551/find-html-elements-css-class-name-using-beautifulsoup-selenium-python)** *(2026-11-29)*
@@ -161,26 +181,6 @@ View all **235 guides** in **[docs/python.md](docs/python.md)** or live on **[Py
   > Pass the dictionary to urllib.parse.urlencode(params) from Python's built-in urllib.parse module to serialize keys and values into a percent-encoded query string ("key1=val1&key2=val2"), setting doseq=True...
 - **[Does Python's time.time() return UTC or local epoch time?](https://forum.a1lab.tech/post/543/python-s-time-time-return-utc-local-epoch-time)** *(2026-11-29)*
   > time.time() returns UTC-based Unix epoch seconds—specifically the number of seconds (as a float) elapsed since 1970-01-01T00:00:00Z (UTC), completely independent of your machine's local timezone or Daylight...
-- **[How do you resize an image in Pillow (PIL) while preserving its aspect ratio?](https://forum.a1lab.tech/post/542/resize-image-pillow-pil-while-preserving-its-aspect-ratio)** *(2026-11-29)*
-  > Call img.thumbnail((max_width, max_height), Image.Resampling.LANCZOS) to shrink an image in-place so it fits cleanly inside a bounding box without distorting proportions, or use ImageOps.contain(img...
-- **[How do you slice and access the i-th column of a 2D NumPy array?](https://forum.a1lab.tech/post/541/slice-access-th-column-2d-numpy-array)** *(2026-11-29)*
-  > Index the 2D array with arr[:, i] (using : to select all rows along axis 0 and integer i along axis 1) to obtain a zero-copy 1D view of the $i$-th column in $O(1)$ time, or use arr[:, i:i+1] (or arr[:, [i]])...
-- **[How do you count the frequency of unique values in a Pandas DataFrame column?](https://forum.a1lab.tech/post/540/count-frequency-unique-values-pandas-dataframe-column)** *(2026-11-29)*
-  > Call df["col"].value_counts(dropna=False) on the target Series to return a descending-sorted Series mapping each unique value to its occurrence count, passing normalize=True when you want relative proportions...
-- **[What is the cleanest way to check if a Python dictionary is empty?](https://forum.a1lab.tech/post/539/cleanest-way-check-if-python-dictionary-empty)** *(2026-11-29)*
-  > Use truth-value testing directly with if not my_dict: (or if my_dict: to check if non-empty), which is the idiomatic PEP 8 standard in Python and runs in $O(1)$ constant time by inspecting the dictionary's...
-- **[How do you perform a case-insensitive string comparison in Python?](https://forum.a1lab.tech/post/538/perform-case-insensitive-string-comparison-python)** *(2026-11-29)*
-  > Normalize both strings with .casefold() (a.casefold() == b.casefold()) for accurate Unicode-wide case-insensitive equality (including characters like German "ß" $\leftrightarrow$ "ss" and Greek "ς"...
-- **[How do you convert a Pandas DataFrame column to datetime dtype?](https://forum.a1lab.tech/post/537/convert-pandas-dataframe-column-datetime-dtype)** *(2026-11-29)*
-  > Call pd.to_datetime(df["col"], errors="coerce") and assign it back to the column (df["col"] = pd.to_datetime(df["col"], errors="coerce")), passing format="%Y-%m-%d" (or format="ISO8601" / format="mixed" in...
-- **[How do you print a full NumPy array without ellipsis truncation?"](https://forum.a1lab.tech/post/536/print-full-numpy-array-without-ellipsis-truncation)** *(2026-11-29)*
-  > Wrap your print() call in NumPy's with np.printoptions(threshold=np.inf): context manager (or call np.set_printoptions(threshold=np.inf) globally) so NumPy prints every element instead of inserting ...
-- **[How do you generate an alphabetical range of letters in Python?](https://forum.a1lab.tech/post/535/generate-alphabetical-range-letters-python)** *(2026-11-29)*
-  > Import string.ascii_lowercase ('abcdefghijklmnopqrstuvwxyz') or string.ascii_uppercase ('ABCDEFGHIJKLMNOPQRSTUVWXYZ') from Python's built-in string module and slice it for standard English alphabets—or build a...
-- **[How do you find the file path of an imported Python module?](https://forum.a1lab.tech/post/534/find-file-path-imported-python-module)** *(2026-11-29)*
-  > Inspect the module's __file__ attribute (import requests; print(requests.__file__)) or call importlib.util.find_spec("module_name").origin (which resolves the file path *without* executing or importing the...
-- **[How do you adjust tick label font sizes in Matplotlib plots?](https://forum.a1lab.tech/post/533/adjust-tick-label-font-sizes-matplotlib-plots)** *(2026-11-29)*
-  > Call ax.tick_params(axis="both", labelsize=12) (or plt.xticks(fontsize=12) / plt.yticks(fontsize=12) in pyplot state-machine code) to resize tick labels on a specific plot, or set...
 
 ## 📂 SQL
 
