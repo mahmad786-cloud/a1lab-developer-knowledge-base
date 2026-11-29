@@ -8,24 +8,16 @@ from datetime import datetime, timezone
 from email.utils import format_datetime
 from pathlib import Path
 
-import requests
-
 SITE_URL = "https://forum.a1lab.tech"
 MAIN_SITE_URL = "https://a1lab.tech"
 API_BASE = f"{SITE_URL}/api/v3/post/list"
 INDEXNOW_ENDPOINT = "https://api.indexnow.org/indexnow"
 INDEXNOW_KEY = "a3071ef3c90e4c4f8dc77102aba3d500"
 LINKS_PER_SHARD = 500
-DIGEST_BATCH_SIZE = 10
-
-DEVTO_API_URL = "https://" + "dev.to/api/articles"
 GITHUB_RAW_FEED_URL = "https://raw.githubusercontent.com/mahmad786-cloud/a1lab-developer-knowledge-base/main/feed.xml"
 
-DEVTO_API_KEY = os.environ.get("DEVTO_API_KEY", "").strip()
 HF_TOKEN = os.environ.get("HF_TOKEN", "").strip()
 HF_DATASET_REPO = os.environ.get("HF_DATASET_REPO", "").strip()
-
-STATE_FILE = Path("data/syndication_state.json")
 
 STOP_WORDS = {
     "a", "an", "the", "is", "are", "was", "were", "do", "does", "did",
@@ -152,23 +144,6 @@ def generate_rss_feed(recent_posts: list[dict]) -> None:
     Path("feed.xml").write_text(rss_content, encoding="utf-8")
 
 
-def load_state() -> dict:
-    if STATE_FILE.exists():
-        try:
-            data = json.loads(STATE_FILE.read_text(encoding="utf-8"))
-            data.setdefault("digested_ids", [])
-            data.setdefault("digest_issue", 0)
-            return data
-        except Exception:
-            pass
-    return {"digested_ids": [], "digest_issue": 0}
-
-
-def save_state(state: dict) -> None:
-    STATE_FILE.parent.mkdir(parents=True, exist_ok=True)
-    STATE_FILE.write_text(json.dumps(state, indent=2), encoding="utf-8")
-
-
 def submit_to_indexnow(urls: list[str]) -> None:
     if not INDEXNOW_KEY or not urls:
         return
@@ -261,70 +236,6 @@ def sync_to_huggingface(recent_posts: list[dict], now_utc: str) -> None:
         print(f"Hugging Face dataset synced successfully: {HF_DATASET_REPO} ({len(recent_posts)} records)")
     except Exception as e:
         print(f"Hugging Face sync error: {e}")
-
-
-def build_digest_markdown(issue_num: int, batch: list[dict], total_posts: int) -> tuple[str, str]:
-    date_str = datetime.now(timezone.utc).strftime("%b %d, %Y")
-    title = f"A1Lab Engineering Digest #{issue_num}: {len(batch)} New Developer Solutions & Code Guides ({date_str})"
-
-    body = [
-        f"Welcome to **Issue #{issue_num}** of the **A1Lab Engineering Digest** — a curated roundup of the latest programming solutions, debugging workflows, and architectural discussions from **[A1Lab Developer Forum]({SITE_URL})** (now indexing **{total_posts}+** technical guides).",
-        "",
-        "Each entry below includes a concise takeaway. Click any title to view the **full runnable code, step-by-step explanation, and community discussion** on the canonical forum thread.",
-        "",
-        "---",
-        "",
-    ]
-
-    for idx, p in enumerate(batch, start=1):
-        body.append(f"### {idx}. [{p['title']}]({p['url']})")
-        body.append(f"**Category:** `{p['community']}` | **Published:** `{p['published']}`")
-        if p["teaser"]:
-            body.append(f"> {p['teaser']}")
-        body.append(f"👉 **[Read Full Code & Solution on A1Lab Forum →]({p['url']})**")
-        body.append("")
-
-    body.extend([
-        "---",
-        "",
-        f"### Explore More Engineering Resources",
-        f"- **Browse All {total_posts}+ Technical Q&As:** [{SITE_URL}]({SITE_URL})",
-        f"- **Developer Tools & Courses:** [{MAIN_SITE_URL}]({MAIN_SITE_URL})",
-    ])
-
-    return title, "\n".join(body).strip()
-
-
-def publish_to_devto(title: str, markdown_body: str, canonical_url: str) -> bool:
-    if not DEVTO_API_KEY:
-        print("DEVTO_API_KEY not configured; skipping Dev.to.")
-        return False
-
-    payload = {
-        "article": {
-            "title": title,
-            "published": True,
-            "body_markdown": markdown_body,
-            "canonical_url": canonical_url,
-            "tags": ["programming", "webdev", "javascript", "python"],
-        }
-    }
-    headers = {
-        "Content-Type": "application/json",
-        "api-key": DEVTO_API_KEY,
-        "User-Agent": "A1Lab-Digest-Publisher/1.0",
-    }
-
-    try:
-        resp = requests.post(DEVTO_API_URL, json=payload, headers=headers, timeout=25)
-        if resp.status_code in (200, 201):
-            print(f"Dev.to digest published: {resp.json().get('url')}")
-            return True
-        print(f"Dev.to publish failed ({resp.status_code}): {resp.text[:300]}")
-        return False
-    except Exception as e:
-        print(f"Dev.to publish error: {e}")
-        return False
 
 
 def main() -> None:
@@ -482,23 +393,6 @@ def main() -> None:
 
     submit_to_indexnow([p["url"] for p in recent_posts])
     sync_to_huggingface(recent_posts, now_utc)
-
-    state = load_state()
-    devto_ids = set(state.get("digested_ids", []))
-    devto_undigested = [p for p in reversed(recent_posts) if p["id"] not in devto_ids]
-    if len(devto_undigested) >= DIGEST_BATCH_SIZE:
-        batch = devto_undigested[:DIGEST_BATCH_SIZE]
-        next_issue = int(state.get("digest_issue", 0)) + 1
-        digest_title, digest_md = build_digest_markdown(next_issue, batch, total_posts)
-        if publish_to_devto(digest_title, digest_md, batch[0]["url"]):
-            for item in batch:
-                devto_ids.add(item["id"])
-            state["digested_ids"] = sorted(devto_ids)
-            state["digest_issue"] = next_issue
-            save_state(state)
-            print(f"Dev.to Digest Issue #{next_issue} recorded ({len(batch)} posts).")
-    else:
-        print(f"Dev.to waiting for {DIGEST_BATCH_SIZE} new posts ({len(devto_undigested)} queued).")
 
 
 if __name__ == "__main__":
