@@ -215,10 +215,10 @@ def sync_to_huggingface(recent_posts: list[dict], now_utc: str) -> None:
             f"- **Last Synced:** `{now_utc}`",
             f"- **Total Indexed Threads:** `{len(recent_posts)}`",
             "",
-            "## Latest Technical Guides",
+            "## All Indexed Technical Guides",
             "",
         ]
-        for p in recent_posts[:50]:
+        for p in recent_posts:
             readme_lines.append(f"- **[{p['title']}]({p['url']})** *({p['community']}, {p['published']})*")
             if p["teaser"]:
                 readme_lines.append(f"  - {p['teaser']}")
