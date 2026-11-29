@@ -23,7 +23,7 @@ jobs:
       - name: Install Hugging Face Hub
         run: pip install --quiet huggingface_hub
 
-      - name: Sync GitHub, RSS Feed, IndexNow & Hugging Face
+      - name: Sync GitHub, RSS Feed, IndexNow, Hugging Face & Telegra.ph
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
           HF_DATASET_REPO: ${{ secrets.HF_DATASET_REPO }}
@@ -33,8 +33,8 @@ jobs:
         run: |
           git config user.name "A1Lab Sync Bot"
           git config user.email "bot@a1lab.tech"
-          mkdir -p docs
-          git add -A README.md llms.txt feed.xml docs
-          git diff --staged --quiet || git commit -m "chore: auto-sync technical Q&A, RSS feed & dataset"
+          mkdir -p docs data
+          git add -A README.md llms.txt feed.xml docs data
+          git diff --staged --quiet || git commit -m "chore: auto-sync Q&A index, RSS, dataset & Telegraph digest"
           git pull --rebase origin main || true
           git push origin main
