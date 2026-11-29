@@ -1,4 +1,5 @@
 import json
+import math
 import re
 import urllib.request
 from pathlib import Path
@@ -7,7 +8,9 @@ from datetime import datetime, timezone
 SITE_URL = "https://forum.a1lab.tech"
 MAIN_SITE_URL = "https://a1lab.tech"
 API_BASE = f"{SITE_URL}/api/v3/post/list"
+INDEXNOW_ENDPOINT = "https://api.indexnow.org/indexnow"
 INDEXNOW_KEY = "a3071ef3c90e4c4f8dc77102aba3d500"
+LINKS_PER_SHARD = 500
 
 STOP_WORDS = {
     "a", "an", "the", "is", "are", "was", "were", "do", "does", "did",
@@ -23,26 +26,29 @@ def make_canonical_slug(title: str) -> str:
     slug = "-".join(chosen)[:80].strip("-")
     return slug or "post"
 
-def fetch_all_posts(max_pages: int = 10) -> list[dict]:
+def fetch_all_posts() -> list[dict]:
+    """Fetches every single published post without any upper page limit."""
     all_posts = []
     seen_ids = set()
+    page = 1
 
-    for page in range(1, max_pages + 1):
+    while True:
         url = f"{API_BASE}?sort=New&limit=50&page={page}"
         req = urllib.request.Request(
             url,
             headers={
-                "User-Agent": "A1Lab-KnowledgeBase-Sync/2.0 (+https://forum.a1lab.tech)",
+                "User-Agent": "A1Lab-KnowledgeBase-Sync/3.0 (+https://forum.a1lab.tech)",
                 "Accept": "application/json",
             },
         )
-        with urllib.request.urlopen(req, timeout=25) as resp:
+        with urllib.request.urlopen(req, timeout=30) as resp:
             payload = json.loads(resp.read().decode("utf-8"))
 
         batch = payload.get("posts", [])
         if not batch:
             break
 
+        new_in_batch = 0
         for item in batch:
             post = item.get("post", {})
             pid = post.get("id")
@@ -52,9 +58,11 @@ def fetch_all_posts(max_pages: int = 10) -> list[dict]:
                 continue
             seen_ids.add(pid)
             all_posts.append(item)
+            new_in_batch += 1
 
-        if len(batch) < 50:
+        if new_in_batch == 0 or len(batch) < 50:
             break
+        page += 1
 
     return all_posts
 
@@ -63,7 +71,6 @@ def extract_clean_teaser(body: str, max_len: int = 190) -> str:
         line = raw_line.strip()
         if not line or line.startswith(("#", "```", "---", "|", ">", "!", "- ", "* ")):
             continue
-        # Strip inline markdown formatting for crisp plain-text summary
         clean = re.sub(r"`([^`]+)`", r"\1", line)
         clean = re.sub(r"\*\*([^*]+)\*\*", r"\1", clean)
         clean = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", clean)
@@ -91,7 +98,7 @@ def submit_to_indexnow(urls: list[str]) -> None:
         }).encode("utf-8")
 
         req = urllib.request.Request(
-            "[https://api.indexnow.org/indexnow](https://api.indexnow.org/indexnow)",
+            INDEXNOW_ENDPOINT,
             data=payload,
             headers={"Content-Type": "application/json; charset=utf-8"},
             method="POST",
@@ -130,6 +137,7 @@ def main() -> None:
             "teaser": teaser,
             "published": published,
             "community": cname,
+            "community_slug": cslug,
             "community_url": f"{SITE_URL}/c/{cslug}",
             "comments": comments_count,
         }
@@ -138,6 +146,49 @@ def main() -> None:
 
     total_posts = len(recent_posts)
     now_utc = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+
+    docs_dir = Path("docs")
+    docs_dir.mkdir(exist_ok=True)
+    for old_file in docs_dir.glob("*.md"):
+        old_file.unlink()
+
+    category_shard_map: dict[str, list[str]] = {}
+
+    # Split each category into 500-link shards so GitHub never truncates large files
+    for cname, c_entries in sorted(by_community.items()):
+        cslug = c_entries[0]["community_slug"]
+        c_url = c_entries[0]["community_url"]
+        total_shards = max(1, math.ceil(len(c_entries) / LINKS_PER_SHARD))
+        shard_files = []
+
+        for shard_idx in range(total_shards):
+            start = shard_idx * LINKS_PER_SHARD
+            chunk = c_entries[start : start + LINKS_PER_SHARD]
+            filename = f"{cslug}.md" if shard_idx == 0 else f"{cslug}-page-{shard_idx + 1}.md"
+            shard_files.append(filename)
+
+            cat_lines = [
+                f"# 📂 {cname} — A1Lab Developer Knowledge Base (Part {shard_idx + 1}/{total_shards})",
+                "",
+                f"> Live Forum Category: **[{cname} on A1Lab Forum]({c_url})** | Guides in this part: **{len(chunk)}** / **{len(c_entries)}** | Last Synced: `{now_utc}`",
+                "",
+            ]
+            if total_shards > 1:
+                nav_links = []
+                for idx in range(total_shards):
+                    fname = f"{cslug}.md" if idx == 0 else f"{cslug}-page-{idx + 1}.md"
+                    nav_links.append(f"[Part {idx + 1}]({fname})")
+                cat_lines.append("**Parts:** " + " · ".join(nav_links))
+                cat_lines.append("")
+
+            cat_lines.extend(["---", ""])
+            for p in chunk:
+                cat_lines.append(f"- **[{p['title']}]({p['url']})** *({p['published']})*")
+                if p["teaser"]:
+                    cat_lines.append(f"  > {p['teaser']}")
+            (docs_dir / filename).write_text("\n".join(cat_lines).strip() + "\n", encoding="utf-8")
+
+        category_shard_map[cname] = shard_files
 
     lines = [
         "# 🚀 A1Lab Developer Knowledge Base — Live Q&A & Engineering Index",
@@ -152,24 +203,27 @@ def main() -> None:
         "",
         "---",
         "",
-        "## 📌 Table of Contents",
+        "## 📌 Complete Knowledge Base Archives",
         "",
-        "- [🆕 Latest Published Technical Guides](#-latest-published-technical-guides)",
     ]
 
     for cname in sorted(by_community.keys()):
-        anchor = re.sub(r"[^a-z0-9]+", "-", cname.lower()).strip("-")
-        lines.append(f"- [📂 {cname} ({len(by_community[cname])})](#-{anchor})")
+        c_entries = by_community[cname]
+        c_url = c_entries[0]["community_url"]
+        shard_links = " · ".join(
+            f"[Part {i + 1}](docs/{fname})" for i, fname in enumerate(category_shard_map[cname])
+        )
+        lines.append(f"- **{cname} ({len(c_entries)} Guides):** {shard_links} — [Live Forum]({c_url})")
 
     lines.extend([
         "",
         "---",
         "",
-        "## 🆕 Latest Published Technical Guides",
+        "## 🆕 Latest 25 Published Technical Guides",
         "",
     ])
 
-    for p in recent_posts[:10]:
+    for p in recent_posts[:25]:
         lines.append(f"- **[{p['title']}]({p['url']})** — *{p['community']}* (`{p['published']}`)")
 
     lines.extend(["", "---", ""])
@@ -177,11 +231,12 @@ def main() -> None:
     for cname in sorted(by_community.keys()):
         c_entries = by_community[cname]
         c_url = c_entries[0]["community_url"]
+        first_shard = category_shard_map[cname][0]
         lines.append(f"## 📂 {cname}")
         lines.append("")
-        lines.append(f"Browse all discussions in **[{cname} on A1Lab Forum]({c_url})**:")
+        lines.append(f"View all **{len(c_entries)} guides** in **[docs/{first_shard}](docs/{first_shard})** or live on **[{cname} Forum]({c_url})**:")
         lines.append("")
-        for p in c_entries:
+        for p in c_entries[:20]:
             lines.append(f"- **[{p['title']}]({p['url']})** *({p['published']})*")
             if p["teaser"]:
                 lines.append(f"  > {p['teaser']}")
@@ -189,7 +244,7 @@ def main() -> None:
 
     Path("README.md").write_text("\n".join(lines).strip() + "\n", encoding="utf-8")
 
-    # Also generate a clean machine-readable llms.txt mirror for GEO / AI crawlers
+    # Machine-readable llms.txt mirror for GEO / AI crawlers
     llms_lines = [
         "# A1Lab Developer Forum — Curated Technical Knowledge Index",
         f"> Canonical Source: {SITE_URL}",
