@@ -2,9 +2,9 @@
 
 An automatically synchronized technical index of actionable programming solutions, code examples, and developer discussions published on **[A1Lab Developer Forum](https://forum.a1lab.tech)** (part of the **[A1Lab Ecosystem](https://a1lab.tech)**).
 
-[![Explore Forum](https://img.shields.io/badge/A1Lab_Forum-forum.a1lab.tech-04AA6D?style=flat-square)](https://forum.a1lab.tech) [![Courses & Tools](https://img.shields.io/badge/Main_Platform-a1lab.tech-111827?style=flat-square)](https://a1lab.tech) [![Indexed Guides](https://img.shields.io/badge/Indexed_Guides-396-0A66C2?style=flat-square)](https://forum.a1lab.tech)
+[![Explore Forum](https://img.shields.io/badge/A1Lab_Forum-forum.a1lab.tech-04AA6D?style=flat-square)](https://forum.a1lab.tech) [![Courses & Tools](https://img.shields.io/badge/Main_Platform-a1lab.tech-111827?style=flat-square)](https://a1lab.tech) [![Indexed Guides](https://img.shields.io/badge/Indexed_Guides-425-0A66C2?style=flat-square)](https://forum.a1lab.tech)
 
-> **Auto-Synced Every 6 Hours** | Last Updated: `2026-11-28 23:02 UTC` | Full runnable code & discussions: [https://forum.a1lab.tech](https://forum.a1lab.tech)
+> **Auto-Synced Every 6 Hours** | Last Updated: `2026-11-29 04:16 UTC` | Full runnable code & discussions: [https://forum.a1lab.tech](https://forum.a1lab.tech)
 
 ---
 
@@ -12,23 +12,23 @@ An automatically synchronized technical index of actionable programming solution
 
 - [🆕 Latest Published Technical Guides](#-latest-published-technical-guides)
 - [📂 AI & LLM (55)](#-ai-llm)
-- [📂 JavaScript (179)](#-javascript)
+- [📂 JavaScript (208)](#-javascript)
 - [📂 Python (162)](#-python)
 
 ---
 
 ## 🆕 Latest Published Technical Guides
 
-- **[How do you verify whether PyTorch is actively using the GPU?](https://forum.a1lab.tech/post/403/verify-whether-pytorch-actively-using-gpu)** — *Python* (`2026-11-28`)
-- **[How do you write an inline conditional if-else expression inside a Python print() call?](https://forum.a1lab.tech/post/402/write-inline-conditional-if-else-expression-inside-python-print-call)** — *Python* (`2026-11-28`)
-- **[When and how should you use the assert statement in Python?](https://forum.a1lab.tech/post/401/should-use-assert-statement-python)** — *Python* (`2026-11-28`)
-- **[What are the best ways to interpolate variables inside a string in Python?](https://forum.a1lab.tech/post/400/best-ways-interpolate-variables-inside-string-python)** — *Python* (`2026-11-28`)
-- **[Why does open() fail to create a file if the directory or mode is wrong in Python?](https://forum.a1lab.tech/post/399/open-fail-create-file-if-directory-mode-wrong-python)** — *Python* (`2026-11-28`)
-- **[How do you get and change the current working directory in Python](https://forum.a1lab.tech/post/398/get-change-current-working-directory-python)** — *Python* (`2026-11-28`)
-- **[How do you customize how class instances print using __str__ in Python?](https://forum.a1lab.tech/post/397/customize-class-instances-print-using-str-python)** — *Python* (`2026-11-28`)
-- **[How do you convert a string like "True" or "False" into a Python boolean?](https://forum.a1lab.tech/post/396/convert-string-like-true-false-python-boolean)** — *Python* (`2026-11-28`)
-- **[How do you make a Python script wait for a keypress?](https://forum.a1lab.tech/post/395/make-python-script-wait-keypress)** — *Python* (`2026-11-28`)
-- **[How do you calculate Euclidean distance between two vectors using NumPy?](https://forum.a1lab.tech/post/394/calculate-euclidean-distance-between-two-vectors-using-numpy)** — *Python* (`2026-11-28`)
+- **[How do you hide or show HTML elements cleanly using vanilla JavaScript?](https://forum.a1lab.tech/post/434/hide-show-html-elements-cleanly-using-vanilla-javascript)** — *JavaScript* (`2026-11-29`)
+- **[How do you programmatically set the selected value of an HTML select dropdown in JavaScript?](https://forum.a1lab.tech/post/433/programmatically-set-selected-value-html-select-dropdown-javascript)** — *JavaScript* (`2026-11-29`)
+- **[How do you filter an array of JavaScript objects based on property conditions?](https://forum.a1lab.tech/post/432/filter-array-javascript-objects-based-property-conditions)** — *JavaScript* (`2026-11-29`)
+- **[How do you automatically scroll a webpage or container to the bottom in JavaScript?](https://forum.a1lab.tech/post/431/automatically-scroll-webpage-container-bottom-javascript)** — *JavaScript* (`2026-11-29`)
+- **[How do you conditionally show or hide components and elements in React?](https://forum.a1lab.tech/post/430/conditionally-show-hide-components-elements-react)** — *JavaScript* (`2026-11-29`)
+- **[How do you safely check if an object has a specific own property in JavaScript?](https://forum.a1lab.tech/post/429/safely-check-if-object-has-specific-own-property-javascript)** — *JavaScript* (`2026-11-29`)
+- **[How do you check if an HTML element exists and is visible in the DOM?](https://forum.a1lab.tech/post/428/check-if-html-element-exists-visible-dom)** — *JavaScript* (`2026-11-29`)
+- **[How do you pause execution for a few seconds in Node.js using async/await?](https://forum.a1lab.tech/post/427/pause-execution-few-seconds-node-js-using-async-await)** — *JavaScript* (`2026-11-29`)
+- **[How do you stop a running setInterval() timer in JavaScript using clearInterval()?](https://forum.a1lab.tech/post/426/stop-running-setinterval-timer-javascript-using-clearinterval)** — *JavaScript* (`2026-11-29`)
+- **[How do you set, read, and delete browser cookies in JavaScript and jQuery?](https://forum.a1lab.tech/post/425/set-read-delete-browser-cookies-javascript-jquery)** — *JavaScript* (`2026-11-29`)
 
 ---
 
@@ -151,6 +151,64 @@ Browse all discussions in **[AI & LLM on A1Lab Forum](https://forum.a1lab.tech/c
 
 Browse all discussions in **[JavaScript on A1Lab Forum](https://forum.a1lab.tech/c/javascript)**:
 
+- **[How do you hide or show HTML elements cleanly using vanilla JavaScript?](https://forum.a1lab.tech/post/434/hide-show-html-elements-cleanly-using-vanilla-javascript)** *(2026-11-29)*
+  > To hide or show HTML elements cleanly using vanilla JavaScript, toggle a dedicated CSS class (such as .is-hidden) or the HTML hidden attribute (el.hidden = true / el.hidden = false) rather...
+- **[How do you programmatically set the selected value of an HTML select dropdown in JavaScript?](https://forum.a1lab.tech/post/433/programmatically-set-selected-value-html-select-dropdown-javascript)** *(2026-11-29)*
+  > To programmatically set the selected value of an HTML <select> element in JavaScript, assign the matching option value to selectElement.value = newValue—or set option.selected = true on a...
+- **[How do you filter an array of JavaScript objects based on property conditions?](https://forum.a1lab.tech/post/432/filter-array-javascript-objects-based-property-conditions)** *(2026-11-29)*
+  > To filter an array of JavaScript objects based on property conditions, call Array.prototype.filter() with a predicate callback that inspects each object's properties and returns true for...
+- **[How do you automatically scroll a webpage or container to the bottom in JavaScript?](https://forum.a1lab.tech/post/431/automatically-scroll-webpage-container-bottom-javascript)** *(2026-11-29)*
+  > To automatically scroll a webpage or scrollable container to the bottom in JavaScript, set scrollTop = scrollHeight on the container (or document.documentElement for the page) for an...
+- **[How do you conditionally show or hide components and elements in React?](https://forum.a1lab.tech/post/430/conditionally-show-hide-components-elements-react)** *(2026-11-29)*
+  > To conditionally show or hide components and elements in React, evaluate a boolean or state condition directly inside JSX using && (logical AND) or a ternary operator (condition ? <A />...
+- **[How do you safely check if an object has a specific own property in JavaScript?](https://forum.a1lab.tech/post/429/safely-check-if-object-has-specific-own-property-javascript)** *(2026-11-29)*
+  > To safely check if an object has a specific own property in JavaScript, call Object.hasOwn(obj, propKey) (preferred in modern environments, ES2022+) or...
+- **[How do you check if an HTML element exists and is visible in the DOM?](https://forum.a1lab.tech/post/428/check-if-html-element-exists-visible-dom)** *(2026-11-29)*
+  > To check if an HTML element exists and is visible in the DOM in JavaScript, first verify the element reference is not null or undefined (and optionally check el.isConnected if it must be...
+- **[How do you pause execution for a few seconds in Node.js using async/await?](https://forum.a1lab.tech/post/427/pause-execution-few-seconds-node-js-using-async-await)** *(2026-11-29)*
+  > To pause execution for a few seconds in Node.js using async/await, await a Promise that resolves after a setTimeout() delay—either by importing setTimeout from node:timers/promises...
+- **[How do you stop a running setInterval() timer in JavaScript using clearInterval()?](https://forum.a1lab.tech/post/426/stop-running-setinterval-timer-javascript-using-clearinterval)** *(2026-11-29)*
+  > To stop a running setInterval() timer in JavaScript using clearInterval(), store the numeric/handle timer ID returned by setInterval() in a variable (such as let intervalId = null) and pass...
+- **[How do you set, read, and delete browser cookies in JavaScript and jQuery?](https://forum.a1lab.tech/post/425/set-read-delete-browser-cookies-javascript-jquery)** *(2026-11-29)*
+  > To set, read, and delete browser cookies in vanilla JavaScript, work with document.cookie—assigning a formatted string (name=value; path=/; max-age=...; SameSite=Lax) to write or overwrite...
+- **[How do you check whether an object property is undefined in JavaScript?](https://forum.a1lab.tech/post/424/check-whether-object-property-undefined-javascript)** *(2026-11-29)*
+  > To check whether an object property is undefined in JavaScript, test obj.prop === undefined or typeof obj.prop === "undefined", and use optional chaining (obj?.nested?.prop === undefined)...
+- **[How do you initialize a JavaScript array with a fixed length and default values?](https://forum.a1lab.tech/post/423/initialize-javascript-array-fixed-length-default-values)** *(2026-11-29)*
+  > To initialize a JavaScript array with a fixed length and default values, create an array of length n with new Array(n) or Array.from({ length: n }, ...) and populate it using .fill(value)...
+- **[How do you remove the last element from a JavaScript array?](https://forum.a1lab.tech/post/422/remove-last-element-javascript-array)** *(2026-11-29)*
+  > To remove the last element from a JavaScript array, call Array.prototype.pop() when mutating the array in place is acceptable, or use a non-mutating approach like Array.prototype.slice(0...
+- **[How do you format a JavaScript Date object as a YYYYMMDD string?](https://forum.a1lab.tech/post/421/format-javascript-date-object-yyyymmdd-string)** *(2026-11-29)*
+  > To format a JavaScript Date object as a YYYYMMDD string, extract the year, month, and day components using either local time (getFullYear(), getMonth() + 1, getDate()) or UTC...
+- **[How do you extract distinct unique values from an array of objects in JavaScript?](https://forum.a1lab.tech/post/420/extract-distinct-unique-values-array-objects-javascript)** *(2026-11-29)*
+  > To extract distinct unique values from an array of objects in JavaScript, map each object to the target property or derived key and pass the resulting list into a Set (converting back to an...
+- **[How do you convert a decimal integer to a hexadecimal string in JavaScript?](https://forum.a1lab.tech/post/419/convert-decimal-integer-hexadecimal-string-javascript)** *(2026-11-29)*
+  > To convert a decimal integer to a hexadecimal string in JavaScript, call num.toString(16) for standard safe integers (or bigIntVal.toString(16) for BigInt values), and use .toUpperCase() or...
+- **[How do you toggle showing and hiding a div element using JavaScript?](https://forum.a1lab.tech/post/418/toggle-showing-hiding-div-element-using-javascript)** *(2026-11-29)*
+  > To toggle showing and hiding an HTML <div> element in JavaScript, toggle a dedicated CSS class (such as .is-hidden with display: none) via element.classList.toggle(...) or read and update...
+- **[How do you get the full month name from a JavaScript Date object?](https://forum.a1lab.tech/post/417/get-full-month-name-javascript-date-object)** *(2026-11-29)*
+  > To get the full month name from a JavaScript Date object, call date.toLocaleString(locale, { month: "long" }) (or Intl.DateTimeFormat(locale, { month: "long" }).format(date)), passing an...
+- **[How do you generate and download a PDF from an HTML div in JavaScript?](https://forum.a1lab.tech/post/416/generate-download-pdf-html-div-javascript)** *(2026-11-29)*
+  > To generate and download a PDF from a specific HTML <div> in JavaScript, capture and render the element into a PDF document using a client-side library—such as html2pdf.js (which combines...
+- **[Why does the browser throw "Uncaught ReferenceError: require is not defined" and how do you fix it?](https://forum.a1lab.tech/post/415/browser-throw-uncaught-referenceerror-require-not-defined-fix)** *(2026-11-29)*
+  > Browsers throw Uncaught ReferenceError: require is not defined because require() is a CommonJS module-loading function built into runtimes like Node.js, not a native global function in...
+- **[How do you add a time delay before executing code using setTimeout in JavaScript?](https://forum.a1lab.tech/post/414/add-time-delay-before-executing-code-using-settimeout-javascript)** *(2026-11-29)*
+  > To add a time delay before executing code in JavaScript, pass a callback function and a delay in milliseconds to setTimeout(callback, delayMs, ...args).
+- **[How do you declare a global variable from inside a JavaScript function?](https://forum.a1lab.tech/post/413/declare-global-variable-inside-javascript-function)** *(2026-11-29)*
+  > To create or expose a global variable from inside a JavaScript function, assign a property explicitly on globalThis (the standard cross-environment global object in browsers, Node.js, and...
+- **[How do you test whether a string matches a regular expression in JavaScript?](https://forum.a1lab.tech/post/412/test-whether-string-matches-regular-expression-javascript)** *(2026-11-29)*
+  > To test whether a string matches a regular expression in JavaScript, use regex.test(str) when you only need a boolean (true or false), or str.match(regex) / str.matchAll(regex) when you...
+- **[How do you validate whether a value is a decimal number in JavaScript?](https://forum.a1lab.tech/post/411/validate-whether-value-decimal-number-javascript)** *(2026-11-29)*
+  > In JavaScript, validating a decimal number depends on whether you are checking a numeric primitive (number) or a formatted text input (string) such as an HTML form field or API payload.
+- **[How do you sort the keys or values of a JavaScript object?](https://forum.a1lab.tech/post/410/sort-keys-values-javascript-object)** *(2026-11-29)*
+  > Plain JavaScript objects do not have a built-in .sort() method like arrays, and property order in objects follows specific ECMAScript rules (integer-like keys in ascending numeric order...
+- **[How do you execute a JavaScript function automatically when a webpage loads?](https://forum.a1lab.tech/post/409/execute-javascript-function-automatically-webpage-loads)** *(2026-11-29)*
+  > To execute a JavaScript function automatically when a webpage loads, attach it to the DOMContentLoaded event (which fires once the HTML document is parsed and the DOM is ready, before...
+- **[How do you check if a JavaScript variable is an array and not empty?](https://forum.a1lab.tech/post/407/check-if-javascript-variable-array-not-empty)** *(2026-11-29)*
+  > To check if a JavaScript variable is a non-empty array, call Array.isArray(value) first and then verify value.length > 0.
+- **[When and how can JavaScript close the current browser tab with window.close()?](https://forum.a1lab.tech/post/406/javascript-close-current-browser-tab-window-close)** *(2026-11-29)*
+  > In JavaScript, window.close() closes the current browsing context (such as a browser tab or popup window), but modern browsers restrict it to windows or tabs opened by script (such as via...
+- **[How do you get the ID of the HTML element that triggered an event in JavaScript?](https://forum.a1lab.tech/post/405/get-id-html-element-triggered-event-javascript)** *(2026-11-29)*
+  > To get the id of the HTML element that triggered an event in JavaScript, read event.currentTarget.id (the element to which the event listener is attached) or event.target.id (the deepest...
 - **[How do you extract the last N characters of a string in JavaScript?](https://forum.a1lab.tech/post/351/extract-last-n-characters-string-javascript)** *(2026-11-28)*
   > To extract the last n characters of a string in JavaScript without mutating the source string, validate that text is a string and count is a non-negative integer, handle count === 0...
 - **[How do you convert a JavaScript Date object into UTC time?](https://forum.a1lab.tech/post/350/convert-javascript-date-object-utc-time)** *(2026-11-28)*
