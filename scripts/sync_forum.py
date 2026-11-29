@@ -106,10 +106,20 @@ def extract_clean_teaser(body: str, max_len: int = 210) -> str:
 def load_state() -> dict:
     if STATE_FILE.exists():
         try:
-            return json.loads(STATE_FILE.read_text(encoding="utf-8"))
+            data = json.loads(STATE_FILE.read_text(encoding="utf-8"))
+            data.setdefault("digested_ids", [])
+            data.setdefault("hashnode_digested_ids", [])
+            data.setdefault("digest_issue", 0)
+            data.setdefault("hashnode_issue", 0)
+            return data
         except Exception:
             pass
-    return {"digested_ids": [], "digest_issue": 0}
+    return {
+        "digested_ids": [],
+        "hashnode_digested_ids": [],
+        "digest_issue": 0,
+        "hashnode_issue": 0,
+    }
 
 
 def save_state(state: dict) -> None:
@@ -316,14 +326,19 @@ def publish_to_hashnode(title: str, markdown_body: str, canonical_url: str) -> b
         data=payload,
         headers={
             "Content-Type": "application/json",
+            "Accept": "application/json",
             "Authorization": HASHNODE_TOKEN,
-            "User-Agent": "A1Lab-Digest-Publisher/1.0",
+            "User-Agent": "Mozilla/5.0 (compatible; A1LabBot/1.0; +[https://a1lab.tech](https://a1lab.tech))",
         },
         method="POST",
     )
     try:
         with urllib.request.urlopen(req, timeout=25) as resp:
-            res = json.loads(resp.read().decode("utf-8"))
+            raw_text = resp.read().decode("utf-8", errors="ignore").strip()
+            if not raw_text:
+                print(f"Hashnode returned empty body (HTTP {resp.status})")
+                return False
+            res = json.loads(raw_text)
             if "errors" in res:
                 print(f"Hashnode GraphQL error: {res['errors']}")
                 return False
@@ -492,27 +507,44 @@ def main() -> None:
     sync_to_huggingface(recent_posts, now_utc)
 
     state = load_state()
-    digested_ids = set(state.get("digested_ids", []))
-    undigested = [p for p in reversed(recent_posts) if p["id"] not in digested_ids]
+    state_changed = False
 
-    if len(undigested) >= DIGEST_BATCH_SIZE:
-        batch = undigested[:DIGEST_BATCH_SIZE]
+    # 1. Dev.to Digest
+    devto_ids = set(state.get("digested_ids", []))
+    devto_undigested = [p for p in reversed(recent_posts) if p["id"] not in devto_ids]
+    if len(devto_undigested) >= DIGEST_BATCH_SIZE:
+        batch = devto_undigested[:DIGEST_BATCH_SIZE]
         next_issue = int(state.get("digest_issue", 0)) + 1
         digest_title, digest_md = build_digest_markdown(next_issue, batch, total_posts)
-        lead_canonical = batch[0]["url"]
-
-        devto_ok = publish_to_devto(digest_title, digest_md, lead_canonical)
-        hashnode_ok = publish_to_hashnode(digest_title, digest_md, lead_canonical)
-
-        if devto_ok or hashnode_ok:
+        if publish_to_devto(digest_title, digest_md, batch[0]["url"]):
             for item in batch:
-                digested_ids.add(item["id"])
-            state["digested_ids"] = sorted(digested_ids)
+                devto_ids.add(item["id"])
+            state["digested_ids"] = sorted(devto_ids)
             state["digest_issue"] = next_issue
-            save_state(state)
-            print(f"Digest Issue #{next_issue} recorded ({len(batch)} posts).")
+            state_changed = True
+            print(f"Dev.to Digest Issue #{next_issue} recorded ({len(batch)} posts).")
     else:
-        print(f"Waiting for {DIGEST_BATCH_SIZE} new posts before publishing next digest (currently {len(undigested)} queued).")
+        print(f"Dev.to waiting for {DIGEST_BATCH_SIZE} new posts ({len(devto_undigested)} queued).")
+
+    # 2. Hashnode Digest (independent queue so missed issues catch up automatically)
+    hn_ids = set(state.get("hashnode_digested_ids", []))
+    hn_undigested = [p for p in reversed(recent_posts) if p["id"] not in hn_ids]
+    if len(hn_undigested) >= DIGEST_BATCH_SIZE:
+        batch = hn_undigested[:DIGEST_BATCH_SIZE]
+        next_hn_issue = int(state.get("hashnode_issue", 0)) + 1
+        digest_title, digest_md = build_digest_markdown(next_hn_issue, batch, total_posts)
+        if publish_to_hashnode(digest_title, digest_md, batch[0]["url"]):
+            for item in batch:
+                hn_ids.add(item["id"])
+            state["hashnode_digested_ids"] = sorted(hn_ids)
+            state["hashnode_issue"] = next_hn_issue
+            state_changed = True
+            print(f"Hashnode Digest Issue #{next_hn_issue} recorded ({len(batch)} posts).")
+    else:
+        print(f"Hashnode waiting for {DIGEST_BATCH_SIZE} new posts ({len(hn_undigested)} queued).")
+
+    if state_changed:
+        save_state(state)
 
 
 if __name__ == "__main__":
