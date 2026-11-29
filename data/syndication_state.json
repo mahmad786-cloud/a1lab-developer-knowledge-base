@@ -21,5 +21,22 @@
     20,
     21
   ],
-  "digest_issue": 2
+  "digest_issue": 2,
+  "telegraph_token": "98ecba64e84f8a388357cca788bf4368948314a917945ebe67c3904cc5b2",
+  "telegraph_digested_ids": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "telegraph_issue": 1,
+  "telegraph_pages": [
+    "https://telegra.ph/A1Lab-Engineering-Digest-1-10-New-Developer-Solutions-Nov-29-2026-11-29"
+  ]
 }

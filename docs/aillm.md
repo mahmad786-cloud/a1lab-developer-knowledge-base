@@ -1,9 +1,19 @@
 # 📂 AI & LLM — A1Lab Developer Knowledge Base (Part 1/1)
 
-> Live Forum Category: **[AI & LLM on A1Lab Forum](https://forum.a1lab.tech/c/aillm)** | Guides in this part: **55** / **55** | Last Synced: `2026-11-29 13:34 UTC`
+> Live Forum Category: **[AI & LLM on A1Lab Forum](https://forum.a1lab.tech/c/aillm)** | Guides in this part: **60** / **60** | Last Synced: `2026-11-29 13:42 UTC`
 
 ---
 
+- **[How do you build a human-in-the-loop approval gate before executing destructive tool calls in a web app?](https://forum.a1lab.tech/post/574/build-human-loop-approval-gate-before-executing-destructive-tool-calls-web-app)** *(2026-11-29)*
+  > A human-in-the-loop (HITL) approval gate pauses execution before an LLM-requested destructive or high-impact tool call (such as deleting a record, issuing a refund, sending an external email, or changing...
+- **[Why do LLMs struggle with character-level string manipulation and counting, and how do subword BPE tokenizers cause it?](https://forum.a1lab.tech/post/571/llms-struggle-character-level-string-manipulation-counting-subword-bpe-tokenizer)** *(2026-11-29)*
+  > Large Language Models do not read raw characters or individual letters at input time—they read token IDs mapped to embedding vectors.
+- **[How do you transcribe long audio files exceeding 25 MB with Whisper API by chunking on silence boundaries?](https://forum.a1lab.tech/post/569/transcribe-long-audio-files-exceeding-25-mb-whisper-api-chunking-silence-boundar)** *(2026-11-29)*
+  > OpenAI's audio transcription endpoint enforces a strict 25 MB limit on the total HTTP multipart request body (26,214,400 bytes, including form fields and multipart boundaries).
+- **[How do you implement idempotency keys on LLM-triggered webhook actions so retries never duplicate side effects?](https://forum.a1lab.tech/post/566/implement-idempotency-keys-llm-triggered-webhook-actions-so-retries-never-duplic)** *(2026-11-29)*
+  > When an LLM invokes a tool or triggers an outbound webhook action (such as creating a refund, sending an email, charging a card, or updating a CRM record), network timeouts, worker crashes, or upstream LLM...
+- **[What is the best way to pass tabular CSV data to an LLM—Markdown tables, JSON arrays, or YAML—for token efficiency?](https://forum.a1lab.tech/post/565/best-way-pass-tabular-csv-data-llm-markdown-tables-json-arrays-yaml-token-effici)** *(2026-11-29)*
+  > For pure token efficiency on flat tabular CSV data, raw CSV is typically the most compact because column headers appear only once and rows use minimal delimiters (commas + newlines).
 - **[How do you use BAML (Basically a Made-up Language) to write type-safe prompt functions with built-in tests?](https://forum.a1lab.tech/post/371/use-baml-basically-made-up-language-write-type-safe-prompt-functions-built-tests)** *(2026-11-28)*
   > BAML (Boundary AI Markup Language) treats LLM prompts as typed functions inside .baml files (baml_src/), with a compiler that generates strongly typed client SDKs (for TypeScript, Python, Ruby, Go, and more)...
 - **[How do you measure semantic drift when upgrading from an older LLM snapshot to a newly released model version?](https://forum.a1lab.tech/post/370/measure-semantic-drift-upgrading-older-llm-snapshot-newly-released-model-version)** *(2026-11-28)*
