@@ -20,8 +20,8 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install Hugging Face Hub SDK
-        run: pip install --quiet huggingface_hub
+      - name: Install Hugging Face Hub & Requests
+        run: pip install --quiet huggingface_hub requests
 
       - name: Sync GitHub, IndexNow, Hugging Face, Dev.to & Hashnode
         env:
