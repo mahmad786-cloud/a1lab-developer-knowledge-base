@@ -1,10 +1,11 @@
+import html
 import json
 import math
 import os
 import re
-import urllib.error
 import urllib.request
 from datetime import datetime, timezone
+from email.utils import format_datetime
 from pathlib import Path
 
 import requests
@@ -18,11 +19,9 @@ LINKS_PER_SHARD = 500
 DIGEST_BATCH_SIZE = 10
 
 DEVTO_API_URL = "https://" + "dev.to/api/articles"
-HASHNODE_API_URL = "https://" + "gql.hashnode.com/"
+GITHUB_RAW_FEED_URL = "https://raw.githubusercontent.com/mahmad786-cloud/a1lab-developer-knowledge-base/main/feed.xml"
 
 DEVTO_API_KEY = os.environ.get("DEVTO_API_KEY", "").strip()
-HASHNODE_TOKEN = os.environ.get("HASHNODE_TOKEN", "").strip()
-HASHNODE_PUB_ID = os.environ.get("HASHNODE_PUB_ID", "").strip()
 HF_TOKEN = os.environ.get("HF_TOKEN", "").strip()
 HF_DATASET_REPO = os.environ.get("HF_DATASET_REPO", "").strip()
 
@@ -105,23 +104,64 @@ def extract_clean_teaser(body: str, max_len: int = 210) -> str:
     return ""
 
 
+def generate_rss_feed(recent_posts: list[dict]) -> None:
+    now_rfc = format_datetime(datetime.now(timezone.utc))
+    items_xml = []
+
+    for p in recent_posts[:30]:
+        title_esc = html.escape(p["title"])
+        url_esc = html.escape(p["url"])
+        cat_esc = html.escape(p["community"])
+        teaser_esc = html.escape(p["teaser"] or p["title"])
+        desc_html = (
+            f"<p>{teaser_esc}</p>"
+            f"<p><strong>Category:</strong> {cat_esc}</p>"
+            f"<p><a href=\"{url_esc}\">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>"
+        )
+        try:
+            dt = datetime.fromisoformat(p["published_iso"].replace("Z", "+00:00"))
+            pub_rfc = format_datetime(dt)
+        except Exception:
+            pub_rfc = now_rfc
+
+        items_xml.append(
+            "    <item>\n"
+            f"      <title>{title_esc}</title>\n"
+            f"      <link>{url_esc}</link>\n"
+            f"      <guid isPermaLink=\"true\">{url_esc}</guid>\n"
+            f"      <category>{cat_esc}</category>\n"
+            f"      <pubDate>{pub_rfc}</pubDate>\n"
+            f"      <description><![CDATA[{desc_html}]]></description>\n"
+            "    </item>"
+        )
+
+    rss_content = (
+        "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n"
+        "<rss version=\"2.0\" xmlns:atom=\"[http://www.w3.org/2005/Atom](http://www.w3.org/2005/Atom)\">\n"
+        "  <channel>\n"
+        "    <title>A1Lab Engineering Digest — Developer Q&amp;A</title>\n"
+        f"    <link>{SITE_URL}</link>\n"
+        f"    <atom:link href=\"{GITHUB_RAW_FEED_URL}\" rel=\"self\" type=\"application/rss+xml\" />\n"
+        "    <description>Curated programming solutions, debugging guides, and system design discussions from A1Lab Developer Forum.</description>\n"
+        "    <language>en-us</language>\n"
+        f"    <lastBuildDate>{now_rfc}</lastBuildDate>\n"
+        + "\n".join(items_xml)
+        + "\n  </channel>\n"
+        "</rss>\n"
+    )
+    Path("feed.xml").write_text(rss_content, encoding="utf-8")
+
+
 def load_state() -> dict:
     if STATE_FILE.exists():
         try:
             data = json.loads(STATE_FILE.read_text(encoding="utf-8"))
             data.setdefault("digested_ids", [])
-            data.setdefault("hashnode_digested_ids", [])
             data.setdefault("digest_issue", 0)
-            data.setdefault("hashnode_issue", 0)
             return data
         except Exception:
             pass
-    return {
-        "digested_ids": [],
-        "hashnode_digested_ids": [],
-        "digest_issue": 0,
-        "hashnode_issue": 0,
-    }
+    return {"digested_ids": [], "digest_issue": 0}
 
 
 def save_state(state: dict) -> None:
@@ -287,70 +327,6 @@ def publish_to_devto(title: str, markdown_body: str, canonical_url: str) -> bool
         return False
 
 
-def publish_to_hashnode(title: str, markdown_body: str, canonical_url: str) -> bool:
-    if not HASHNODE_TOKEN or not HASHNODE_PUB_ID:
-        print("Hashnode secrets not configured; skipping Hashnode.")
-        return False
-
-    query = """
-    mutation PublishPost($input: PublishPostInput!) {
-      publishPost(input: $input) {
-        post {
-          id
-          url
-        }
-      }
-    }
-    """
-    variables = {
-        "input": {
-            "title": title,
-            "publicationId": HASHNODE_PUB_ID,
-            "contentMarkdown": markdown_body,
-            "originalArticleURL": canonical_url,
-            "tags": [
-                {"name": "Programming", "slug": "programming"},
-                {"name": "Software Development", "slug": "software-development"},
-                {"name": "Web Development", "slug": "web-development"},
-            ],
-        }
-    }
-
-    headers = {
-        "Content-Type": "application/json",
-        "Accept": "application/json",
-        "Authorization": HASHNODE_TOKEN,
-        "User-Agent": "A1Lab-Syndication-Client/1.0",
-    }
-
-    try:
-        resp = requests.post(
-            HASHNODE_API_URL,
-            json={"query": query, "variables": variables},
-            headers=headers,
-            timeout=25,
-        )
-        print(f"Hashnode HTTP {resp.status_code} | Final URL: {resp.url} | Content-Type: {resp.headers.get('Content-Type')}")
-        if not resp.text.strip():
-            print("Hashnode returned empty body.")
-            return False
-        try:
-            res = resp.json()
-        except Exception:
-            print(f"Hashnode non-JSON response: {resp.text[:300]!r}")
-            return False
-
-        if "errors" in res:
-            print(f"Hashnode GraphQL error: {res['errors']}")
-            return False
-        post_url = res.get("data", {}).get("publishPost", {}).get("post", {}).get("url")
-        print(f"Hashnode digest published: {post_url}")
-        return True
-    except Exception as e:
-        print(f"Hashnode publish error: {e}")
-        return False
-
-
 def main() -> None:
     items = fetch_all_posts()
     by_community: dict[str, list[dict]] = {}
@@ -370,7 +346,8 @@ def main() -> None:
         slug = make_canonical_slug(title)
         canonical_url = f"{SITE_URL}/post/{pid}/{slug}"
         teaser = extract_clean_teaser(body)
-        published = (post.get("published") or "")[:10]
+        published_iso = post.get("published") or ""
+        published = published_iso[:10]
         comments_count = counts.get("comments", 0)
 
         entry = {
@@ -379,6 +356,7 @@ def main() -> None:
             "url": canonical_url,
             "teaser": teaser,
             "published": published,
+            "published_iso": published_iso,
             "community": cname,
             "community_slug": cslug,
             "community_url": f"{SITE_URL}/c/{cslug}",
@@ -499,15 +477,13 @@ def main() -> None:
         llms_lines.append(f"- [{p['title']}]({p['url']}){desc}")
 
     Path("llms.txt").write_text("\n".join(llms_lines).strip() + "\n", encoding="utf-8")
-    print(f"Successfully synced {total_posts} posts across {len(by_community)} communities.")
+    generate_rss_feed(recent_posts)
+    print(f"Successfully synced {total_posts} posts across {len(by_community)} communities (feed.xml updated).")
 
     submit_to_indexnow([p["url"] for p in recent_posts])
     sync_to_huggingface(recent_posts, now_utc)
 
     state = load_state()
-    state_changed = False
-
-    # 1. Dev.to Digest
     devto_ids = set(state.get("digested_ids", []))
     devto_undigested = [p for p in reversed(recent_posts) if p["id"] not in devto_ids]
     if len(devto_undigested) >= DIGEST_BATCH_SIZE:
@@ -519,30 +495,10 @@ def main() -> None:
                 devto_ids.add(item["id"])
             state["digested_ids"] = sorted(devto_ids)
             state["digest_issue"] = next_issue
-            state_changed = True
+            save_state(state)
             print(f"Dev.to Digest Issue #{next_issue} recorded ({len(batch)} posts).")
     else:
         print(f"Dev.to waiting for {DIGEST_BATCH_SIZE} new posts ({len(devto_undigested)} queued).")
-
-    # 2. Hashnode Digest (independent queue)
-    hn_ids = set(state.get("hashnode_digested_ids", []))
-    hn_undigested = [p for p in reversed(recent_posts) if p["id"] not in hn_ids]
-    if len(hn_undigested) >= DIGEST_BATCH_SIZE:
-        batch = hn_undigested[:DIGEST_BATCH_SIZE]
-        next_hn_issue = int(state.get("hashnode_issue", 0)) + 1
-        digest_title, digest_md = build_digest_markdown(next_hn_issue, batch, total_posts)
-        if publish_to_hashnode(digest_title, digest_md, batch[0]["url"]):
-            for item in batch:
-                hn_ids.add(item["id"])
-            state["hashnode_digested_ids"] = sorted(hn_ids)
-            state["hashnode_issue"] = next_hn_issue
-            state_changed = True
-            print(f"Hashnode Digest Issue #{next_hn_issue} recorded ({len(batch)} posts).")
-    else:
-        print(f"Hashnode waiting for {DIGEST_BATCH_SIZE} new posts ({len(hn_undigested)} queued).")
-
-    if state_changed:
-        save_state(state)
 
 
 if __name__ == "__main__":
