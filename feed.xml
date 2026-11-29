@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="[http://www.w3.org/2005/Atom](http://www.w3.org/2005/Atom)">
+  <channel>
+    <title>A1Lab Engineering Digest — Developer Q&amp;A</title>
+    <link>https://forum.a1lab.tech</link>
+    <atom:link href="https://raw.githubusercontent.com/mahmad786-cloud/a1lab-developer-knowledge-base/main/feed.xml" rel="self" type="application/rss+xml" />
+    <description>Curated programming solutions, debugging guides, and system design discussions from A1Lab Developer Forum.</description>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 29 Nov 2026 13:26:11 +0000</lastBuildDate>
+    <item>
+      <title>What is the fastest way to remove all punctuation from a Python string?</title>
+      <link>https://forum.a1lab.tech/post/562/fastest-way-remove-all-punctuation-python-string</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/562/fastest-way-remove-all-punctuation-python-string</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 12:58:29 +0000</pubDate>
+      <description><![CDATA[<p>Use text.translate(str.maketrans(&quot;&quot;, &quot;&quot;, string.punctuation))—which builds a C-level lookup table once via str.maketrans() and strips every ASCII punctuation character in a single linear pass ($O(n)$) without...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/562/fastest-way-remove-all-punctuation-python-string">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>How do you add an empty column with NaN or default values to a Pandas DataFrame?</title>
+      <link>https://forum.a1lab.tech/post/561/add-empty-column-nan-default-values-pandas-dataframe</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/561/add-empty-column-nan-default-values-pandas-dataframe</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 12:57:34 +0000</pubDate>
+      <description><![CDATA[<p>Assign a scalar value directly to a new column name—such as df[&quot;new_col&quot;] = np.nan (or pd.NA for nullable dtypes) for missing values, or df[&quot;new_col&quot;] = 0 / df[&quot;new_col&quot;] = &quot;&quot; for a constant default—to...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/561/add-empty-column-nan-default-values-pandas-dataframe">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>How do you group a Pandas DataFrame by two columns and get row counts?</title>
+      <link>https://forum.a1lab.tech/post/560/group-pandas-dataframe-two-columns-get-row-counts</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/560/group-pandas-dataframe-two-columns-get-row-counts</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 12:56:42 +0000</pubDate>
+      <description><![CDATA[<p>Call df.groupby([&quot;col1&quot;, &quot;col2&quot;], dropna=False).size().reset_index(name=&quot;count&quot;) (or df.value_counts([&quot;col1&quot;, &quot;col2&quot;], dropna=False).reset_index()) to group a DataFrame by two columns and return a clean...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/560/group-pandas-dataframe-two-columns-get-row-counts">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>How do you install PyYAML to parse YAML files in Python?</title>
+      <link>https://forum.a1lab.tech/post/559/install-pyyaml-parse-yaml-files-python</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/559/install-pyyaml-parse-yaml-files-python</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 12:55:54 +0000</pubDate>
+      <description><![CDATA[<p>Install the PyYAML package from PyPI via python -m pip install PyYAML (note that the PyPI distribution name is PyYAML, while the Python import module name is lowercase yaml), and always parse YAML files with...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/559/install-pyyaml-parse-yaml-files-python">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>How do you generate a number sequence with decimal steps instead of Python&#x27;s range()?</title>
+      <link>https://forum.a1lab.tech/post/558/generate-number-sequence-decimal-steps-instead-python-s-range</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/558/generate-number-sequence-decimal-steps-instead-python-s-range</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 12:54:56 +0000</pubDate>
+      <description><![CDATA[<p>Use numpy.linspace(start, stop, num) when you know the exact number of points you want (eliminating floating-point drift at endpoints), numpy.arange(start, stop, step) when you need a step-driven NumPy array...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/558/generate-number-sequence-decimal-steps-instead-python-s-range">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>What is the cleanest way to ignore expected exceptions in Python?</title>
+      <link>https://forum.a1lab.tech/post/557/cleanest-way-ignore-expected-exceptions-python</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/557/cleanest-way-ignore-expected-exceptions-python</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 12:54:15 +0000</pubDate>
+      <description><![CDATA[<p>Use contextlib.suppress(*exceptions) (with contextlib.suppress(FileNotFoundError): os.remove(&quot;temp.txt&quot;)) from Python&#x27;s built-in contextlib module to cleanly ignore specific, expected exceptions without...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/557/cleanest-way-ignore-expected-exceptions-python">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>How do you count occurrences of a specific value inside a NumPy ndarray?</title>
+      <link>https://forum.a1lab.tech/post/556/count-occurrences-specific-value-inside-numpy-ndarray</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/556/count-occurrences-specific-value-inside-numpy-ndarray</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 12:53:33 +0000</pubDate>
+      <description><![CDATA[<p>Use np.count_nonzero(arr == target) (or int((arr == target).sum())) to count how many elements in a NumPy ndarray equal target across the entire array in fast vectorized C code, passing axis=0 or axis=1 when...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/556/count-occurrences-specific-value-inside-numpy-ndarray">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>How do you define optional and default arguments in a Python function?</title>
+      <link>https://forum.a1lab.tech/post/555/define-optional-default-arguments-python-function</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/555/define-optional-default-arguments-python-function</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 12:52:44 +0000</pubDate>
+      <description><![CDATA[<p>Assign a fallback value directly in the function signature (def greet(name: str, greeting: str = &quot;Hello&quot;) -&gt; str:) to make a parameter optional with a default value, placing all default parameters after...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/555/define-optional-default-arguments-python-function">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>Always pass `encoding=&quot;utf-8&quot;` explicitly to `open()` inside a `with` statement (`with open(&quot;file.txt&quot;, &quot;w&quot;, encoding=&quot;utf-8&quot;) as f:` and `with open(&quot;file.txt&quot;, &quot;r&quot;, encoding=&quot;utf-8&quot;) as f:`), or use</title>
+      <link>https://forum.a1lab.tech/post/554/always-pass-encoding-utf-8-explicitly-open-inside-statement-open-file-txt-w-enco</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/554/always-pass-encoding-utf-8-explicitly-open-inside-statement-open-file-txt-w-enco</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 12:51:46 +0000</pubDate>
+      <description><![CDATA[<p>Pass encoding=&quot;utf-8&quot; explicitly to open() inside a with context manager (with open(&quot;file.txt&quot;, &quot;w&quot;, encoding=&quot;utf-8&quot;) as f: and with open(&quot;file.txt&quot;, &quot;r&quot;, encoding=&quot;utf-8&quot;) as f:), or use...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/554/always-pass-encoding-utf-8-explicitly-open-inside-statement-open-file-txt-w-enco">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>How do you properly read and write UTF-8 encoded files in Python?</title>
+      <link>https://forum.a1lab.tech/post/553/properly-read-write-utf-8-encoded-files-python</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/553/properly-read-write-utf-8-encoded-files-python</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 12:49:47 +0000</pubDate>
+      <description><![CDATA[<p>Always pass encoding=&quot;utf-8&quot; explicitly to open() inside a with statement (with open(&quot;file.txt&quot;, &quot;w&quot;, encoding=&quot;utf-8&quot;) as f: and with open(&quot;file.txt&quot;, &quot;r&quot;, encoding=&quot;utf-8&quot;) as f:), or use...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/553/properly-read-write-utf-8-encoded-files-python">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>How do you build a Python dictionary using dictionary comprehension?</title>
+      <link>https://forum.a1lab.tech/post/552/build-python-dictionary-using-dictionary-comprehension</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/552/build-python-dictionary-using-dictionary-comprehension</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 12:48:13 +0000</pubDate>
+      <description><![CDATA[<p>Write {key_expr: value_expr for item in iterable} (optionally appending if condition at the end to filter entries) to construct a new Python dictionary in a single, readable, C-optimized expression without...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/552/build-python-dictionary-using-dictionary-comprehension">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>How do you find HTML elements by CSS class name using BeautifulSoup or Selenium in Python?</title>
+      <link>https://forum.a1lab.tech/post/551/find-html-elements-css-class-name-using-beautifulsoup-selenium-python</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/551/find-html-elements-css-class-name-using-beautifulsoup-selenium-python</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 12:47:07 +0000</pubDate>
+      <description><![CDATA[<p>In BeautifulSoup, pass class_=&quot;your-class&quot; to soup.find_all() / soup.find() (using a trailing underscore because class is a reserved Python keyword) or use CSS selector syntax with soup.select(&quot;.your-class&quot;)...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/551/find-html-elements-css-class-name-using-beautifulsoup-selenium-python">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>What does &quot;object is not subscriptable&quot; mean in Python and how do you fix it?</title>
+      <link>https://forum.a1lab.tech/post/550/object-not-subscriptable-mean-python-fix</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/550/object-not-subscriptable-mean-python-fix</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 12:46:13 +0000</pubDate>
+      <description><![CDATA[<p>TypeError: &#x27;...&#x27; object is not subscriptable means you used square-bracket indexing or slicing (obj[key]) on an object whose class does not implement the __getitem__ (or __class_getitem__) protocol—such as an...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/550/object-not-subscriptable-mean-python-fix">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>Why does Python report &quot;SyntaxError: invalid syntax&quot; on the line after an actual typo?</title>
+      <link>https://forum.a1lab.tech/post/549/python-report-syntaxerror-invalid-syntax-line-after-actual-typo</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/549/python-report-syntaxerror-invalid-syntax-line-after-actual-typo</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 12:45:22 +0000</pubDate>
+      <description><![CDATA[<p>Python reports SyntaxError: invalid syntax on the line after an actual typo because Python&#x27;s parser supports implicit line continuation across open parentheses (, brackets [, and braces {—so an unclosed...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/549/python-report-syntaxerror-invalid-syntax-line-after-actual-typo">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>How do you dynamically call a module function using its name as a string in Python?</title>
+      <link>https://forum.a1lab.tech/post/548/dynamically-call-module-function-using-its-name-string-python</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/548/dynamically-call-module-function-using-its-name-string-python</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 12:44:21 +0000</pubDate>
+      <description><![CDATA[<p>Pass the module object and the function name string to Python&#x27;s built-in getattr(module, func_name) function and immediately invoke the returned callable (getattr(math, &quot;sqrt&quot;)(16)), validating against an...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/548/dynamically-call-module-function-using-its-name-string-python">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>How do you replace or modify a character at a specific index in a Python string?</title>
+      <link>https://forum.a1lab.tech/post/547/replace-modify-character-specific-index-python-string</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/547/replace-modify-character-specific-index-python-string</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 12:43:29 +0000</pubDate>
+      <description><![CDATA[<p>Because Python strings (str) are immutable, you cannot assign directly to an index (s[i] = &quot;x&quot; raises TypeError); instead, build a new string via slicing concatenation (s[:i] + new_char + s[i + 1:]) for...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/547/replace-modify-character-specific-index-python-string">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>What are metaclasses in Python and when should you use them?</title>
+      <link>https://forum.a1lab.tech/post/546/metaclasses-python-should-use-them</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/546/metaclasses-python-should-use-them</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 12:42:44 +0000</pubDate>
+      <description><![CDATA[<p>A metaclass in Python is the &quot;class of a class&quot;—an object (by default type) whose instances are classes themselves, controlling how a class statement&#x27;s name, base classes, and namespace dictionary are...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/546/metaclasses-python-should-use-them">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>How do you check the installed version of TensorFlow in Python?</title>
+      <link>https://forum.a1lab.tech/post/545/check-installed-version-tensorflow-python</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/545/check-installed-version-tensorflow-python</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 12:41:51 +0000</pubDate>
+      <description><![CDATA[<p>Inspect tf.__version__ (import tensorflow as tf; print(tf.__version__)) inside Python, or run importlib.metadata.version(&quot;tensorflow&quot;) (or python -m pip show tensorflow in your terminal) to check the installed...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/545/check-installed-version-tensorflow-python">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>How do you URL-encode a dictionary into a query string in Python?</title>
+      <link>https://forum.a1lab.tech/post/544/url-encode-dictionary-query-string-python</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/544/url-encode-dictionary-query-string-python</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 12:41:05 +0000</pubDate>
+      <description><![CDATA[<p>Pass the dictionary to urllib.parse.urlencode(params) from Python&#x27;s built-in urllib.parse module to serialize keys and values into a percent-encoded query string (&quot;key1=val1&amp;key2=val2&quot;), setting doseq=True...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/544/url-encode-dictionary-query-string-python">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>Does Python&#x27;s time.time() return UTC or local epoch time?</title>
+      <link>https://forum.a1lab.tech/post/543/python-s-time-time-return-utc-local-epoch-time</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/543/python-s-time-time-return-utc-local-epoch-time</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 12:40:12 +0000</pubDate>
+      <description><![CDATA[<p>time.time() returns UTC-based Unix epoch seconds—specifically the number of seconds (as a float) elapsed since 1970-01-01T00:00:00Z (UTC), completely independent of your machine&#x27;s local timezone or Daylight...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/543/python-s-time-time-return-utc-local-epoch-time">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>How do you resize an image in Pillow (PIL) while preserving its aspect ratio?</title>
+      <link>https://forum.a1lab.tech/post/542/resize-image-pillow-pil-while-preserving-its-aspect-ratio</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/542/resize-image-pillow-pil-while-preserving-its-aspect-ratio</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 12:39:22 +0000</pubDate>
+      <description><![CDATA[<p>Call img.thumbnail((max_width, max_height), Image.Resampling.LANCZOS) to shrink an image in-place so it fits cleanly inside a bounding box without distorting proportions, or use ImageOps.contain(img...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/542/resize-image-pillow-pil-while-preserving-its-aspect-ratio">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>How do you slice and access the i-th column of a 2D NumPy array?</title>
+      <link>https://forum.a1lab.tech/post/541/slice-access-th-column-2d-numpy-array</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/541/slice-access-th-column-2d-numpy-array</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 12:38:17 +0000</pubDate>
+      <description><![CDATA[<p>Index the 2D array with arr[:, i] (using : to select all rows along axis 0 and integer i along axis 1) to obtain a zero-copy 1D view of the $i$-th column in $O(1)$ time, or use arr[:, i:i+1] (or arr[:, [i]])...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/541/slice-access-th-column-2d-numpy-array">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>How do you count the frequency of unique values in a Pandas DataFrame column?</title>
+      <link>https://forum.a1lab.tech/post/540/count-frequency-unique-values-pandas-dataframe-column</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/540/count-frequency-unique-values-pandas-dataframe-column</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 12:37:07 +0000</pubDate>
+      <description><![CDATA[<p>Call df[&quot;col&quot;].value_counts(dropna=False) on the target Series to return a descending-sorted Series mapping each unique value to its occurrence count, passing normalize=True when you want relative proportions...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/540/count-frequency-unique-values-pandas-dataframe-column">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>What is the cleanest way to check if a Python dictionary is empty?</title>
+      <link>https://forum.a1lab.tech/post/539/cleanest-way-check-if-python-dictionary-empty</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/539/cleanest-way-check-if-python-dictionary-empty</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 12:35:20 +0000</pubDate>
+      <description><![CDATA[<p>Use truth-value testing directly with if not my_dict: (or if my_dict: to check if non-empty), which is the idiomatic PEP 8 standard in Python and runs in $O(1)$ constant time by inspecting the dictionary&#x27;s...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/539/cleanest-way-check-if-python-dictionary-empty">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>How do you perform a case-insensitive string comparison in Python?</title>
+      <link>https://forum.a1lab.tech/post/538/perform-case-insensitive-string-comparison-python</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/538/perform-case-insensitive-string-comparison-python</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 12:33:00 +0000</pubDate>
+      <description><![CDATA[<p>Normalize both strings with .casefold() (a.casefold() == b.casefold()) for accurate Unicode-wide case-insensitive equality (including characters like German &quot;ß&quot; $\leftrightarrow$ &quot;ss&quot; and Greek &quot;ς&quot;...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/538/perform-case-insensitive-string-comparison-python">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>How do you convert a Pandas DataFrame column to datetime dtype?</title>
+      <link>https://forum.a1lab.tech/post/537/convert-pandas-dataframe-column-datetime-dtype</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/537/convert-pandas-dataframe-column-datetime-dtype</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 12:30:45 +0000</pubDate>
+      <description><![CDATA[<p>Call pd.to_datetime(df[&quot;col&quot;], errors=&quot;coerce&quot;) and assign it back to the column (df[&quot;col&quot;] = pd.to_datetime(df[&quot;col&quot;], errors=&quot;coerce&quot;)), passing format=&quot;%Y-%m-%d&quot; (or format=&quot;ISO8601&quot; / format=&quot;mixed&quot; in...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/537/convert-pandas-dataframe-column-datetime-dtype">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>How do you print a full NumPy array without ellipsis truncation?&quot;</title>
+      <link>https://forum.a1lab.tech/post/536/print-full-numpy-array-without-ellipsis-truncation</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/536/print-full-numpy-array-without-ellipsis-truncation</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 12:29:06 +0000</pubDate>
+      <description><![CDATA[<p>Wrap your print() call in NumPy&#x27;s with np.printoptions(threshold=np.inf): context manager (or call np.set_printoptions(threshold=np.inf) globally) so NumPy prints every element instead of inserting ...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/536/print-full-numpy-array-without-ellipsis-truncation">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>How do you generate an alphabetical range of letters in Python?</title>
+      <link>https://forum.a1lab.tech/post/535/generate-alphabetical-range-letters-python</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/535/generate-alphabetical-range-letters-python</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 12:28:16 +0000</pubDate>
+      <description><![CDATA[<p>Import string.ascii_lowercase (&#x27;abcdefghijklmnopqrstuvwxyz&#x27;) or string.ascii_uppercase (&#x27;ABCDEFGHIJKLMNOPQRSTUVWXYZ&#x27;) from Python&#x27;s built-in string module and slice it for standard English alphabets—or build a...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/535/generate-alphabetical-range-letters-python">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>How do you find the file path of an imported Python module?</title>
+      <link>https://forum.a1lab.tech/post/534/find-file-path-imported-python-module</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/534/find-file-path-imported-python-module</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 12:27:19 +0000</pubDate>
+      <description><![CDATA[<p>Inspect the module&#x27;s __file__ attribute (import requests; print(requests.__file__)) or call importlib.util.find_spec(&quot;module_name&quot;).origin (which resolves the file path *without* executing or importing the...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/534/find-file-path-imported-python-module">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>How do you adjust tick label font sizes in Matplotlib plots?</title>
+      <link>https://forum.a1lab.tech/post/533/adjust-tick-label-font-sizes-matplotlib-plots</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/533/adjust-tick-label-font-sizes-matplotlib-plots</guid>
+      <category>Python</category>
+      <pubDate>Sun, 29 Nov 2026 12:26:32 +0000</pubDate>
+      <description><![CDATA[<p>Call ax.tick_params(axis=&quot;both&quot;, labelsize=12) (or plt.xticks(fontsize=12) / plt.yticks(fontsize=12) in pyplot state-machine code) to resize tick labels on a specific plot, or set...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/533/adjust-tick-label-font-sizes-matplotlib-plots">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+  </channel>
+</rss>
