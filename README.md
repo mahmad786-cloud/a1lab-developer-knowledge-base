@@ -2,16 +2,16 @@
 
 An automatically synchronized technical index of actionable programming solutions, code examples, and developer discussions published on **[A1Lab Developer Forum](https://forum.a1lab.tech)** (part of the **[A1Lab Ecosystem](https://a1lab.tech)**).
 
-[![Explore Forum](https://img.shields.io/badge/A1Lab_Forum-forum.a1lab.tech-04AA6D?style=flat-square)](https://forum.a1lab.tech) [![Courses & Tools](https://img.shields.io/badge/Main_Platform-a1lab.tech-111827?style=flat-square)](https://a1lab.tech) [![Indexed Guides](https://img.shields.io/badge/Indexed_Guides-566-0A66C2?style=flat-square)](https://forum.a1lab.tech)
+[![Explore Forum](https://img.shields.io/badge/A1Lab_Forum-forum.a1lab.tech-04AA6D?style=flat-square)](https://forum.a1lab.tech) [![Courses & Tools](https://img.shields.io/badge/Main_Platform-a1lab.tech-111827?style=flat-square)](https://a1lab.tech) [![Indexed Guides](https://img.shields.io/badge/Indexed_Guides-622-0A66C2?style=flat-square)](https://forum.a1lab.tech)
 
-> **Auto-Synced Every 6 Hours** | Last Updated: `2026-11-29 13:42 UTC` | Full runnable code & discussions: [https://forum.a1lab.tech](https://forum.a1lab.tech)
+> **Auto-Synced Every 6 Hours** | Last Updated: `2026-11-29 14:41 UTC` | Full runnable code & discussions: [https://forum.a1lab.tech](https://forum.a1lab.tech)
 
 ---
 
 ## 📌 Complete Knowledge Base Archives
 
-- **AI & LLM (60 Guides):** [Part 1](docs/aillm.md) — [Live Forum](https://forum.a1lab.tech/c/aillm)
-- **JavaScript (260 Guides):** [Part 1](docs/javascript.md) — [Live Forum](https://forum.a1lab.tech/c/javascript)
+- **AI & LLM (80 Guides):** [Part 1](docs/aillm.md) — [Live Forum](https://forum.a1lab.tech/c/aillm)
+- **JavaScript (296 Guides):** [Part 1](docs/javascript.md) — [Live Forum](https://forum.a1lab.tech/c/javascript)
 - **Python (245 Guides):** [Part 1](docs/python.md) — [Live Forum](https://forum.a1lab.tech/c/python)
 - **SQL (1 Guides):** [Part 1](docs/sql.md) — [Live Forum](https://forum.a1lab.tech/c/sql)
 
@@ -19,123 +19,123 @@ An automatically synchronized technical index of actionable programming solution
 
 ## 🆕 Latest 25 Published Technical Guides
 
-- **[How do you scroll an overflow div container automatically to the bottom in JavaScript?](https://forum.a1lab.tech/post/575/scroll-overflow-div-container-automatically-bottom-javascript)** — *JavaScript* (`2026-11-29`)
-- **[How do you build a human-in-the-loop approval gate before executing destructive tool calls in a web app?](https://forum.a1lab.tech/post/574/build-human-loop-approval-gate-before-executing-destructive-tool-calls-web-app)** — *AI & LLM* (`2026-11-29`)
-- **[How do you fix "Objects are not valid as a React child" error in React?](https://forum.a1lab.tech/post/573/fix-objects-not-valid-react-child-error-react)** — *JavaScript* (`2026-11-29`)
-- **[What HTTP Content-Type header should be used when sending and receiving JSON?](https://forum.a1lab.tech/post/572/http-content-type-header-should-be-used-sending-receiving-json)** — *JavaScript* (`2026-11-29`)
-- **[Why do LLMs struggle with character-level string manipulation and counting, and how do subword BPE tokenizers cause it?](https://forum.a1lab.tech/post/571/llms-struggle-character-level-string-manipulation-counting-subword-bpe-tokenizer)** — *AI & LLM* (`2026-11-29`)
-- **[How do you traverse and access deeply nested objects, arrays, and JSON in JavaScript?](https://forum.a1lab.tech/post/570/traverse-access-deeply-nested-objects-arrays-json-javascript)** — *JavaScript* (`2026-11-29`)
-- **[How do you transcribe long audio files exceeding 25 MB with Whisper API by chunking on silence boundaries?](https://forum.a1lab.tech/post/569/transcribe-long-audio-files-exceeding-25-mb-whisper-api-chunking-silence-boundar)** — *AI & LLM* (`2026-11-29`)
-- **[How do you match multiple cases to the same block in a JavaScript switch statement?](https://forum.a1lab.tech/post/568/match-multiple-cases-same-block-javascript-switch-statement)** — *JavaScript* (`2026-11-29`)
-- **[How do you completely clear an HTML5 canvas before redrawing?](https://forum.a1lab.tech/post/567/completely-clear-html5-canvas-before-redrawing)** — *JavaScript* (`2026-11-29`)
-- **[How do you implement idempotency keys on LLM-triggered webhook actions so retries never duplicate side effects?](https://forum.a1lab.tech/post/566/implement-idempotency-keys-llm-triggered-webhook-actions-so-retries-never-duplic)** — *AI & LLM* (`2026-11-29`)
-- **[What is the best way to pass tabular CSV data to an LLM—Markdown tables, JSON arrays, or YAML—for token efficiency?](https://forum.a1lab.tech/post/565/best-way-pass-tabular-csv-data-llm-markdown-tables-json-arrays-yaml-token-effici)** — *AI & LLM* (`2026-11-29`)
-- **[How can a JavaScript function return multiple values using arrays or objects?](https://forum.a1lab.tech/post/564/javascript-function-return-multiple-values-using-arrays-objects)** — *JavaScript* (`2026-11-29`)
-- **[How do you create a responsive full-screen iframe with 100% height and width?](https://forum.a1lab.tech/post/563/create-responsive-full-screen-iframe-100-height-width)** — *JavaScript* (`2026-11-29`)
-- **[What is the fastest way to remove all punctuation from a Python string?](https://forum.a1lab.tech/post/562/fastest-way-remove-all-punctuation-python-string)** — *Python* (`2026-11-29`)
-- **[How do you add an empty column with NaN or default values to a Pandas DataFrame?](https://forum.a1lab.tech/post/561/add-empty-column-nan-default-values-pandas-dataframe)** — *Python* (`2026-11-29`)
-- **[How do you group a Pandas DataFrame by two columns and get row counts?](https://forum.a1lab.tech/post/560/group-pandas-dataframe-two-columns-get-row-counts)** — *Python* (`2026-11-29`)
-- **[How do you install PyYAML to parse YAML files in Python?](https://forum.a1lab.tech/post/559/install-pyyaml-parse-yaml-files-python)** — *Python* (`2026-11-29`)
-- **[How do you generate a number sequence with decimal steps instead of Python's range()?](https://forum.a1lab.tech/post/558/generate-number-sequence-decimal-steps-instead-python-s-range)** — *Python* (`2026-11-29`)
-- **[What is the cleanest way to ignore expected exceptions in Python?](https://forum.a1lab.tech/post/557/cleanest-way-ignore-expected-exceptions-python)** — *Python* (`2026-11-29`)
-- **[How do you count occurrences of a specific value inside a NumPy ndarray?](https://forum.a1lab.tech/post/556/count-occurrences-specific-value-inside-numpy-ndarray)** — *Python* (`2026-11-29`)
-- **[How do you define optional and default arguments in a Python function?](https://forum.a1lab.tech/post/555/define-optional-default-arguments-python-function)** — *Python* (`2026-11-29`)
-- **[Always pass `encoding="utf-8"` explicitly to `open()` inside a `with` statement (`with open("file.txt", "w", encoding="utf-8") as f:` and `with open("file.txt", "r", encoding="utf-8") as f:`), or use](https://forum.a1lab.tech/post/554/always-pass-encoding-utf-8-explicitly-open-inside-statement-open-file-txt-w-enco)** — *Python* (`2026-11-29`)
-- **[How do you properly read and write UTF-8 encoded files in Python?](https://forum.a1lab.tech/post/553/properly-read-write-utf-8-encoded-files-python)** — *Python* (`2026-11-29`)
-- **[How do you build a Python dictionary using dictionary comprehension?](https://forum.a1lab.tech/post/552/build-python-dictionary-using-dictionary-comprehension)** — *Python* (`2026-11-29`)
-- **[How do you find HTML elements by CSS class name using BeautifulSoup or Selenium in Python?](https://forum.a1lab.tech/post/551/find-html-elements-css-class-name-using-beautifulsoup-selenium-python)** — *Python* (`2026-11-29`)
+- **[How do you validate that an LLM summary contains zero unsupported claims against the provided source text?](https://forum.a1lab.tech/post/631/validate-llm-summary-contains-zero-unsupported-claims-against-provided-source-te)** — *AI & LLM* (`2026-11-29`)
+- **[How do you implement a semantic cache in Redis that returns cached LLM answers for paraphrased user queries?](https://forum.a1lab.tech/post/630/implement-semantic-cache-redis-returns-cached-llm-answers-paraphrased-user-queri)** — *AI & LLM* (`2026-11-29`)
+- **[What causes quadratic attention slowdown at 128k context length and how do Flash Attention and ring attention solve it?](https://forum.a1lab.tech/post/629/causes-quadratic-attention-slowdown-128k-context-length-flash-attention-ring-att)** — *AI & LLM* (`2026-11-29`)
+- **[How do you use WebRTC instead of WebSockets for low-latency browser-to-LLM voice conversations?](https://forum.a1lab.tech/post/628/use-webrtc-instead-websockets-low-latency-browser-llm-voice-conversations)** — *AI & LLM* (`2026-11-29`)
+- **[How do you handle timezone-aware date reasoning in LLM prompts by injecting structured temporal context?](https://forum.a1lab.tech/post/627/handle-timezone-aware-date-reasoning-llm-prompts-injecting-structured-temporal-c)** — *AI & LLM* (`2026-11-29`)
+- **[How do you reset all form fields using jQuery?](https://forum.a1lab.tech/post/626/reset-all-form-fields-using-jquery)** — *JavaScript* (`2026-11-29`)
+- **[How do you fix "Invariant Violation: Element type is invalid: expected a string or class/function" in React?](https://forum.a1lab.tech/post/625/fix-invariant-violation-element-type-invalid-expected-string-class-function-reac)** — *JavaScript* (`2026-11-29`)
+- **[How do you generate deterministic SVG charts and Mermaid diagrams from database metrics using schema validation?](https://forum.a1lab.tech/post/624/generate-deterministic-svg-charts-mermaid-diagrams-database-metrics-using-schema)** — *AI & LLM* (`2026-11-29`)
+- **[Why does OpenRouter return different provider routing latencies and how do you pin specific quantizations?](https://forum.a1lab.tech/post/623/openrouter-return-different-provider-routing-latencies-pin-specific-quantization)** — *AI & LLM* (`2026-11-29`)
+- **[What is JavaScript's equivalent to PHP's isset() function?](https://forum.a1lab.tech/post/622/javascript-s-equivalent-php-s-isset-function)** — *JavaScript* (`2026-11-29`)
+- **[How do you handle server redirects after a jQuery AJAX request?](https://forum.a1lab.tech/post/621/handle-server-redirects-after-jquery-ajax-request)** — *JavaScript* (`2026-11-29`)
+- **[How do you stream both tool execution status updates and final text tokens over a single SSE connection?](https://forum.a1lab.tech/post/620/stream-both-tool-execution-status-updates-final-text-tokens-over-single-sse-conn)** — *AI & LLM* (`2026-11-29`)
+- **[How do you fix "TypeError: Converting circular structure to JSON" in JavaScript?](https://forum.a1lab.tech/post/619/fix-typeerror-converting-circular-structure-json-javascript)** — *JavaScript* (`2026-11-29`)
+- **[How do you remove an inline CSS style previously applied with jQuery .css()?](https://forum.a1lab.tech/post/618/remove-inline-css-style-previously-applied-jquery-css)** — *JavaScript* (`2026-11-29`)
+- **[How do you disable and re-enable an HTML button in JavaScript?](https://forum.a1lab.tech/post/617/disable-re-enable-html-button-javascript)** — *JavaScript* (`2026-11-29`)
+- **[How do you pick a random element from a JavaScript array?](https://forum.a1lab.tech/post/616/pick-random-element-javascript-array)** — *JavaScript* (`2026-11-29`)
+- **[Why does an onchange handler on radio buttons only fire for the newly selected option?](https://forum.a1lab.tech/post/615/onchange-handler-radio-buttons-only-fire-newly-selected-option)** — *JavaScript* (`2026-11-29`)
+- **[How do you configure X-Frame-Options or CSP frame-ancestors for iframes?](https://forum.a1lab.tech/post/614/configure-x-frame-options-csp-frame-ancestors-iframes)** — *JavaScript* (`2026-11-29`)
+- **[How do you subtract days from a JavaScript Date object cleanly?](https://forum.a1lab.tech/post/613/subtract-days-javascript-date-object-cleanly)** — *JavaScript* (`2026-11-29`)
+- **[Why can't client-side JavaScript send emails directly and what are the best solutions?](https://forum.a1lab.tech/post/612/t-client-side-javascript-send-emails-directly-best-solutions)** — *JavaScript* (`2026-11-29`)
+- **[What is the difference between window.onload and jQuery $(document).ready()?](https://forum.a1lab.tech/post/611/difference-between-window-onload-jquery-document-ready)** — *JavaScript* (`2026-11-29`)
+- **[How do you compress system prompts using prompt distillation without losing edge-case formatting rules?](https://forum.a1lab.tech/post/610/compress-system-prompts-using-prompt-distillation-without-losing-edge-case-forma)** — *AI & LLM* (`2026-11-29`)
+- **[How do you generate a SHA-256 or MD5 hash from a string in JavaScript?](https://forum.a1lab.tech/post/609/generate-sha-256-md5-hash-string-javascript)** — *JavaScript* (`2026-11-29`)
+- **[How do you temporarily disable page scrolling using CSS and JavaScript?](https://forum.a1lab.tech/post/608/temporarily-disable-page-scrolling-using-css-javascript)** — *JavaScript* (`2026-11-29`)
+- **[How do you prevent an LLM from hallucinating nonexistent function names when given 50+ available tools?](https://forum.a1lab.tech/post/607/prevent-llm-hallucinating-nonexistent-function-names-given-50-available-tools)** — *AI & LLM* (`2026-11-29`)
 
 ---
 
 ## 📂 AI & LLM
 
-View all **60 guides** in **[docs/aillm.md](docs/aillm.md)** or live on **[AI & LLM Forum](https://forum.a1lab.tech/c/aillm)**:
+View all **80 guides** in **[docs/aillm.md](docs/aillm.md)** or live on **[AI & LLM Forum](https://forum.a1lab.tech/c/aillm)**:
 
-- **[How do you build a human-in-the-loop approval gate before executing destructive tool calls in a web app?](https://forum.a1lab.tech/post/574/build-human-loop-approval-gate-before-executing-destructive-tool-calls-web-app)** *(2026-11-29)*
-  > A human-in-the-loop (HITL) approval gate pauses execution before an LLM-requested destructive or high-impact tool call (such as deleting a record, issuing a refund, sending an external email, or changing...
-- **[Why do LLMs struggle with character-level string manipulation and counting, and how do subword BPE tokenizers cause it?](https://forum.a1lab.tech/post/571/llms-struggle-character-level-string-manipulation-counting-subword-bpe-tokenizer)** *(2026-11-29)*
-  > Large Language Models do not read raw characters or individual letters at input time—they read token IDs mapped to embedding vectors.
-- **[How do you transcribe long audio files exceeding 25 MB with Whisper API by chunking on silence boundaries?](https://forum.a1lab.tech/post/569/transcribe-long-audio-files-exceeding-25-mb-whisper-api-chunking-silence-boundar)** *(2026-11-29)*
-  > OpenAI's audio transcription endpoint enforces a strict 25 MB limit on the total HTTP multipart request body (26,214,400 bytes, including form fields and multipart boundaries).
-- **[How do you implement idempotency keys on LLM-triggered webhook actions so retries never duplicate side effects?](https://forum.a1lab.tech/post/566/implement-idempotency-keys-llm-triggered-webhook-actions-so-retries-never-duplic)** *(2026-11-29)*
-  > When an LLM invokes a tool or triggers an outbound webhook action (such as creating a refund, sending an email, charging a card, or updating a CRM record), network timeouts, worker crashes, or upstream LLM...
-- **[What is the best way to pass tabular CSV data to an LLM—Markdown tables, JSON arrays, or YAML—for token efficiency?](https://forum.a1lab.tech/post/565/best-way-pass-tabular-csv-data-llm-markdown-tables-json-arrays-yaml-token-effici)** *(2026-11-29)*
-  > For pure token efficiency on flat tabular CSV data, raw CSV is typically the most compact because column headers appear only once and rows use minimal delimiters (commas + newlines).
-- **[How do you use BAML (Basically a Made-up Language) to write type-safe prompt functions with built-in tests?](https://forum.a1lab.tech/post/371/use-baml-basically-made-up-language-write-type-safe-prompt-functions-built-tests)** *(2026-11-28)*
-  > BAML (Boundary AI Markup Language) treats LLM prompts as typed functions inside .baml files (baml_src/), with a compiler that generates strongly typed client SDKs (for TypeScript, Python, Ruby, Go, and more)...
-- **[How do you measure semantic drift when upgrading from an older LLM snapshot to a newly released model version?](https://forum.a1lab.tech/post/370/measure-semantic-drift-upgrading-older-llm-snapshot-newly-released-model-version)** *(2026-11-28)*
-  > Upgrading from an older pinned snapshot (model_v1) to a newer snapshot (model_v2) can change tone, reasoning style, tool-calling habits, refusal sensitivity, or schema/domain nuance even when general...
-- **[How do you implement progressive summarization for infinite-length customer support chat threads?](https://forum.a1lab.tech/post/369/implement-progressive-summarization-infinite-length-customer-support-chat-thread)** *(2026-11-28)*
-  > In a long-running customer support thread, sending the entire raw message history on every turn increases token cost, exceeds context windows, and dilutes attention on recent actions.
-- **[Why does JSON Schema additional Properties: false fail when optional fields are omitted in strict mode?](https://forum.a1lab.tech/post/368/json-schema-additional-properties-false-fail-optional-fields-omitted-strict-mode)** *(2026-11-28)*
-  > In strict structured outputs (such as OpenAI strict JSON Schema mode), the schema compiler enforces a closed-object contract so the model cannot emit arbitrary or unexpected keys.
-- **[How do you use AWS Bedrock Converse API to standardize payloads across Claude, Llama, and Mistral models?](https://forum.a1lab.tech/post/367/use-aws-bedrock-converse-api-standardize-payloads-across-claude-llama-mistral-mo)** *(2026-11-28)*
-  > Using InvokeModel directly forces you to maintain separate request schemas and response parsers for each provider—for example, anthropic_version and content blocks for Claude, or distinct prompt/parameter...
-- **[How do you build a zero-downtime API key rotation pool across multiple organization accounts for high throughput?](https://forum.a1lab.tech/post/366/build-zero-downtime-api-key-rotation-pool-across-multiple-organization-accounts)** *(2026-11-28)*
-  > A high-throughput API key pool distributes LLM requests across multiple organization accounts and API keys so you aggregate rate limits (RPM/TPM), isolate billing/quota faults, and rotate or retire keys with...
-- **[How do you extract structured citations with exact character offsets from an LLM grounded response?](https://forum.a1lab.tech/post/365/extract-structured-citations-exact-character-offsets-llm-grounded-response)** *(2026-11-28)*
-  > In a grounded RAG or document-QA pipeline, asking an LLM to output raw character start/end indices directly is notoriously unreliable because models count tokens and characters poorly.
-- **[What causes broken UTF-8 multibyte characters when slicing raw byte chunks in an SSE stream reader?](https://forum.a1lab.tech/post/364/causes-broken-utf-8-multibyte-characters-slicing-raw-byte-chunks-sse-stream-read)** *(2026-11-28)*
-  > In UTF-8, characters are encoded using 1 to 4 bytes: ASCII characters take 1 byte (0xxxxxxx), while accented Latin characters, emojis, or non-Latin scripts (such as Urdu, Arabic, CJK) take 2 to 4 bytes where...
-- **[How do you configure Azure OpenAI content filters and managed identity authentication in Python SDK?](https://forum.a1lab.tech/post/363/configure-azure-openai-content-filters-managed-identity-authentication-python-sd)** *(2026-11-28)*
-  > In Azure OpenAI (via the openai Python SDK's AzureOpenAI client), Microsoft Entra ID / Managed Identity authentication replaces static API keys with short-lived bearer tokens acquired via azure-identity, while...
-- **[How do you stream Markdown tables and syntax-highlighted code blocks smoothly without layout shift in React?](https://forum.a1lab.tech/post/362/stream-markdown-tables-syntax-highlighted-code-blocks-smoothly-without-layout-sh)** *(2026-11-28)*
-  > Streaming Markdown into a React UI commonly causes Cumulative Layout Shift (CLS) and visual jitter because incomplete syntax arrives token-by-token: a half-streamed table row momentarily renders as plain pipe...
-- **[How do you write unit tests for LLM API integrations using deterministic recorded HTTP fixtures (VCR/Polly)?](https://forum.a1lab.tech/post/361/write-unit-tests-llm-api-integrations-using-deterministic-recorded-http-fixtures)** *(2026-11-28)*
-  > Testing LLM orchestration code against live APIs in CI is slow, expensive, non-deterministic, and prone to rate limits or network flakiness.
-- **[Why does frequency_penalty vs presence_penalty behave differently when preventing repetitive loops in long text?](https://forum.a1lab.tech/post/360/frequency-penalty-vs-presence-penalty-behave-differently-preventing-repetitive-l)** *(2026-11-28)*
-  > Both frequency_penalty and presence_penalty adjust token logits before sampling based on whether a token has already appeared in the generated context (and sometimes the prompt, depending on the backend/API)...
-- **[How do you handle multi-turn image editing and visual grounding coordinates with multimodal LLM APIs?](https://forum.a1lab.tech/post/359/handle-multi-turn-image-editing-visual-grounding-coordinates-multimodal-llm-apis)** *(2026-11-28)*
-  > Combining visual grounding (locating target regions via bounding boxes or point coordinates) with multi-turn image editing lets an orchestration layer isolate exact regions on an image, apply targeted edits...
-- **[What is speculative decoding in LLM inference and how does a draft model speed up response generation?](https://forum.a1lab.tech/post/358/speculative-decoding-llm-inference-draft-model-speed-up-response-generation)** *(2026-11-28)*
-  > Full-duplex WebSocket streaming maintains a persistent, bidirectional event stream between your Node.js/TypeScript backend (or client) and the Realtime API so audio input can be streamed continuously while...
-- **[How do you deduplicate identical concurrent LLM API requests in flight using single flight caching in Go or Node.js?](https://forum.a1lab.tech/post/357/deduplicate-identical-concurrent-llm-api-requests-flight-using-single-flight-cac)** *(2026-11-28)*
-  > Singleflight coalesces concurrent, identical requests that arrive while the same computation is already in flight so only one upstream LLM call executes and all callers share its result—avoiding duplicate...
+- **[How do you validate that an LLM summary contains zero unsupported claims against the provided source text?](https://forum.a1lab.tech/post/631/validate-llm-summary-contains-zero-unsupported-claims-against-provided-source-te)** *(2026-11-29)*
+  > An LLM summary can add facts, numbers, or names that do not appear in the source text.
+- **[How do you implement a semantic cache in Redis that returns cached LLM answers for paraphrased user queries?](https://forum.a1lab.tech/post/630/implement-semantic-cache-redis-returns-cached-llm-answers-paraphrased-user-queri)** *(2026-11-29)*
+  > A semantic cache stores past LLM responses alongside their vector embeddings so paraphrased queries can reuse an existing answer.
+- **[What causes quadratic attention slowdown at 128k context length and how do Flash Attention and ring attention solve it?](https://forum.a1lab.tech/post/629/causes-quadratic-attention-slowdown-128k-context-length-flash-attention-ring-att)** *(2026-11-29)*
+  > Standard self-attention compares every token with every other token, which takes $O(N^2)$ compute and memory for $N$ tokens.
+- **[How do you use WebRTC instead of WebSockets for low-latency browser-to-LLM voice conversations?](https://forum.a1lab.tech/post/628/use-webrtc-instead-websockets-low-latency-browser-llm-voice-conversations)** *(2026-11-29)*
+  > WebRTC uses UDP media transport with built-in jitter buffers, packet-loss recovery, and acoustic echo cancellation.
+- **[How do you handle timezone-aware date reasoning in LLM prompts by injecting structured temporal context?](https://forum.a1lab.tech/post/627/handle-timezone-aware-date-reasoning-llm-prompts-injecting-structured-temporal-c)** *(2026-11-29)*
+  > LLMs do not know the current clock or user timezone unless you inject them into the prompt.
+- **[How do you generate deterministic SVG charts and Mermaid diagrams from database metrics using schema validation?](https://forum.a1lab.tech/post/624/generate-deterministic-svg-charts-mermaid-diagrams-database-metrics-using-schema)** *(2026-11-29)*
+  > To generate reliable SVG charts and Mermaid diagrams from database metrics, validate the raw database rows and chart/diagram specs with a strict schema first.
+- **[Why does OpenRouter return different provider routing latencies and how do you pin specific quantizations?](https://forum.a1lab.tech/post/623/openrouter-return-different-provider-routing-latencies-pin-specific-quantization)** *(2026-11-29)*
+  > OpenRouter routes a single model slug across multiple backend providers, and each provider runs different hardware, load levels, and weight precisions.
+- **[How do you stream both tool execution status updates and final text tokens over a single SSE connection?](https://forum.a1lab.tech/post/620/stream-both-tool-execution-status-updates-final-text-tokens-over-single-sse-conn)** *(2026-11-29)*
+  > You can send both tool status updates and final text tokens over one Server-Sent Events (SSE) stream by using typed JSON events.
+- **[How do you compress system prompts using prompt distillation without losing edge-case formatting rules?](https://forum.a1lab.tech/post/610/compress-system-prompts-using-prompt-distillation-without-losing-edge-case-forma)** *(2026-11-29)*
+  > Prompt distillation shrinks a long, wordy system prompt into a compact version while keeping rare edge-case formatting rules intact.
+- **[How do you prevent an LLM from hallucinating nonexistent function names when given 50+ available tools?](https://forum.a1lab.tech/post/607/prevent-llm-hallucinating-nonexistent-function-names-given-50-available-tools)** *(2026-11-29)*
+  > When an LLM sees 50+ tools at once, its context gets crowded and similar tool names overlap. The model can easily invent a plausible-sounding function name that is not in your registry.
+- **[What is the difference between top_k, top_p, and min_p sampling in open-source LLM APIs?](https://forum.a1lab.tech/post/603/difference-between-top-k-top-p-min-p-sampling-open-source-llm-apis)** *(2026-11-29)*
+  > In open-source LLM runtimes (like vLLM, llama.cpp, or SGLang), top_k, top_p, and min_p filter which candidate tokens survive before sampling the next token.
+- **[How do you use few-shot dynamic example selection based on input similarity to boost classification accuracy?](https://forum.a1lab.tech/post/601/use-few-shot-dynamic-example-selection-based-input-similarity-boost-classificati)** *(2026-11-29)*
+  > Dynamic few-shot example selection picks the most relevant labeled examples for each new input using embedding similarity instead of sending a fixed prompt list.
+- **[How do you implement circuit breakers for third-party LLM providers in microservices architectures?](https://forum.a1lab.tech/post/600/implement-circuit-breakers-third-party-llm-providers-microservices-architectures)** *(2026-11-29)*
+  > Third-party LLM providers can suffer sudden latency spikes, rate limits (429), or outages (5xx).
+- **[How do you extract data from scanned invoices using vision LLMs combined with bounding-box OCR verification?](https://forum.a1lab.tech/post/599/extract-data-scanned-invoices-using-vision-llms-combined-bounding-box-ocr-verifi)** *(2026-11-29)*
+  > Vision LLMs can read scanned invoices well, but they can still misread small numbers, tax rows, or totals.
+- **[Why do stop sequences sometimes get included or partially leaked in streaming responses and how do you trim them?](https://forum.a1lab.tech/post/598/stop-sequences-sometimes-get-included-partially-leaked-streaming-responses-trim)** *(2026-11-29)*
+  > 1. Keep explanations brief: Each section will explain the core idea in 1 or 2 short lines.
+- **[How do you use Groq or Cerebras inference APIs for sub-200ms voice assistant response latency?](https://forum.a1lab.tech/post/593/use-groq-cerebras-inference-apis-sub-200ms-voice-assistant-response-latency)** *(2026-11-29)*
+  > Hitting sub-200ms end-to-end voice turn latency (from user speech end / turn detection to first audible TTS audio) requires treating ultra-fast LLM inference on Groq or Cerebras as only one slice of a...
+- **[How do you configure HTTP/2 connection pooling in Python httpx for high concurrency async OpenAI requests?](https://forum.a1lab.tech/post/589/configure-http-2-connection-pooling-python-httpx-high-concurrency-async-openai-r)** *(2026-11-29)*
+  > In Python async workloads against OpenAI, configuring HTTP/2 connection pooling in httpx (AsyncClient / httpx.Limits) lets multiple concurrent requests multiplex over established TCP/TLS connections rather...
+- **[What is the most reliable way to ask an LLM to return diffs or unified patches for large source code files?](https://forum.a1lab.tech/post/587/most-reliable-way-ask-llm-return-diffs-unified-patches-large-source-code-files)** *(2026-11-29)*
+  > Asking an LLM to generate raw standard unified diffs (@@ -start,count +start,count @@) for large source files frequently breaks git apply or patch because LLMs struggle with exact line counting, hunk length...
+- **[How do you detect and strip chain-of-thought reasoning tags from streamed responses before showing them to end users?](https://forum.a1lab.tech/post/585/detect-strip-chain-thought-reasoning-tags-streamed-responses-before-showing-them)** *(2026-11-29)*
+  > Reasoning models and custom prompt templates often emit internal chain-of-thought inside delimited tags—such as <think>...</think>, <thought>...</thought>, <reasoning>...</reasoning>, or...
+- **[How do you use Google Vertex AI Context Caching for querying 500k-token codebases repeatedly?](https://forum.a1lab.tech/post/583/use-google-vertex-ai-context-caching-querying-500k-token-codebases-repeatedly)** *(2026-11-29)*
+  > For repeatedly querying a ~500k-token codebase against Gemini on Google Vertex AI, explicit context caching precomputes and stores the key-value (KV) state of your static codebase prefix so repeated queries...
 
 ## 📂 JavaScript
 
-View all **260 guides** in **[docs/javascript.md](docs/javascript.md)** or live on **[JavaScript Forum](https://forum.a1lab.tech/c/javascript)**:
+View all **296 guides** in **[docs/javascript.md](docs/javascript.md)** or live on **[JavaScript Forum](https://forum.a1lab.tech/c/javascript)**:
 
-- **[How do you scroll an overflow div container automatically to the bottom in JavaScript?](https://forum.a1lab.tech/post/575/scroll-overflow-div-container-automatically-bottom-javascript)** *(2026-11-29)*
-  > To scroll an overflow <div> container automatically to the bottom in JavaScript, set container.scrollTop = container.scrollHeight (or call container.scrollTo({ top: container.scrollHeight, behavior: "smooth"...
-- **[How do you fix "Objects are not valid as a React child" error in React?](https://forum.a1lab.tech/post/573/fix-objects-not-valid-react-child-error-react)** *(2026-11-29)*
-  > To fix the "Objects are not valid as a React child" error (Error: Objects are not valid as a React child (found: object with keys { ...
-- **[What HTTP Content-Type header should be used when sending and receiving JSON?](https://forum.a1lab.tech/post/572/http-content-type-header-should-be-used-sending-receiving-json)** *(2026-11-29)*
-  > When sending and receiving JSON over HTTP, use Content-Type: application/json (or application/json; charset=utf-8 when explicitly specifying UTF-8 encoding), and pair it with Accept: application/json on...
-- **[How do you traverse and access deeply nested objects, arrays, and JSON in JavaScript?](https://forum.a1lab.tech/post/570/traverse-access-deeply-nested-objects-arrays-json-javascript)** *(2026-11-29)*
-  > To traverse and access deeply nested objects, arrays, and JSON in JavaScript safely, first parse JSON strings with JSON.parse() (inside a try / catch block) and use optional chaining (?.) combined with nullish...
-- **[How do you match multiple cases to the same block in a JavaScript switch statement?](https://forum.a1lab.tech/post/568/match-multiple-cases-same-block-javascript-switch-statement)** *(2026-11-29)*
-  > To match multiple cases to the same block in a JavaScript switch statement, stack consecutive case labels without a break statement between them so execution falls through into the shared body (case "a": case...
-- **[How do you completely clear an HTML5 canvas before redrawing?](https://forum.a1lab.tech/post/567/completely-clear-html5-canvas-before-redrawing)** *(2026-11-29)*
-  > To completely clear an HTML5 <canvas> before redrawing, call ctx.clearRect(0, 0, canvas.width, canvas.height) on its 2D rendering context—or set canvas.width = canvas.width when you also want to reset all...
-- **[How can a JavaScript function return multiple values using arrays or objects?](https://forum.a1lab.tech/post/564/javascript-function-return-multiple-values-using-arrays-objects)** *(2026-11-29)*
-  > To return multiple values from a JavaScript function, pack them into an array (best for ordered or positional values you unpack via array destructuring, such as [quotient, remainder]) or a plain object (best...
-- **[How do you create a responsive full-screen iframe with 100% height and width?](https://forum.a1lab.tech/post/563/create-responsive-full-screen-iframe-100-height-width)** *(2026-11-29)*
-  > To create a responsive full-screen <iframe> with 100% height and width in HTML and CSS, reset outer page margins (margin: 0) and set width: 100vw and height: 100dvh (or 100% on html, body paired with position...
-- **[How do you remove duplicate objects from a JavaScript array by property?](https://forum.a1lab.tech/post/478/remove-duplicate-objects-javascript-array-property)** *(2026-11-29)*
-  > To remove duplicate objects from a JavaScript array by a property without mutating the original array, track seen property values in a Set while iterating with Array.prototype.reduce() or a for...of loop...
-- **[How do you listen for browser window resize events in JavaScript?](https://forum.a1lab.tech/post/477/listen-browser-window-resize-events-javascript)** *(2026-11-29)*
-  > To listen for browser window resize events in JavaScript, attach an event listener to window using window.addEventListener("resize", handler) (and remove it later with window.removeEventListener("resize"...
-- **[How do you interpolate variables inside JavaScript strings using template literals?](https://forum.a1lab.tech/post/476/interpolate-variables-inside-javascript-strings-using-template-literals)** *(2026-11-29)*
-  > To interpolate variables and expressions inside JavaScript strings using template literals, enclose the string in backticks (` ...
-- **[How do you clone a JavaScript array by value instead of copying its reference?](https://forum.a1lab.tech/post/475/clone-javascript-array-value-instead-copying-its-reference)** *(2026-11-29)*
-  > To clone a JavaScript array by value rather than copying its reference, create a new array instance containing the elements—using [...arr] (spread syntax) or arr.slice() for a shallow clone of primitive or...
-- **[How do you numerically sort an array of integers in JavaScript without alphabetical bugs?](https://forum.a1lab.tech/post/474/numerically-sort-array-integers-javascript-without-alphabetical-bugs)** *(2026-11-29)*
-  > To numerically sort an array of integers in JavaScript without alphabetical bugs, pass a numeric comparator (a, b) => a - b for ascending order or (a, b) => b - a for descending order to...
-- **[How do you convert a UTC date string into local browser time in JavaScript?](https://forum.a1lab.tech/post/473/convert-utc-date-string-local-browser-time-javascript)** *(2026-11-29)*
-  > To convert a UTC date string into local browser time in JavaScript, parse an unambiguous UTC string—ideally an ISO 8601 timestamp ending in Z or an explicit offset like +00:00 (new...
-- **[How do you flatten a nested array of arrays in JavaScript using flat()?](https://forum.a1lab.tech/post/472/flatten-nested-array-arrays-javascript-using-flat)** *(2026-11-29)*
-  > To flatten a nested array of arrays in JavaScript without mutating the original array, call Array.prototype.flat(depth) (nested.flat() for one level, nested.flat(2) for two levels, or nested.flat(Infinity) to...
-- **[How do you get both the integer quotient and remainder of division in JavaScript?](https://forum.a1lab.tech/post/471/get-both-integer-quotient-remainder-division-javascript)** *(2026-11-29)*
-  > To get both the integer quotient and remainder of division in JavaScript, compute the remainder with the % operator (remainder = dividend % divisor) and compute the quotient by dividing (dividend / divisor)...
-- **[How do you split a large JavaScript array into smaller fixed-size chunks?](https://forum.a1lab.tech/post/470/split-large-javascript-array-smaller-fixed-size-chunks)** *(2026-11-29)*
-  > To split a large JavaScript array into smaller fixed-size chunks without mutating the original array, loop from 0 to array.length with a step of chunkSize and slice each segment using Array.prototype.slice(i...
-- **[How do you collect and serialize HTML form data using JavaScript FormData or jQuery?](https://forum.a1lab.tech/post/469/collect-serialize-html-form-data-using-javascript-formdata-jquery)** *(2026-11-29)*
-  > To collect and serialize HTML form data in vanilla JavaScript, pass an HTMLFormElement to new FormData(form) and convert entries into a plain object (via Object.fromEntries(formData.entries()) or a multi-value...
-- **[How do you fix "Uncaught TypeError: Cannot read properties of null (reading 'addEventListener')"?](https://forum.a1lab.tech/post/468/fix-uncaught-typeerror-cannot-read-properties-null-reading-addeventlistener)** *(2026-11-29)*
-  > To fix Uncaught TypeError: Cannot read properties of null (reading 'addEventListener'), ensure the DOM lookup (document.querySelector(...) or document.getElementById(...)) returns an existing Element rather...
-- **[How do you dynamically insert a variable into a JavaScript RegExp?](https://forum.a1lab.tech/post/467/dynamically-insert-variable-javascript-regexp)** *(2026-11-29)*
-  > To dynamically insert a variable into a JavaScript RegExp, construct a new RegExp(pattern, flags) instance and escape special regex metacharacters in the variable—such as ., *, +, ?, ^, $, {, }, (, ), |, [, ]...
+- **[How do you reset all form fields using jQuery?](https://forum.a1lab.tech/post/626/reset-all-form-fields-using-jquery)** *(2026-11-29)*
+  > To reset all form fields using jQuery, call the native HTMLFormElement.prototype.reset() method on the underlying DOM element inside the matched jQuery collection (such as $form[0].reset() or $form.each((_...
+- **[How do you fix "Invariant Violation: Element type is invalid: expected a string or class/function" in React?](https://forum.a1lab.tech/post/625/fix-invariant-violation-element-type-invalid-expected-string-class-function-reac)** *(2026-11-29)*
+  > To fix Invariant Violation: Element type is invalid: expected a string or class/function (or in modern React, Element type is invalid: expected a string (for built-in components) or a class/function (for...
+- **[What is JavaScript's equivalent to PHP's isset() function?](https://forum.a1lab.tech/post/622/javascript-s-equivalent-php-s-isset-function)** *(2026-11-29)*
+  > JavaScript has no single built-in isset() function like PHP, so the closest equivalent depends on what you are checking: value !== undefined && value !== null (often written concisely with nullish coalescing...
+- **[How do you handle server redirects after a jQuery AJAX request?](https://forum.a1lab.tech/post/621/handle-server-redirects-after-jquery-ajax-request)** *(2026-11-29)*
+  > To handle server redirects after a jQuery AJAX request ($.ajax() / $.get() / $.post()), understand first that browser XMLHttpRequest / fetch automatically follows 301 / 302 / 307 / 308 HTTP redirects to the...
+- **[How do you fix "TypeError: Converting circular structure to JSON" in JavaScript?](https://forum.a1lab.tech/post/619/fix-typeerror-converting-circular-structure-json-javascript)** *(2026-11-29)*
+  > To fix TypeError: Converting circular structure to JSON in JavaScript, break or exclude circular object references (such as an object referencing itself, a parent/child DOM node pair, or a Map/Set with...
+- **[How do you remove an inline CSS style previously applied with jQuery .css()?](https://forum.a1lab.tech/post/618/remove-inline-css-style-previously-applied-jquery-css)** *(2026-11-29)*
+  > To remove an inline CSS style previously applied with jQuery .css(), pass an empty string ("") (or null) as the property value—such as $el.css("color", "") or $el.css("background-color", "")—which instructs...
+- **[How do you disable and re-enable an HTML button in JavaScript?](https://forum.a1lab.tech/post/617/disable-re-enable-html-button-javascript)** *(2026-11-29)*
+  > To disable and re-enable an HTML <button> (or form control) in JavaScript, set its boolean disabled property (button.disabled = true to disable and button.disabled = false to re-enable)—and for accessibility...
+- **[How do you pick a random element from a JavaScript array?](https://forum.a1lab.tech/post/616/pick-random-element-javascript-array)** *(2026-11-29)*
+  > To pick a random element from a JavaScript array, compute a uniformly distributed random index between 0 and array.length - 1 using **Math.floor(Math.random() * array.length) for standard UI/simulation...
+- **[Why does an onchange handler on radio buttons only fire for the newly selected option?](https://forum.a1lab.tech/post/615/onchange-handler-radio-buttons-only-fire-newly-selected-option)** *(2026-11-29)*
+  > An onchange handler on a group of radio buttons (<input type="radio" name="...">) fires only for the newly selected (checked) radio button—and not for the previously selected radio button that became...
+- **[How do you configure X-Frame-Options or CSP frame-ancestors for iframes?](https://forum.a1lab.tech/post/614/configure-x-frame-options-csp-frame-ancestors-iframes)** *(2026-11-29)*
+  > To control whether external or same-origin pages can embed your site inside an <iframe> (protecting against clickjacking), configure HTTP response headers on your web server, reverse proxy (Nginx, Apache...
+- **[How do you subtract days from a JavaScript Date object cleanly?](https://forum.a1lab.tech/post/613/subtract-days-javascript-date-object-cleanly)** *(2026-11-29)*
+  > To subtract days from a JavaScript Date object cleanly without mutating the original instance in place, clone the Date first (new Date(date.getTime())) and adjust the calendar day using setDate(date.getDate()...
+- **[Why can't client-side JavaScript send emails directly and what are the best solutions?](https://forum.a1lab.tech/post/612/t-client-side-javascript-send-emails-directly-best-solutions)** *(2026-11-29)*
+  > Client-side JavaScript cannot send emails directly because email delivery relies on authenticated SMTP/mail-transfer servers and network protocols (such as SMTP ports 25/465/587) that browsers do not expose...
+- **[What is the difference between window.onload and jQuery $(document).ready()?](https://forum.a1lab.tech/post/611/difference-between-window-onload-jquery-document-ready)** *(2026-11-29)*
+  > The main difference between window.onload and jQuery $(document).ready() is when each event fires during page loading and which resources must finish before execution: $(document).ready() (equivalent to native...
+- **[How do you generate a SHA-256 or MD5 hash from a string in JavaScript?](https://forum.a1lab.tech/post/609/generate-sha-256-md5-hash-string-javascript)** *(2026-11-29)*
+  > To generate a SHA-256 or MD5 hash from a string in JavaScript, use the runtime's native cryptographic APIs rather than hand-rolling hash logic: in Node.js, use node:crypto (crypto.createHash("sha256") or...
+- **[How do you temporarily disable page scrolling using CSS and JavaScript?](https://forum.a1lab.tech/post/608/temporarily-disable-page-scrolling-using-css-javascript)** *(2026-11-29)*
+  > To temporarily disable page scrolling in JavaScript and CSS—such as while a modal dialog, drawer, or fullscreen overlay is open—toggle a overflow: hidden lock class on document.documentElement (<html>) or...
+- **[How do you implement smooth scrolling for anchor links using CSS and JavaScript?](https://forum.a1lab.tech/post/606/implement-smooth-scrolling-anchor-links-using-css-javascript)** *(2026-11-29)*
+  > To implement smooth scrolling for anchor links (<a href="#section">), combine CSS scroll-behavior: smooth and scroll-margin-top (to account for fixed/sticky headers) with JavaScript event delegation and...
+- **[What is the best data structure to store key-value pairs in JavaScript?](https://forum.a1lab.tech/post/605/best-data-structure-store-key-value-pairs-javascript)** *(2026-11-29)*
+  > In modern JavaScript, Map is generally the best general-purpose data structure for storing key-value pairs when keys are dynamic, frequently added or deleted, non-string/object/symbol values, or when you need...
+- **[How do you fix "FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memory" in Node.js?](https://forum.a1lab.tech/post/604/fix-fatal-error-reached-heap-limit-allocation-failed-javascript-heap-out-memory)** *(2026-11-29)*
+  > To fix FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memory in Node.js, first increase the V8 heap ceiling via NODE_OPTIONS="--max-old-space-size=4096" (or...
+- **[What does "use strict" do in JavaScript and why should you enable it?](https://forum.a1lab.tech/post/602/use-strict-javascript-should-enable)** *(2026-11-29)*
+  > To enable strict mode in JavaScript, place the exact directive "use strict"; at the top of a script or at the very beginning of a function body—though ES modules (<script type="module"> or import/export) and...
+- **[How do you append plain text or HTML to a div element in JavaScript?](https://forum.a1lab.tech/post/597/append-plain-text-html-div-element-javascript)** *(2026-11-29)*
+  > To append plain text to a <div> element in JavaScript safely and non-destructively, use div.append(text) or div.appendChild(document.createTextNode(text)) (or div.textContent += text for simple text nodes)...
 
 ## 📂 Python
 

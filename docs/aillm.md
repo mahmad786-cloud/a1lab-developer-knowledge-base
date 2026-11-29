@@ -1,9 +1,49 @@
 # 📂 AI & LLM — A1Lab Developer Knowledge Base (Part 1/1)
 
-> Live Forum Category: **[AI & LLM on A1Lab Forum](https://forum.a1lab.tech/c/aillm)** | Guides in this part: **60** / **60** | Last Synced: `2026-11-29 13:42 UTC`
+> Live Forum Category: **[AI & LLM on A1Lab Forum](https://forum.a1lab.tech/c/aillm)** | Guides in this part: **80** / **80** | Last Synced: `2026-11-29 14:41 UTC`
 
 ---
 
+- **[How do you validate that an LLM summary contains zero unsupported claims against the provided source text?](https://forum.a1lab.tech/post/631/validate-llm-summary-contains-zero-unsupported-claims-against-provided-source-te)** *(2026-11-29)*
+  > An LLM summary can add facts, numbers, or names that do not appear in the source text.
+- **[How do you implement a semantic cache in Redis that returns cached LLM answers for paraphrased user queries?](https://forum.a1lab.tech/post/630/implement-semantic-cache-redis-returns-cached-llm-answers-paraphrased-user-queri)** *(2026-11-29)*
+  > A semantic cache stores past LLM responses alongside their vector embeddings so paraphrased queries can reuse an existing answer.
+- **[What causes quadratic attention slowdown at 128k context length and how do Flash Attention and ring attention solve it?](https://forum.a1lab.tech/post/629/causes-quadratic-attention-slowdown-128k-context-length-flash-attention-ring-att)** *(2026-11-29)*
+  > Standard self-attention compares every token with every other token, which takes $O(N^2)$ compute and memory for $N$ tokens.
+- **[How do you use WebRTC instead of WebSockets for low-latency browser-to-LLM voice conversations?](https://forum.a1lab.tech/post/628/use-webrtc-instead-websockets-low-latency-browser-llm-voice-conversations)** *(2026-11-29)*
+  > WebRTC uses UDP media transport with built-in jitter buffers, packet-loss recovery, and acoustic echo cancellation.
+- **[How do you handle timezone-aware date reasoning in LLM prompts by injecting structured temporal context?](https://forum.a1lab.tech/post/627/handle-timezone-aware-date-reasoning-llm-prompts-injecting-structured-temporal-c)** *(2026-11-29)*
+  > LLMs do not know the current clock or user timezone unless you inject them into the prompt.
+- **[How do you generate deterministic SVG charts and Mermaid diagrams from database metrics using schema validation?](https://forum.a1lab.tech/post/624/generate-deterministic-svg-charts-mermaid-diagrams-database-metrics-using-schema)** *(2026-11-29)*
+  > To generate reliable SVG charts and Mermaid diagrams from database metrics, validate the raw database rows and chart/diagram specs with a strict schema first.
+- **[Why does OpenRouter return different provider routing latencies and how do you pin specific quantizations?](https://forum.a1lab.tech/post/623/openrouter-return-different-provider-routing-latencies-pin-specific-quantization)** *(2026-11-29)*
+  > OpenRouter routes a single model slug across multiple backend providers, and each provider runs different hardware, load levels, and weight precisions.
+- **[How do you stream both tool execution status updates and final text tokens over a single SSE connection?](https://forum.a1lab.tech/post/620/stream-both-tool-execution-status-updates-final-text-tokens-over-single-sse-conn)** *(2026-11-29)*
+  > You can send both tool status updates and final text tokens over one Server-Sent Events (SSE) stream by using typed JSON events.
+- **[How do you compress system prompts using prompt distillation without losing edge-case formatting rules?](https://forum.a1lab.tech/post/610/compress-system-prompts-using-prompt-distillation-without-losing-edge-case-forma)** *(2026-11-29)*
+  > Prompt distillation shrinks a long, wordy system prompt into a compact version while keeping rare edge-case formatting rules intact.
+- **[How do you prevent an LLM from hallucinating nonexistent function names when given 50+ available tools?](https://forum.a1lab.tech/post/607/prevent-llm-hallucinating-nonexistent-function-names-given-50-available-tools)** *(2026-11-29)*
+  > When an LLM sees 50+ tools at once, its context gets crowded and similar tool names overlap. The model can easily invent a plausible-sounding function name that is not in your registry.
+- **[What is the difference between top_k, top_p, and min_p sampling in open-source LLM APIs?](https://forum.a1lab.tech/post/603/difference-between-top-k-top-p-min-p-sampling-open-source-llm-apis)** *(2026-11-29)*
+  > In open-source LLM runtimes (like vLLM, llama.cpp, or SGLang), top_k, top_p, and min_p filter which candidate tokens survive before sampling the next token.
+- **[How do you use few-shot dynamic example selection based on input similarity to boost classification accuracy?](https://forum.a1lab.tech/post/601/use-few-shot-dynamic-example-selection-based-input-similarity-boost-classificati)** *(2026-11-29)*
+  > Dynamic few-shot example selection picks the most relevant labeled examples for each new input using embedding similarity instead of sending a fixed prompt list.
+- **[How do you implement circuit breakers for third-party LLM providers in microservices architectures?](https://forum.a1lab.tech/post/600/implement-circuit-breakers-third-party-llm-providers-microservices-architectures)** *(2026-11-29)*
+  > Third-party LLM providers can suffer sudden latency spikes, rate limits (429), or outages (5xx).
+- **[How do you extract data from scanned invoices using vision LLMs combined with bounding-box OCR verification?](https://forum.a1lab.tech/post/599/extract-data-scanned-invoices-using-vision-llms-combined-bounding-box-ocr-verifi)** *(2026-11-29)*
+  > Vision LLMs can read scanned invoices well, but they can still misread small numbers, tax rows, or totals.
+- **[Why do stop sequences sometimes get included or partially leaked in streaming responses and how do you trim them?](https://forum.a1lab.tech/post/598/stop-sequences-sometimes-get-included-partially-leaked-streaming-responses-trim)** *(2026-11-29)*
+  > 1. Keep explanations brief: Each section will explain the core idea in 1 or 2 short lines.
+- **[How do you use Groq or Cerebras inference APIs for sub-200ms voice assistant response latency?](https://forum.a1lab.tech/post/593/use-groq-cerebras-inference-apis-sub-200ms-voice-assistant-response-latency)** *(2026-11-29)*
+  > Hitting sub-200ms end-to-end voice turn latency (from user speech end / turn detection to first audible TTS audio) requires treating ultra-fast LLM inference on Groq or Cerebras as only one slice of a...
+- **[How do you configure HTTP/2 connection pooling in Python httpx for high concurrency async OpenAI requests?](https://forum.a1lab.tech/post/589/configure-http-2-connection-pooling-python-httpx-high-concurrency-async-openai-r)** *(2026-11-29)*
+  > In Python async workloads against OpenAI, configuring HTTP/2 connection pooling in httpx (AsyncClient / httpx.Limits) lets multiple concurrent requests multiplex over established TCP/TLS connections rather...
+- **[What is the most reliable way to ask an LLM to return diffs or unified patches for large source code files?](https://forum.a1lab.tech/post/587/most-reliable-way-ask-llm-return-diffs-unified-patches-large-source-code-files)** *(2026-11-29)*
+  > Asking an LLM to generate raw standard unified diffs (@@ -start,count +start,count @@) for large source files frequently breaks git apply or patch because LLMs struggle with exact line counting, hunk length...
+- **[How do you detect and strip chain-of-thought reasoning tags from streamed responses before showing them to end users?](https://forum.a1lab.tech/post/585/detect-strip-chain-thought-reasoning-tags-streamed-responses-before-showing-them)** *(2026-11-29)*
+  > Reasoning models and custom prompt templates often emit internal chain-of-thought inside delimited tags—such as <think>...</think>, <thought>...</thought>, <reasoning>...</reasoning>, or...
+- **[How do you use Google Vertex AI Context Caching for querying 500k-token codebases repeatedly?](https://forum.a1lab.tech/post/583/use-google-vertex-ai-context-caching-querying-500k-token-codebases-repeatedly)** *(2026-11-29)*
+  > For repeatedly querying a ~500k-token codebase against Gemini on Google Vertex AI, explicit context caching precomputes and stores the key-value (KV) state of your static codebase prefix so repeated queries...
 - **[How do you build a human-in-the-loop approval gate before executing destructive tool calls in a web app?](https://forum.a1lab.tech/post/574/build-human-loop-approval-gate-before-executing-destructive-tool-calls-web-app)** *(2026-11-29)*
   > A human-in-the-loop (HITL) approval gate pauses execution before an LLM-requested destructive or high-impact tool call (such as deleting a record, issuing a refund, sending an external email, or changing...
 - **[Why do LLMs struggle with character-level string manipulation and counting, and how do subword BPE tokenizers cause it?](https://forum.a1lab.tech/post/571/llms-struggle-character-level-string-manipulation-counting-subword-bpe-tokenizer)** *(2026-11-29)*

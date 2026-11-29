@@ -6,246 +6,246 @@
     <atom:link href="https://raw.githubusercontent.com/mahmad786-cloud/a1lab-developer-knowledge-base/main/feed.xml" rel="self" type="application/rss+xml" />
     <description>Curated programming solutions, debugging guides, and system design discussions from A1Lab Developer Forum.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 13:42:23 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 14:41:10 +0000</lastBuildDate>
     <item>
-      <title>How do you scroll an overflow div container automatically to the bottom in JavaScript?</title>
-      <link>https://forum.a1lab.tech/post/575/scroll-overflow-div-container-automatically-bottom-javascript</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/575/scroll-overflow-div-container-automatically-bottom-javascript</guid>
-      <category>JavaScript</category>
-      <pubDate>Sun, 29 Nov 2026 13:42:02 +0000</pubDate>
-      <description><![CDATA[<p>To scroll an overflow &lt;div&gt; container automatically to the bottom in JavaScript, set container.scrollTop = container.scrollHeight (or call container.scrollTo({ top: container.scrollHeight, behavior: &quot;smooth&quot;...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/575/scroll-overflow-div-container-automatically-bottom-javascript">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you build a human-in-the-loop approval gate before executing destructive tool calls in a web app?</title>
-      <link>https://forum.a1lab.tech/post/574/build-human-loop-approval-gate-before-executing-destructive-tool-calls-web-app</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/574/build-human-loop-approval-gate-before-executing-destructive-tool-calls-web-app</guid>
+      <title>How do you validate that an LLM summary contains zero unsupported claims against the provided source text?</title>
+      <link>https://forum.a1lab.tech/post/631/validate-llm-summary-contains-zero-unsupported-claims-against-provided-source-te</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/631/validate-llm-summary-contains-zero-unsupported-claims-against-provided-source-te</guid>
       <category>AI &amp; LLM</category>
-      <pubDate>Sun, 29 Nov 2026 13:41:36 +0000</pubDate>
-      <description><![CDATA[<p>A human-in-the-loop (HITL) approval gate pauses execution before an LLM-requested destructive or high-impact tool call (such as deleting a record, issuing a refund, sending an external email, or changing...</p><p><strong>Category:</strong> AI &amp; LLM</p><p><a href="https://forum.a1lab.tech/post/574/build-human-loop-approval-gate-before-executing-destructive-tool-calls-web-app">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <pubDate>Sun, 29 Nov 2026 14:28:57 +0000</pubDate>
+      <description><![CDATA[<p>An LLM summary can add facts, numbers, or names that do not appear in the source text.</p><p><strong>Category:</strong> AI &amp; LLM</p><p><a href="https://forum.a1lab.tech/post/631/validate-llm-summary-contains-zero-unsupported-claims-against-provided-source-te">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you fix &quot;Objects are not valid as a React child&quot; error in React?</title>
-      <link>https://forum.a1lab.tech/post/573/fix-objects-not-valid-react-child-error-react</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/573/fix-objects-not-valid-react-child-error-react</guid>
-      <category>JavaScript</category>
-      <pubDate>Sun, 29 Nov 2026 13:41:18 +0000</pubDate>
-      <description><![CDATA[<p>To fix the &quot;Objects are not valid as a React child&quot; error (Error: Objects are not valid as a React child (found: object with keys { ...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/573/fix-objects-not-valid-react-child-error-react">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>What HTTP Content-Type header should be used when sending and receiving JSON?</title>
-      <link>https://forum.a1lab.tech/post/572/http-content-type-header-should-be-used-sending-receiving-json</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/572/http-content-type-header-should-be-used-sending-receiving-json</guid>
-      <category>JavaScript</category>
-      <pubDate>Sun, 29 Nov 2026 13:40:33 +0000</pubDate>
-      <description><![CDATA[<p>When sending and receiving JSON over HTTP, use Content-Type: application/json (or application/json; charset=utf-8 when explicitly specifying UTF-8 encoding), and pair it with Accept: application/json on...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/572/http-content-type-header-should-be-used-sending-receiving-json">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>Why do LLMs struggle with character-level string manipulation and counting, and how do subword BPE tokenizers cause it?</title>
-      <link>https://forum.a1lab.tech/post/571/llms-struggle-character-level-string-manipulation-counting-subword-bpe-tokenizer</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/571/llms-struggle-character-level-string-manipulation-counting-subword-bpe-tokenizer</guid>
+      <title>How do you implement a semantic cache in Redis that returns cached LLM answers for paraphrased user queries?</title>
+      <link>https://forum.a1lab.tech/post/630/implement-semantic-cache-redis-returns-cached-llm-answers-paraphrased-user-queri</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/630/implement-semantic-cache-redis-returns-cached-llm-answers-paraphrased-user-queri</guid>
       <category>AI &amp; LLM</category>
-      <pubDate>Sun, 29 Nov 2026 13:40:09 +0000</pubDate>
-      <description><![CDATA[<p>Large Language Models do not read raw characters or individual letters at input time—they read token IDs mapped to embedding vectors.</p><p><strong>Category:</strong> AI &amp; LLM</p><p><a href="https://forum.a1lab.tech/post/571/llms-struggle-character-level-string-manipulation-counting-subword-bpe-tokenizer">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <pubDate>Sun, 29 Nov 2026 14:28:06 +0000</pubDate>
+      <description><![CDATA[<p>A semantic cache stores past LLM responses alongside their vector embeddings so paraphrased queries can reuse an existing answer.</p><p><strong>Category:</strong> AI &amp; LLM</p><p><a href="https://forum.a1lab.tech/post/630/implement-semantic-cache-redis-returns-cached-llm-answers-paraphrased-user-queri">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you traverse and access deeply nested objects, arrays, and JSON in JavaScript?</title>
-      <link>https://forum.a1lab.tech/post/570/traverse-access-deeply-nested-objects-arrays-json-javascript</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/570/traverse-access-deeply-nested-objects-arrays-json-javascript</guid>
-      <category>JavaScript</category>
-      <pubDate>Sun, 29 Nov 2026 13:39:39 +0000</pubDate>
-      <description><![CDATA[<p>To traverse and access deeply nested objects, arrays, and JSON in JavaScript safely, first parse JSON strings with JSON.parse() (inside a try / catch block) and use optional chaining (?.) combined with nullish...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/570/traverse-access-deeply-nested-objects-arrays-json-javascript">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you transcribe long audio files exceeding 25 MB with Whisper API by chunking on silence boundaries?</title>
-      <link>https://forum.a1lab.tech/post/569/transcribe-long-audio-files-exceeding-25-mb-whisper-api-chunking-silence-boundar</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/569/transcribe-long-audio-files-exceeding-25-mb-whisper-api-chunking-silence-boundar</guid>
+      <title>What causes quadratic attention slowdown at 128k context length and how do Flash Attention and ring attention solve it?</title>
+      <link>https://forum.a1lab.tech/post/629/causes-quadratic-attention-slowdown-128k-context-length-flash-attention-ring-att</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/629/causes-quadratic-attention-slowdown-128k-context-length-flash-attention-ring-att</guid>
       <category>AI &amp; LLM</category>
-      <pubDate>Sun, 29 Nov 2026 13:39:17 +0000</pubDate>
-      <description><![CDATA[<p>OpenAI&#x27;s audio transcription endpoint enforces a strict 25 MB limit on the total HTTP multipart request body (26,214,400 bytes, including form fields and multipart boundaries).</p><p><strong>Category:</strong> AI &amp; LLM</p><p><a href="https://forum.a1lab.tech/post/569/transcribe-long-audio-files-exceeding-25-mb-whisper-api-chunking-silence-boundar">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <pubDate>Sun, 29 Nov 2026 14:27:11 +0000</pubDate>
+      <description><![CDATA[<p>Standard self-attention compares every token with every other token, which takes $O(N^2)$ compute and memory for $N$ tokens.</p><p><strong>Category:</strong> AI &amp; LLM</p><p><a href="https://forum.a1lab.tech/post/629/causes-quadratic-attention-slowdown-128k-context-length-flash-attention-ring-att">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you match multiple cases to the same block in a JavaScript switch statement?</title>
-      <link>https://forum.a1lab.tech/post/568/match-multiple-cases-same-block-javascript-switch-statement</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/568/match-multiple-cases-same-block-javascript-switch-statement</guid>
-      <category>JavaScript</category>
-      <pubDate>Sun, 29 Nov 2026 13:38:48 +0000</pubDate>
-      <description><![CDATA[<p>To match multiple cases to the same block in a JavaScript switch statement, stack consecutive case labels without a break statement between them so execution falls through into the shared body (case &quot;a&quot;: case...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/568/match-multiple-cases-same-block-javascript-switch-statement">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you completely clear an HTML5 canvas before redrawing?</title>
-      <link>https://forum.a1lab.tech/post/567/completely-clear-html5-canvas-before-redrawing</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/567/completely-clear-html5-canvas-before-redrawing</guid>
-      <category>JavaScript</category>
-      <pubDate>Sun, 29 Nov 2026 13:38:03 +0000</pubDate>
-      <description><![CDATA[<p>To completely clear an HTML5 &lt;canvas&gt; before redrawing, call ctx.clearRect(0, 0, canvas.width, canvas.height) on its 2D rendering context—or set canvas.width = canvas.width when you also want to reset all...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/567/completely-clear-html5-canvas-before-redrawing">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you implement idempotency keys on LLM-triggered webhook actions so retries never duplicate side effects?</title>
-      <link>https://forum.a1lab.tech/post/566/implement-idempotency-keys-llm-triggered-webhook-actions-so-retries-never-duplic</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/566/implement-idempotency-keys-llm-triggered-webhook-actions-so-retries-never-duplic</guid>
+      <title>How do you use WebRTC instead of WebSockets for low-latency browser-to-LLM voice conversations?</title>
+      <link>https://forum.a1lab.tech/post/628/use-webrtc-instead-websockets-low-latency-browser-llm-voice-conversations</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/628/use-webrtc-instead-websockets-low-latency-browser-llm-voice-conversations</guid>
       <category>AI &amp; LLM</category>
-      <pubDate>Sun, 29 Nov 2026 13:38:02 +0000</pubDate>
-      <description><![CDATA[<p>When an LLM invokes a tool or triggers an outbound webhook action (such as creating a refund, sending an email, charging a card, or updating a CRM record), network timeouts, worker crashes, or upstream LLM...</p><p><strong>Category:</strong> AI &amp; LLM</p><p><a href="https://forum.a1lab.tech/post/566/implement-idempotency-keys-llm-triggered-webhook-actions-so-retries-never-duplic">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <pubDate>Sun, 29 Nov 2026 14:25:50 +0000</pubDate>
+      <description><![CDATA[<p>WebRTC uses UDP media transport with built-in jitter buffers, packet-loss recovery, and acoustic echo cancellation.</p><p><strong>Category:</strong> AI &amp; LLM</p><p><a href="https://forum.a1lab.tech/post/628/use-webrtc-instead-websockets-low-latency-browser-llm-voice-conversations">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>What is the best way to pass tabular CSV data to an LLM—Markdown tables, JSON arrays, or YAML—for token efficiency?</title>
-      <link>https://forum.a1lab.tech/post/565/best-way-pass-tabular-csv-data-llm-markdown-tables-json-arrays-yaml-token-effici</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/565/best-way-pass-tabular-csv-data-llm-markdown-tables-json-arrays-yaml-token-effici</guid>
+      <title>How do you handle timezone-aware date reasoning in LLM prompts by injecting structured temporal context?</title>
+      <link>https://forum.a1lab.tech/post/627/handle-timezone-aware-date-reasoning-llm-prompts-injecting-structured-temporal-c</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/627/handle-timezone-aware-date-reasoning-llm-prompts-injecting-structured-temporal-c</guid>
       <category>AI &amp; LLM</category>
-      <pubDate>Sun, 29 Nov 2026 13:37:08 +0000</pubDate>
-      <description><![CDATA[<p>For pure token efficiency on flat tabular CSV data, raw CSV is typically the most compact because column headers appear only once and rows use minimal delimiters (commas + newlines).</p><p><strong>Category:</strong> AI &amp; LLM</p><p><a href="https://forum.a1lab.tech/post/565/best-way-pass-tabular-csv-data-llm-markdown-tables-json-arrays-yaml-token-effici">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <pubDate>Sun, 29 Nov 2026 14:24:15 +0000</pubDate>
+      <description><![CDATA[<p>LLMs do not know the current clock or user timezone unless you inject them into the prompt.</p><p><strong>Category:</strong> AI &amp; LLM</p><p><a href="https://forum.a1lab.tech/post/627/handle-timezone-aware-date-reasoning-llm-prompts-injecting-structured-temporal-c">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How can a JavaScript function return multiple values using arrays or objects?</title>
-      <link>https://forum.a1lab.tech/post/564/javascript-function-return-multiple-values-using-arrays-objects</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/564/javascript-function-return-multiple-values-using-arrays-objects</guid>
+      <title>How do you reset all form fields using jQuery?</title>
+      <link>https://forum.a1lab.tech/post/626/reset-all-form-fields-using-jquery</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/626/reset-all-form-fields-using-jquery</guid>
       <category>JavaScript</category>
-      <pubDate>Sun, 29 Nov 2026 13:36:02 +0000</pubDate>
-      <description><![CDATA[<p>To return multiple values from a JavaScript function, pack them into an array (best for ordered or positional values you unpack via array destructuring, such as [quotient, remainder]) or a plain object (best...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/564/javascript-function-return-multiple-values-using-arrays-objects">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <pubDate>Sun, 29 Nov 2026 14:22:55 +0000</pubDate>
+      <description><![CDATA[<p>To reset all form fields using jQuery, call the native HTMLFormElement.prototype.reset() method on the underlying DOM element inside the matched jQuery collection (such as $form[0].reset() or $form.each((_...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/626/reset-all-form-fields-using-jquery">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you create a responsive full-screen iframe with 100% height and width?</title>
-      <link>https://forum.a1lab.tech/post/563/create-responsive-full-screen-iframe-100-height-width</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/563/create-responsive-full-screen-iframe-100-height-width</guid>
+      <title>How do you fix &quot;Invariant Violation: Element type is invalid: expected a string or class/function&quot; in React?</title>
+      <link>https://forum.a1lab.tech/post/625/fix-invariant-violation-element-type-invalid-expected-string-class-function-reac</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/625/fix-invariant-violation-element-type-invalid-expected-string-class-function-reac</guid>
       <category>JavaScript</category>
-      <pubDate>Sun, 29 Nov 2026 13:35:10 +0000</pubDate>
-      <description><![CDATA[<p>To create a responsive full-screen &lt;iframe&gt; with 100% height and width in HTML and CSS, reset outer page margins (margin: 0) and set width: 100vw and height: 100dvh (or 100% on html, body paired with position...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/563/create-responsive-full-screen-iframe-100-height-width">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <pubDate>Sun, 29 Nov 2026 14:22:10 +0000</pubDate>
+      <description><![CDATA[<p>To fix Invariant Violation: Element type is invalid: expected a string or class/function (or in modern React, Element type is invalid: expected a string (for built-in components) or a class/function (for...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/625/fix-invariant-violation-element-type-invalid-expected-string-class-function-reac">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>What is the fastest way to remove all punctuation from a Python string?</title>
-      <link>https://forum.a1lab.tech/post/562/fastest-way-remove-all-punctuation-python-string</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/562/fastest-way-remove-all-punctuation-python-string</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 12:58:29 +0000</pubDate>
-      <description><![CDATA[<p>Use text.translate(str.maketrans(&quot;&quot;, &quot;&quot;, string.punctuation))—which builds a C-level lookup table once via str.maketrans() and strips every ASCII punctuation character in a single linear pass ($O(n)$) without...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/562/fastest-way-remove-all-punctuation-python-string">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you generate deterministic SVG charts and Mermaid diagrams from database metrics using schema validation?</title>
+      <link>https://forum.a1lab.tech/post/624/generate-deterministic-svg-charts-mermaid-diagrams-database-metrics-using-schema</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/624/generate-deterministic-svg-charts-mermaid-diagrams-database-metrics-using-schema</guid>
+      <category>AI &amp; LLM</category>
+      <pubDate>Sun, 29 Nov 2026 14:21:24 +0000</pubDate>
+      <description><![CDATA[<p>To generate reliable SVG charts and Mermaid diagrams from database metrics, validate the raw database rows and chart/diagram specs with a strict schema first.</p><p><strong>Category:</strong> AI &amp; LLM</p><p><a href="https://forum.a1lab.tech/post/624/generate-deterministic-svg-charts-mermaid-diagrams-database-metrics-using-schema">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you add an empty column with NaN or default values to a Pandas DataFrame?</title>
-      <link>https://forum.a1lab.tech/post/561/add-empty-column-nan-default-values-pandas-dataframe</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/561/add-empty-column-nan-default-values-pandas-dataframe</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 12:57:34 +0000</pubDate>
-      <description><![CDATA[<p>Assign a scalar value directly to a new column name—such as df[&quot;new_col&quot;] = np.nan (or pd.NA for nullable dtypes) for missing values, or df[&quot;new_col&quot;] = 0 / df[&quot;new_col&quot;] = &quot;&quot; for a constant default—to...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/561/add-empty-column-nan-default-values-pandas-dataframe">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>Why does OpenRouter return different provider routing latencies and how do you pin specific quantizations?</title>
+      <link>https://forum.a1lab.tech/post/623/openrouter-return-different-provider-routing-latencies-pin-specific-quantization</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/623/openrouter-return-different-provider-routing-latencies-pin-specific-quantization</guid>
+      <category>AI &amp; LLM</category>
+      <pubDate>Sun, 29 Nov 2026 14:20:27 +0000</pubDate>
+      <description><![CDATA[<p>OpenRouter routes a single model slug across multiple backend providers, and each provider runs different hardware, load levels, and weight precisions.</p><p><strong>Category:</strong> AI &amp; LLM</p><p><a href="https://forum.a1lab.tech/post/623/openrouter-return-different-provider-routing-latencies-pin-specific-quantization">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you group a Pandas DataFrame by two columns and get row counts?</title>
-      <link>https://forum.a1lab.tech/post/560/group-pandas-dataframe-two-columns-get-row-counts</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/560/group-pandas-dataframe-two-columns-get-row-counts</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 12:56:42 +0000</pubDate>
-      <description><![CDATA[<p>Call df.groupby([&quot;col1&quot;, &quot;col2&quot;], dropna=False).size().reset_index(name=&quot;count&quot;) (or df.value_counts([&quot;col1&quot;, &quot;col2&quot;], dropna=False).reset_index()) to group a DataFrame by two columns and return a clean...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/560/group-pandas-dataframe-two-columns-get-row-counts">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>What is JavaScript&#x27;s equivalent to PHP&#x27;s isset() function?</title>
+      <link>https://forum.a1lab.tech/post/622/javascript-s-equivalent-php-s-isset-function</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/622/javascript-s-equivalent-php-s-isset-function</guid>
+      <category>JavaScript</category>
+      <pubDate>Sun, 29 Nov 2026 14:20:26 +0000</pubDate>
+      <description><![CDATA[<p>JavaScript has no single built-in isset() function like PHP, so the closest equivalent depends on what you are checking: value !== undefined &amp;&amp; value !== null (often written concisely with nullish coalescing...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/622/javascript-s-equivalent-php-s-isset-function">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you install PyYAML to parse YAML files in Python?</title>
-      <link>https://forum.a1lab.tech/post/559/install-pyyaml-parse-yaml-files-python</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/559/install-pyyaml-parse-yaml-files-python</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 12:55:54 +0000</pubDate>
-      <description><![CDATA[<p>Install the PyYAML package from PyPI via python -m pip install PyYAML (note that the PyPI distribution name is PyYAML, while the Python import module name is lowercase yaml), and always parse YAML files with...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/559/install-pyyaml-parse-yaml-files-python">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you handle server redirects after a jQuery AJAX request?</title>
+      <link>https://forum.a1lab.tech/post/621/handle-server-redirects-after-jquery-ajax-request</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/621/handle-server-redirects-after-jquery-ajax-request</guid>
+      <category>JavaScript</category>
+      <pubDate>Sun, 29 Nov 2026 14:19:35 +0000</pubDate>
+      <description><![CDATA[<p>To handle server redirects after a jQuery AJAX request ($.ajax() / $.get() / $.post()), understand first that browser XMLHttpRequest / fetch automatically follows 301 / 302 / 307 / 308 HTTP redirects to the...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/621/handle-server-redirects-after-jquery-ajax-request">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you generate a number sequence with decimal steps instead of Python&#x27;s range()?</title>
-      <link>https://forum.a1lab.tech/post/558/generate-number-sequence-decimal-steps-instead-python-s-range</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/558/generate-number-sequence-decimal-steps-instead-python-s-range</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 12:54:56 +0000</pubDate>
-      <description><![CDATA[<p>Use numpy.linspace(start, stop, num) when you know the exact number of points you want (eliminating floating-point drift at endpoints), numpy.arange(start, stop, step) when you need a step-driven NumPy array...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/558/generate-number-sequence-decimal-steps-instead-python-s-range">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you stream both tool execution status updates and final text tokens over a single SSE connection?</title>
+      <link>https://forum.a1lab.tech/post/620/stream-both-tool-execution-status-updates-final-text-tokens-over-single-sse-conn</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/620/stream-both-tool-execution-status-updates-final-text-tokens-over-single-sse-conn</guid>
+      <category>AI &amp; LLM</category>
+      <pubDate>Sun, 29 Nov 2026 14:19:32 +0000</pubDate>
+      <description><![CDATA[<p>You can send both tool status updates and final text tokens over one Server-Sent Events (SSE) stream by using typed JSON events.</p><p><strong>Category:</strong> AI &amp; LLM</p><p><a href="https://forum.a1lab.tech/post/620/stream-both-tool-execution-status-updates-final-text-tokens-over-single-sse-conn">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>What is the cleanest way to ignore expected exceptions in Python?</title>
-      <link>https://forum.a1lab.tech/post/557/cleanest-way-ignore-expected-exceptions-python</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/557/cleanest-way-ignore-expected-exceptions-python</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 12:54:15 +0000</pubDate>
-      <description><![CDATA[<p>Use contextlib.suppress(*exceptions) (with contextlib.suppress(FileNotFoundError): os.remove(&quot;temp.txt&quot;)) from Python&#x27;s built-in contextlib module to cleanly ignore specific, expected exceptions without...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/557/cleanest-way-ignore-expected-exceptions-python">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you fix &quot;TypeError: Converting circular structure to JSON&quot; in JavaScript?</title>
+      <link>https://forum.a1lab.tech/post/619/fix-typeerror-converting-circular-structure-json-javascript</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/619/fix-typeerror-converting-circular-structure-json-javascript</guid>
+      <category>JavaScript</category>
+      <pubDate>Sun, 29 Nov 2026 14:18:37 +0000</pubDate>
+      <description><![CDATA[<p>To fix TypeError: Converting circular structure to JSON in JavaScript, break or exclude circular object references (such as an object referencing itself, a parent/child DOM node pair, or a Map/Set with...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/619/fix-typeerror-converting-circular-structure-json-javascript">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you count occurrences of a specific value inside a NumPy ndarray?</title>
-      <link>https://forum.a1lab.tech/post/556/count-occurrences-specific-value-inside-numpy-ndarray</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/556/count-occurrences-specific-value-inside-numpy-ndarray</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 12:53:33 +0000</pubDate>
-      <description><![CDATA[<p>Use np.count_nonzero(arr == target) (or int((arr == target).sum())) to count how many elements in a NumPy ndarray equal target across the entire array in fast vectorized C code, passing axis=0 or axis=1 when...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/556/count-occurrences-specific-value-inside-numpy-ndarray">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you remove an inline CSS style previously applied with jQuery .css()?</title>
+      <link>https://forum.a1lab.tech/post/618/remove-inline-css-style-previously-applied-jquery-css</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/618/remove-inline-css-style-previously-applied-jquery-css</guid>
+      <category>JavaScript</category>
+      <pubDate>Sun, 29 Nov 2026 14:17:51 +0000</pubDate>
+      <description><![CDATA[<p>To remove an inline CSS style previously applied with jQuery .css(), pass an empty string (&quot;&quot;) (or null) as the property value—such as $el.css(&quot;color&quot;, &quot;&quot;) or $el.css(&quot;background-color&quot;, &quot;&quot;)—which instructs...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/618/remove-inline-css-style-previously-applied-jquery-css">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you define optional and default arguments in a Python function?</title>
-      <link>https://forum.a1lab.tech/post/555/define-optional-default-arguments-python-function</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/555/define-optional-default-arguments-python-function</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 12:52:44 +0000</pubDate>
-      <description><![CDATA[<p>Assign a fallback value directly in the function signature (def greet(name: str, greeting: str = &quot;Hello&quot;) -&gt; str:) to make a parameter optional with a default value, placing all default parameters after...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/555/define-optional-default-arguments-python-function">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you disable and re-enable an HTML button in JavaScript?</title>
+      <link>https://forum.a1lab.tech/post/617/disable-re-enable-html-button-javascript</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/617/disable-re-enable-html-button-javascript</guid>
+      <category>JavaScript</category>
+      <pubDate>Sun, 29 Nov 2026 14:17:09 +0000</pubDate>
+      <description><![CDATA[<p>To disable and re-enable an HTML &lt;button&gt; (or form control) in JavaScript, set its boolean disabled property (button.disabled = true to disable and button.disabled = false to re-enable)—and for accessibility...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/617/disable-re-enable-html-button-javascript">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>Always pass `encoding=&quot;utf-8&quot;` explicitly to `open()` inside a `with` statement (`with open(&quot;file.txt&quot;, &quot;w&quot;, encoding=&quot;utf-8&quot;) as f:` and `with open(&quot;file.txt&quot;, &quot;r&quot;, encoding=&quot;utf-8&quot;) as f:`), or use</title>
-      <link>https://forum.a1lab.tech/post/554/always-pass-encoding-utf-8-explicitly-open-inside-statement-open-file-txt-w-enco</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/554/always-pass-encoding-utf-8-explicitly-open-inside-statement-open-file-txt-w-enco</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 12:51:46 +0000</pubDate>
-      <description><![CDATA[<p>Pass encoding=&quot;utf-8&quot; explicitly to open() inside a with context manager (with open(&quot;file.txt&quot;, &quot;w&quot;, encoding=&quot;utf-8&quot;) as f: and with open(&quot;file.txt&quot;, &quot;r&quot;, encoding=&quot;utf-8&quot;) as f:), or use...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/554/always-pass-encoding-utf-8-explicitly-open-inside-statement-open-file-txt-w-enco">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you pick a random element from a JavaScript array?</title>
+      <link>https://forum.a1lab.tech/post/616/pick-random-element-javascript-array</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/616/pick-random-element-javascript-array</guid>
+      <category>JavaScript</category>
+      <pubDate>Sun, 29 Nov 2026 14:16:21 +0000</pubDate>
+      <description><![CDATA[<p>To pick a random element from a JavaScript array, compute a uniformly distributed random index between 0 and array.length - 1 using **Math.floor(Math.random() * array.length) for standard UI/simulation...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/616/pick-random-element-javascript-array">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you properly read and write UTF-8 encoded files in Python?</title>
-      <link>https://forum.a1lab.tech/post/553/properly-read-write-utf-8-encoded-files-python</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/553/properly-read-write-utf-8-encoded-files-python</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 12:49:47 +0000</pubDate>
-      <description><![CDATA[<p>Always pass encoding=&quot;utf-8&quot; explicitly to open() inside a with statement (with open(&quot;file.txt&quot;, &quot;w&quot;, encoding=&quot;utf-8&quot;) as f: and with open(&quot;file.txt&quot;, &quot;r&quot;, encoding=&quot;utf-8&quot;) as f:), or use...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/553/properly-read-write-utf-8-encoded-files-python">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>Why does an onchange handler on radio buttons only fire for the newly selected option?</title>
+      <link>https://forum.a1lab.tech/post/615/onchange-handler-radio-buttons-only-fire-newly-selected-option</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/615/onchange-handler-radio-buttons-only-fire-newly-selected-option</guid>
+      <category>JavaScript</category>
+      <pubDate>Sun, 29 Nov 2026 14:15:36 +0000</pubDate>
+      <description><![CDATA[<p>An onchange handler on a group of radio buttons (&lt;input type=&quot;radio&quot; name=&quot;...&quot;&gt;) fires only for the newly selected (checked) radio button—and not for the previously selected radio button that became...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/615/onchange-handler-radio-buttons-only-fire-newly-selected-option">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you build a Python dictionary using dictionary comprehension?</title>
-      <link>https://forum.a1lab.tech/post/552/build-python-dictionary-using-dictionary-comprehension</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/552/build-python-dictionary-using-dictionary-comprehension</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 12:48:13 +0000</pubDate>
-      <description><![CDATA[<p>Write {key_expr: value_expr for item in iterable} (optionally appending if condition at the end to filter entries) to construct a new Python dictionary in a single, readable, C-optimized expression without...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/552/build-python-dictionary-using-dictionary-comprehension">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you configure X-Frame-Options or CSP frame-ancestors for iframes?</title>
+      <link>https://forum.a1lab.tech/post/614/configure-x-frame-options-csp-frame-ancestors-iframes</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/614/configure-x-frame-options-csp-frame-ancestors-iframes</guid>
+      <category>JavaScript</category>
+      <pubDate>Sun, 29 Nov 2026 14:14:55 +0000</pubDate>
+      <description><![CDATA[<p>To control whether external or same-origin pages can embed your site inside an &lt;iframe&gt; (protecting against clickjacking), configure HTTP response headers on your web server, reverse proxy (Nginx, Apache...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/614/configure-x-frame-options-csp-frame-ancestors-iframes">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you find HTML elements by CSS class name using BeautifulSoup or Selenium in Python?</title>
-      <link>https://forum.a1lab.tech/post/551/find-html-elements-css-class-name-using-beautifulsoup-selenium-python</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/551/find-html-elements-css-class-name-using-beautifulsoup-selenium-python</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 12:47:07 +0000</pubDate>
-      <description><![CDATA[<p>In BeautifulSoup, pass class_=&quot;your-class&quot; to soup.find_all() / soup.find() (using a trailing underscore because class is a reserved Python keyword) or use CSS selector syntax with soup.select(&quot;.your-class&quot;)...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/551/find-html-elements-css-class-name-using-beautifulsoup-selenium-python">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you subtract days from a JavaScript Date object cleanly?</title>
+      <link>https://forum.a1lab.tech/post/613/subtract-days-javascript-date-object-cleanly</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/613/subtract-days-javascript-date-object-cleanly</guid>
+      <category>JavaScript</category>
+      <pubDate>Sun, 29 Nov 2026 14:14:10 +0000</pubDate>
+      <description><![CDATA[<p>To subtract days from a JavaScript Date object cleanly without mutating the original instance in place, clone the Date first (new Date(date.getTime())) and adjust the calendar day using setDate(date.getDate()...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/613/subtract-days-javascript-date-object-cleanly">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>What does &quot;object is not subscriptable&quot; mean in Python and how do you fix it?</title>
-      <link>https://forum.a1lab.tech/post/550/object-not-subscriptable-mean-python-fix</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/550/object-not-subscriptable-mean-python-fix</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 12:46:13 +0000</pubDate>
-      <description><![CDATA[<p>TypeError: &#x27;...&#x27; object is not subscriptable means you used square-bracket indexing or slicing (obj[key]) on an object whose class does not implement the __getitem__ (or __class_getitem__) protocol—such as an...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/550/object-not-subscriptable-mean-python-fix">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>Why can&#x27;t client-side JavaScript send emails directly and what are the best solutions?</title>
+      <link>https://forum.a1lab.tech/post/612/t-client-side-javascript-send-emails-directly-best-solutions</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/612/t-client-side-javascript-send-emails-directly-best-solutions</guid>
+      <category>JavaScript</category>
+      <pubDate>Sun, 29 Nov 2026 14:13:28 +0000</pubDate>
+      <description><![CDATA[<p>Client-side JavaScript cannot send emails directly because email delivery relies on authenticated SMTP/mail-transfer servers and network protocols (such as SMTP ports 25/465/587) that browsers do not expose...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/612/t-client-side-javascript-send-emails-directly-best-solutions">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>Why does Python report &quot;SyntaxError: invalid syntax&quot; on the line after an actual typo?</title>
-      <link>https://forum.a1lab.tech/post/549/python-report-syntaxerror-invalid-syntax-line-after-actual-typo</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/549/python-report-syntaxerror-invalid-syntax-line-after-actual-typo</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 12:45:22 +0000</pubDate>
-      <description><![CDATA[<p>Python reports SyntaxError: invalid syntax on the line after an actual typo because Python&#x27;s parser supports implicit line continuation across open parentheses (, brackets [, and braces {—so an unclosed...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/549/python-report-syntaxerror-invalid-syntax-line-after-actual-typo">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>What is the difference between window.onload and jQuery $(document).ready()?</title>
+      <link>https://forum.a1lab.tech/post/611/difference-between-window-onload-jquery-document-ready</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/611/difference-between-window-onload-jquery-document-ready</guid>
+      <category>JavaScript</category>
+      <pubDate>Sun, 29 Nov 2026 14:12:43 +0000</pubDate>
+      <description><![CDATA[<p>The main difference between window.onload and jQuery $(document).ready() is when each event fires during page loading and which resources must finish before execution: $(document).ready() (equivalent to native...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/611/difference-between-window-onload-jquery-document-ready">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you dynamically call a module function using its name as a string in Python?</title>
-      <link>https://forum.a1lab.tech/post/548/dynamically-call-module-function-using-its-name-string-python</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/548/dynamically-call-module-function-using-its-name-string-python</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 12:44:21 +0000</pubDate>
-      <description><![CDATA[<p>Pass the module object and the function name string to Python&#x27;s built-in getattr(module, func_name) function and immediately invoke the returned callable (getattr(math, &quot;sqrt&quot;)(16)), validating against an...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/548/dynamically-call-module-function-using-its-name-string-python">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you compress system prompts using prompt distillation without losing edge-case formatting rules?</title>
+      <link>https://forum.a1lab.tech/post/610/compress-system-prompts-using-prompt-distillation-without-losing-edge-case-forma</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/610/compress-system-prompts-using-prompt-distillation-without-losing-edge-case-forma</guid>
+      <category>AI &amp; LLM</category>
+      <pubDate>Sun, 29 Nov 2026 14:12:40 +0000</pubDate>
+      <description><![CDATA[<p>Prompt distillation shrinks a long, wordy system prompt into a compact version while keeping rare edge-case formatting rules intact.</p><p><strong>Category:</strong> AI &amp; LLM</p><p><a href="https://forum.a1lab.tech/post/610/compress-system-prompts-using-prompt-distillation-without-losing-edge-case-forma">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you replace or modify a character at a specific index in a Python string?</title>
-      <link>https://forum.a1lab.tech/post/547/replace-modify-character-specific-index-python-string</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/547/replace-modify-character-specific-index-python-string</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 12:43:29 +0000</pubDate>
-      <description><![CDATA[<p>Because Python strings (str) are immutable, you cannot assign directly to an index (s[i] = &quot;x&quot; raises TypeError); instead, build a new string via slicing concatenation (s[:i] + new_char + s[i + 1:]) for...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/547/replace-modify-character-specific-index-python-string">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you generate a SHA-256 or MD5 hash from a string in JavaScript?</title>
+      <link>https://forum.a1lab.tech/post/609/generate-sha-256-md5-hash-string-javascript</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/609/generate-sha-256-md5-hash-string-javascript</guid>
+      <category>JavaScript</category>
+      <pubDate>Sun, 29 Nov 2026 14:12:03 +0000</pubDate>
+      <description><![CDATA[<p>To generate a SHA-256 or MD5 hash from a string in JavaScript, use the runtime&#x27;s native cryptographic APIs rather than hand-rolling hash logic: in Node.js, use node:crypto (crypto.createHash(&quot;sha256&quot;) or...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/609/generate-sha-256-md5-hash-string-javascript">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>What are metaclasses in Python and when should you use them?</title>
-      <link>https://forum.a1lab.tech/post/546/metaclasses-python-should-use-them</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/546/metaclasses-python-should-use-them</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 12:42:44 +0000</pubDate>
-      <description><![CDATA[<p>A metaclass in Python is the &quot;class of a class&quot;—an object (by default type) whose instances are classes themselves, controlling how a class statement&#x27;s name, base classes, and namespace dictionary are...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/546/metaclasses-python-should-use-them">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you temporarily disable page scrolling using CSS and JavaScript?</title>
+      <link>https://forum.a1lab.tech/post/608/temporarily-disable-page-scrolling-using-css-javascript</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/608/temporarily-disable-page-scrolling-using-css-javascript</guid>
+      <category>JavaScript</category>
+      <pubDate>Sun, 29 Nov 2026 14:11:19 +0000</pubDate>
+      <description><![CDATA[<p>To temporarily disable page scrolling in JavaScript and CSS—such as while a modal dialog, drawer, or fullscreen overlay is open—toggle a overflow: hidden lock class on document.documentElement (&lt;html&gt;) or...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/608/temporarily-disable-page-scrolling-using-css-javascript">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>How do you prevent an LLM from hallucinating nonexistent function names when given 50+ available tools?</title>
+      <link>https://forum.a1lab.tech/post/607/prevent-llm-hallucinating-nonexistent-function-names-given-50-available-tools</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/607/prevent-llm-hallucinating-nonexistent-function-names-given-50-available-tools</guid>
+      <category>AI &amp; LLM</category>
+      <pubDate>Sun, 29 Nov 2026 14:10:43 +0000</pubDate>
+      <description><![CDATA[<p>When an LLM sees 50+ tools at once, its context gets crowded and similar tool names overlap. The model can easily invent a plausible-sounding function name that is not in your registry.</p><p><strong>Category:</strong> AI &amp; LLM</p><p><a href="https://forum.a1lab.tech/post/607/prevent-llm-hallucinating-nonexistent-function-names-given-50-available-tools">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>How do you implement smooth scrolling for anchor links using CSS and JavaScript?</title>
+      <link>https://forum.a1lab.tech/post/606/implement-smooth-scrolling-anchor-links-using-css-javascript</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/606/implement-smooth-scrolling-anchor-links-using-css-javascript</guid>
+      <category>JavaScript</category>
+      <pubDate>Sun, 29 Nov 2026 14:10:38 +0000</pubDate>
+      <description><![CDATA[<p>To implement smooth scrolling for anchor links (&lt;a href=&quot;#section&quot;&gt;), combine CSS scroll-behavior: smooth and scroll-margin-top (to account for fixed/sticky headers) with JavaScript event delegation and...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/606/implement-smooth-scrolling-anchor-links-using-css-javascript">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>What is the best data structure to store key-value pairs in JavaScript?</title>
+      <link>https://forum.a1lab.tech/post/605/best-data-structure-store-key-value-pairs-javascript</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/605/best-data-structure-store-key-value-pairs-javascript</guid>
+      <category>JavaScript</category>
+      <pubDate>Sun, 29 Nov 2026 14:09:55 +0000</pubDate>
+      <description><![CDATA[<p>In modern JavaScript, Map is generally the best general-purpose data structure for storing key-value pairs when keys are dynamic, frequently added or deleted, non-string/object/symbol values, or when you need...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/605/best-data-structure-store-key-value-pairs-javascript">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>How do you fix &quot;FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memory&quot; in Node.js?</title>
+      <link>https://forum.a1lab.tech/post/604/fix-fatal-error-reached-heap-limit-allocation-failed-javascript-heap-out-memory</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/604/fix-fatal-error-reached-heap-limit-allocation-failed-javascript-heap-out-memory</guid>
+      <category>JavaScript</category>
+      <pubDate>Sun, 29 Nov 2026 14:09:15 +0000</pubDate>
+      <description><![CDATA[<p>To fix FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memory in Node.js, first increase the V8 heap ceiling via NODE_OPTIONS=&quot;--max-old-space-size=4096&quot; (or...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/604/fix-fatal-error-reached-heap-limit-allocation-failed-javascript-heap-out-memory">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>What is the difference between top_k, top_p, and min_p sampling in open-source LLM APIs?</title>
+      <link>https://forum.a1lab.tech/post/603/difference-between-top-k-top-p-min-p-sampling-open-source-llm-apis</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/603/difference-between-top-k-top-p-min-p-sampling-open-source-llm-apis</guid>
+      <category>AI &amp; LLM</category>
+      <pubDate>Sun, 29 Nov 2026 14:09:10 +0000</pubDate>
+      <description><![CDATA[<p>In open-source LLM runtimes (like vLLM, llama.cpp, or SGLang), top_k, top_p, and min_p filter which candidate tokens survive before sampling the next token.</p><p><strong>Category:</strong> AI &amp; LLM</p><p><a href="https://forum.a1lab.tech/post/603/difference-between-top-k-top-p-min-p-sampling-open-source-llm-apis">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>What does &quot;use strict&quot; do in JavaScript and why should you enable it?</title>
+      <link>https://forum.a1lab.tech/post/602/use-strict-javascript-should-enable</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/602/use-strict-javascript-should-enable</guid>
+      <category>JavaScript</category>
+      <pubDate>Sun, 29 Nov 2026 14:07:56 +0000</pubDate>
+      <description><![CDATA[<p>To enable strict mode in JavaScript, place the exact directive &quot;use strict&quot;; at the top of a script or at the very beginning of a function body—though ES modules (&lt;script type=&quot;module&quot;&gt; or import/export) and...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/602/use-strict-javascript-should-enable">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
   </channel>
 </rss>
