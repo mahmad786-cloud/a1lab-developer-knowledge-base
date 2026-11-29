@@ -3,6 +3,7 @@ import json
 import math
 import os
 import re
+import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 from email.utils import format_datetime
@@ -14,10 +15,14 @@ API_BASE = f"{SITE_URL}/api/v3/post/list"
 INDEXNOW_ENDPOINT = "https://api.indexnow.org/indexnow"
 INDEXNOW_KEY = "a3071ef3c90e4c4f8dc77102aba3d500"
 LINKS_PER_SHARD = 500
+DIGEST_BATCH_SIZE = 10
 GITHUB_RAW_FEED_URL = "https://raw.githubusercontent.com/mahmad786-cloud/a1lab-developer-knowledge-base/main/feed.xml"
+TELEGRAPH_API_BASE = "https://api.telegra.ph"
 
 HF_TOKEN = os.environ.get("HF_TOKEN", "").strip()
 HF_DATASET_REPO = os.environ.get("HF_DATASET_REPO", "").strip()
+
+STATE_FILE = Path("data/syndication_state.json")
 
 STOP_WORDS = {
     "a", "an", "the", "is", "are", "was", "were", "do", "does", "did",
@@ -142,6 +147,147 @@ def generate_rss_feed(recent_posts: list[dict]) -> None:
         "</rss>\n"
     )
     Path("feed.xml").write_text(rss_content, encoding="utf-8")
+
+
+def load_state() -> dict:
+    if STATE_FILE.exists():
+        try:
+            data = json.loads(STATE_FILE.read_text(encoding="utf-8"))
+            data.setdefault("telegraph_token", "")
+            data.setdefault("telegraph_digested_ids", [])
+            data.setdefault("telegraph_issue", 0)
+            data.setdefault("telegraph_pages", [])
+            return data
+        except Exception:
+            pass
+    return {
+        "telegraph_token": "",
+        "telegraph_digested_ids": [],
+        "telegraph_issue": 0,
+        "telegraph_pages": [],
+    }
+
+
+def save_state(state: dict) -> None:
+    STATE_FILE.parent.mkdir(parents=True, exist_ok=True)
+    STATE_FILE.write_text(json.dumps(state, indent=2), encoding="utf-8")
+
+
+def telegraph_post(endpoint: str, params: dict) -> dict:
+    encoded = urllib.parse.urlencode(params).encode("utf-8")
+    req = urllib.request.Request(
+        f"{TELEGRAPH_API_BASE}/{endpoint}",
+        data=encoded,
+        headers={
+            "Content-Type": "application/x-www-form-urlencoded; charset=utf-8",
+            "User-Agent": "A1Lab-KnowledgeBase-Sync/4.0",
+        },
+        method="POST",
+    )
+    with urllib.request.urlopen(req, timeout=25) as resp:
+        return json.loads(resp.read().decode("utf-8"))
+
+
+def get_or_create_telegraph_token(state: dict) -> str:
+    token = (state.get("telegraph_token") or "").strip()
+    if token:
+        return token
+    res = telegraph_post(
+        "createAccount",
+        {
+            "short_name": "A1Lab",
+            "author_name": "A1Lab Developer Forum",
+            "author_url": SITE_URL,
+        },
+    )
+    if res.get("ok"):
+        token = res["result"]["access_token"]
+        state["telegraph_token"] = token
+        save_state(state)
+        print("Created new Telegra.ph publishing account token.")
+        return token
+    raise RuntimeError(f"Telegra.ph account creation failed: {res}")
+
+
+def publish_to_telegraph(token: str, issue_num: int, batch: list[dict], total_posts: int) -> str | None:
+    date_str = datetime.now(timezone.utc).strftime("%b %d, %Y")
+    title = f"A1Lab Engineering Digest #{issue_num}: {len(batch)} New Developer Solutions ({date_str})"
+
+    nodes = [
+        {
+            "tag": "p",
+            "children": [
+                f"Curated roundup of the latest programming solutions, debugging workflows, and code examples from ",
+                {"tag": "a", "attrs": {"href": SITE_URL}, "children": ["A1Lab Developer Forum"]},
+                f" (now indexing {total_posts}+ technical guides).",
+            ],
+        },
+        {"tag": "hr"},
+    ]
+
+    for idx, p in enumerate(batch, start=1):
+        nodes.append({
+            "tag": "h3",
+            "children": [
+                f"{idx}. ",
+                {"tag": "a", "attrs": {"href": p["url"]}, "children": [p["title"]]},
+            ],
+        })
+        nodes.append({
+            "tag": "p",
+            "children": [
+                {"tag": "em", "children": [f"Category: {p['community']} | Published: {p['published']}"]},
+            ],
+        })
+        if p["teaser"]:
+            nodes.append({"tag": "blockquote", "children": [p["teaser"]]})
+        nodes.append({
+            "tag": "p",
+            "children": [
+                {
+                    "tag": "strong",
+                    "children": [
+                        {
+                            "tag": "a",
+                            "attrs": {"href": p["url"]},
+                            "children": ["Read Full Code & Solution on A1Lab Forum →"],
+                        }
+                    ],
+                }
+            ],
+        })
+
+    nodes.extend([
+        {"tag": "hr"},
+        {
+            "tag": "p",
+            "children": [
+                "Browse all ",
+                {"tag": "a", "attrs": {"href": SITE_URL}, "children": [f"{total_posts}+ Technical Q&As"]},
+                " or explore developer tools on ",
+                {"tag": "a", "attrs": {"href": MAIN_SITE_URL}, "children": ["A1Lab"]},
+                ".",
+            ],
+        },
+    ])
+
+    res = telegraph_post(
+        "createPage",
+        {
+            "access_token": token,
+            "title": title,
+            "author_name": "A1Lab Developer Forum",
+            "author_url": SITE_URL,
+            "content": json.dumps(nodes, ensure_ascii=False),
+            "return_content": "false",
+        },
+    )
+    if res.get("ok"):
+        page_url = res["result"]["url"]
+        print(f"Telegra.ph digest published: {page_url}")
+        return page_url
+    print(f"Telegra.ph publish error: {res}")
+    return None
 
 
 def submit_to_indexnow(urls: list[str]) -> None:
@@ -393,6 +539,30 @@ def main() -> None:
 
     submit_to_indexnow([p["url"] for p in recent_posts])
     sync_to_huggingface(recent_posts, now_utc)
+
+    # Telegra.ph Auto-Digest Publishing (100% Free, Zero Manual Key Required)
+    try:
+        state = load_state()
+        tg_ids = set(state.get("telegraph_digested_ids", []))
+        tg_undigested = [p for p in reversed(recent_posts) if p["id"] not in tg_ids]
+
+        if len(tg_undigested) >= DIGEST_BATCH_SIZE:
+            token = get_or_create_telegraph_token(state)
+            batch = tg_undigested[:DIGEST_BATCH_SIZE]
+            next_issue = int(state.get("telegraph_issue", 0)) + 1
+            page_url = publish_to_telegraph(token, next_issue, batch, total_posts)
+            if page_url:
+                for item in batch:
+                    tg_ids.add(item["id"])
+                state["telegraph_digested_ids"] = sorted(tg_ids)
+                state["telegraph_issue"] = next_issue
+                state.setdefault("telegraph_pages", []).append(page_url)
+                save_state(state)
+                print(f"Telegra.ph Digest Issue #{next_issue} saved ({len(batch)} posts).")
+        else:
+            print(f"Telegra.ph waiting for {DIGEST_BATCH_SIZE} new posts ({len(tg_undigested)} queued).")
+    except Exception as e:
+        print(f"Telegra.ph sync skipped: {e}")
 
 
 if __name__ == "__main__":
