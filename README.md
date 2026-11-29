@@ -2,9 +2,9 @@
 
 An automatically synchronized technical index of actionable programming solutions, code examples, and developer discussions published on **[A1Lab Developer Forum](https://forum.a1lab.tech)** (part of the **[A1Lab Ecosystem](https://a1lab.tech)**).
 
-[![Explore Forum](https://img.shields.io/badge/A1Lab_Forum-forum.a1lab.tech-04AA6D?style=flat-square)](https://forum.a1lab.tech) [![Courses & Tools](https://img.shields.io/badge/Main_Platform-a1lab.tech-111827?style=flat-square)](https://a1lab.tech) [![Indexed Guides](https://img.shields.io/badge/Indexed_Guides-538-0A66C2?style=flat-square)](https://forum.a1lab.tech)
+[![Explore Forum](https://img.shields.io/badge/A1Lab_Forum-forum.a1lab.tech-04AA6D?style=flat-square)](https://forum.a1lab.tech) [![Courses & Tools](https://img.shields.io/badge/Main_Platform-a1lab.tech-111827?style=flat-square)](https://a1lab.tech) [![Indexed Guides](https://img.shields.io/badge/Indexed_Guides-543-0A66C2?style=flat-square)](https://forum.a1lab.tech)
 
-> **Auto-Synced Every 6 Hours** | Last Updated: `2026-11-29 12:44 UTC` | Full runnable code & discussions: [https://forum.a1lab.tech](https://forum.a1lab.tech)
+> **Auto-Synced Every 6 Hours** | Last Updated: `2026-11-29 12:49 UTC` | Full runnable code & discussions: [https://forum.a1lab.tech](https://forum.a1lab.tech)
 
 ---
 
@@ -12,13 +12,18 @@ An automatically synchronized technical index of actionable programming solution
 
 - **AI & LLM (55 Guides):** [Part 1](docs/aillm.md) — [Live Forum](https://forum.a1lab.tech/c/aillm)
 - **JavaScript (252 Guides):** [Part 1](docs/javascript.md) — [Live Forum](https://forum.a1lab.tech/c/javascript)
-- **Python (230 Guides):** [Part 1](docs/python.md) — [Live Forum](https://forum.a1lab.tech/c/python)
+- **Python (235 Guides):** [Part 1](docs/python.md) — [Live Forum](https://forum.a1lab.tech/c/python)
 - **SQL (1 Guides):** [Part 1](docs/sql.md) — [Live Forum](https://forum.a1lab.tech/c/sql)
 
 ---
 
 ## 🆕 Latest 25 Published Technical Guides
 
+- **[How do you build a Python dictionary using dictionary comprehension?](https://forum.a1lab.tech/post/552/build-python-dictionary-using-dictionary-comprehension)** — *Python* (`2026-11-29`)
+- **[How do you find HTML elements by CSS class name using BeautifulSoup or Selenium in Python?](https://forum.a1lab.tech/post/551/find-html-elements-css-class-name-using-beautifulsoup-selenium-python)** — *Python* (`2026-11-29`)
+- **[What does "object is not subscriptable" mean in Python and how do you fix it?](https://forum.a1lab.tech/post/550/object-not-subscriptable-mean-python-fix)** — *Python* (`2026-11-29`)
+- **[Why does Python report "SyntaxError: invalid syntax" on the line after an actual typo?](https://forum.a1lab.tech/post/549/python-report-syntaxerror-invalid-syntax-line-after-actual-typo)** — *Python* (`2026-11-29`)
+- **[How do you dynamically call a module function using its name as a string in Python?](https://forum.a1lab.tech/post/548/dynamically-call-module-function-using-its-name-string-python)** — *Python* (`2026-11-29`)
 - **[How do you replace or modify a character at a specific index in a Python string?](https://forum.a1lab.tech/post/547/replace-modify-character-specific-index-python-string)** — *Python* (`2026-11-29`)
 - **[What are metaclasses in Python and when should you use them?](https://forum.a1lab.tech/post/546/metaclasses-python-should-use-them)** — *Python* (`2026-11-29`)
 - **[How do you check the installed version of TensorFlow in Python?](https://forum.a1lab.tech/post/545/check-installed-version-tensorflow-python)** — *Python* (`2026-11-29`)
@@ -39,11 +44,6 @@ An automatically synchronized technical index of actionable programming solution
 - **[How do you convert an integer to a binary string representation in Python?](https://forum.a1lab.tech/post/530/convert-integer-binary-string-representation-python)** — *Python* (`2026-11-29`)
 - **[What is setup.py used for in Python packaging and projects?](https://forum.a1lab.tech/post/529/setup-py-used-python-packaging-projects)** — *Python* (`2026-11-29`)
 - **[Why does ""SyntaxError: EOL while scanning string literal"" happen in Python?](https://forum.a1lab.tech/post/528/syntaxerror-eol-while-scanning-string-literal-happen-python)** — *Python* (`2026-11-29`)
-- **[How do you loop through and print key-value pairs from a Python dictionary?](https://forum.a1lab.tech/post/527/loop-through-print-key-value-pairs-python-dictionary)** — *Python* (`2026-11-29`)
-- **[How do you escape curly braces {} inside Python str.format() and f-strings?](https://forum.a1lab.tech/post/526/escape-curly-braces-inside-python-str-format-f-strings)** — *Python* (`2026-11-29`)
-- **["How do you extract Month and Year as separate columns from a Pandas datetime column?](https://forum.a1lab.tech/post/525/extract-month-year-separate-columns-pandas-datetime-column)** — *Python* (`2026-11-29`)
-- **[How do you write a try-except block that safely handles all exceptions in Python?](https://forum.a1lab.tech/post/524/write-try-except-block-safely-handles-all-exceptions-python)** — *Python* (`2026-11-29`)
-- **[How do you define and use Enum types in Python?](https://forum.a1lab.tech/post/523/define-use-enum-types-python)** — *Python* (`2026-11-29`)
 
 ---
 
@@ -139,8 +139,18 @@ View all **252 guides** in **[docs/javascript.md](docs/javascript.md)** or live 
 
 ## 📂 Python
 
-View all **230 guides** in **[docs/python.md](docs/python.md)** or live on **[Python Forum](https://forum.a1lab.tech/c/python)**:
+View all **235 guides** in **[docs/python.md](docs/python.md)** or live on **[Python Forum](https://forum.a1lab.tech/c/python)**:
 
+- **[How do you build a Python dictionary using dictionary comprehension?](https://forum.a1lab.tech/post/552/build-python-dictionary-using-dictionary-comprehension)** *(2026-11-29)*
+  > Write {key_expr: value_expr for item in iterable} (optionally appending if condition at the end to filter entries) to construct a new Python dictionary in a single, readable, C-optimized expression without...
+- **[How do you find HTML elements by CSS class name using BeautifulSoup or Selenium in Python?](https://forum.a1lab.tech/post/551/find-html-elements-css-class-name-using-beautifulsoup-selenium-python)** *(2026-11-29)*
+  > In BeautifulSoup, pass class_="your-class" to soup.find_all() / soup.find() (using a trailing underscore because class is a reserved Python keyword) or use CSS selector syntax with soup.select(".your-class")...
+- **[What does "object is not subscriptable" mean in Python and how do you fix it?](https://forum.a1lab.tech/post/550/object-not-subscriptable-mean-python-fix)** *(2026-11-29)*
+  > TypeError: '...' object is not subscriptable means you used square-bracket indexing or slicing (obj[key]) on an object whose class does not implement the __getitem__ (or __class_getitem__) protocol—such as an...
+- **[Why does Python report "SyntaxError: invalid syntax" on the line after an actual typo?](https://forum.a1lab.tech/post/549/python-report-syntaxerror-invalid-syntax-line-after-actual-typo)** *(2026-11-29)*
+  > Python reports SyntaxError: invalid syntax on the line after an actual typo because Python's parser supports implicit line continuation across open parentheses (, brackets [, and braces {—so an unclosed...
+- **[How do you dynamically call a module function using its name as a string in Python?](https://forum.a1lab.tech/post/548/dynamically-call-module-function-using-its-name-string-python)** *(2026-11-29)*
+  > Pass the module object and the function name string to Python's built-in getattr(module, func_name) function and immediately invoke the returned callable (getattr(math, "sqrt")(16)), validating against an...
 - **[How do you replace or modify a character at a specific index in a Python string?](https://forum.a1lab.tech/post/547/replace-modify-character-specific-index-python-string)** *(2026-11-29)*
   > Because Python strings (str) are immutable, you cannot assign directly to an index (s[i] = "x" raises TypeError); instead, build a new string via slicing concatenation (s[:i] + new_char + s[i + 1:]) for...
 - **[What are metaclasses in Python and when should you use them?](https://forum.a1lab.tech/post/546/metaclasses-python-should-use-them)** *(2026-11-29)*
@@ -171,16 +181,6 @@ View all **230 guides** in **[docs/python.md](docs/python.md)** or live on **[Py
   > Inspect the module's __file__ attribute (import requests; print(requests.__file__)) or call importlib.util.find_spec("module_name").origin (which resolves the file path *without* executing or importing the...
 - **[How do you adjust tick label font sizes in Matplotlib plots?](https://forum.a1lab.tech/post/533/adjust-tick-label-font-sizes-matplotlib-plots)** *(2026-11-29)*
   > Call ax.tick_params(axis="both", labelsize=12) (or plt.xticks(fontsize=12) / plt.yticks(fontsize=12) in pyplot state-machine code) to resize tick labels on a specific plot, or set...
-- **[How do you subtract days from a date or datetime object in Python?](https://forum.a1lab.tech/post/532/subtract-days-date-datetime-object-python)** *(2026-11-29)*
-  > Instantiate datetime.timedelta(days=n) from the built-in datetime module and subtract it directly from a date or datetime object (dt - timedelta(days=7)), which automatically handles month boundaries, year...
-- **[How does the % modulo operator work with positive and negative numbers in Python?](https://forum.a1lab.tech/post/531/modulo-operator-work-positive-negative-numbers-python)** *(2026-11-29)*
-  > In Python, the % modulo operator uses floored division (a == (a // b) * b + (a % b) where a // b rounds toward $-\infty$), which guarantees that the remainder a % b always carries the same sign as the divisor...
-- **[How do you convert an integer to a binary string representation in Python?](https://forum.a1lab.tech/post/530/convert-integer-binary-string-representation-python)** *(2026-11-29)*
-  > Use an f-string with the b format specifier (f"{n:b}" for raw bits like "101010", or f"{n:#b}" for "0b101010") or format(n, "b") to get a clean binary string without a prefix, reserving the built-in bin(n)...
-- **[What is setup.py used for in Python packaging and projects?](https://forum.a1lab.tech/post/529/setup-py-used-python-packaging-projects)** *(2026-11-29)*
-  > setup.py is the legacy Python build-script entry point used by setuptools to declare package metadata (name, version, dependencies, console scripts) and run build/install commands—now largely replaced by...
-- **[Why does ""SyntaxError: EOL while scanning string literal"" happen in Python?](https://forum.a1lab.tech/post/528/syntaxerror-eol-while-scanning-string-literal-happen-python)** *(2026-11-29)*
-  > SyntaxError: EOL while scanning string literal (reported as SyntaxError: unterminated string literal in Python 3.10+) occurs when Python reaches the End Of Line (EOL) before finding the matching closing quote...
 
 ## 📂 SQL
 

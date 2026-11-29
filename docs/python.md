@@ -1,9 +1,19 @@
 # 📂 Python — A1Lab Developer Knowledge Base (Part 1/1)
 
-> Live Forum Category: **[Python on A1Lab Forum](https://forum.a1lab.tech/c/python)** | Guides in this part: **230** / **230** | Last Synced: `2026-11-29 12:44 UTC`
+> Live Forum Category: **[Python on A1Lab Forum](https://forum.a1lab.tech/c/python)** | Guides in this part: **235** / **235** | Last Synced: `2026-11-29 12:49 UTC`
 
 ---
 
+- **[How do you build a Python dictionary using dictionary comprehension?](https://forum.a1lab.tech/post/552/build-python-dictionary-using-dictionary-comprehension)** *(2026-11-29)*
+  > Write {key_expr: value_expr for item in iterable} (optionally appending if condition at the end to filter entries) to construct a new Python dictionary in a single, readable, C-optimized expression without...
+- **[How do you find HTML elements by CSS class name using BeautifulSoup or Selenium in Python?](https://forum.a1lab.tech/post/551/find-html-elements-css-class-name-using-beautifulsoup-selenium-python)** *(2026-11-29)*
+  > In BeautifulSoup, pass class_="your-class" to soup.find_all() / soup.find() (using a trailing underscore because class is a reserved Python keyword) or use CSS selector syntax with soup.select(".your-class")...
+- **[What does "object is not subscriptable" mean in Python and how do you fix it?](https://forum.a1lab.tech/post/550/object-not-subscriptable-mean-python-fix)** *(2026-11-29)*
+  > TypeError: '...' object is not subscriptable means you used square-bracket indexing or slicing (obj[key]) on an object whose class does not implement the __getitem__ (or __class_getitem__) protocol—such as an...
+- **[Why does Python report "SyntaxError: invalid syntax" on the line after an actual typo?](https://forum.a1lab.tech/post/549/python-report-syntaxerror-invalid-syntax-line-after-actual-typo)** *(2026-11-29)*
+  > Python reports SyntaxError: invalid syntax on the line after an actual typo because Python's parser supports implicit line continuation across open parentheses (, brackets [, and braces {—so an unclosed...
+- **[How do you dynamically call a module function using its name as a string in Python?](https://forum.a1lab.tech/post/548/dynamically-call-module-function-using-its-name-string-python)** *(2026-11-29)*
+  > Pass the module object and the function name string to Python's built-in getattr(module, func_name) function and immediately invoke the returned callable (getattr(math, "sqrt")(16)), validating against an...
 - **[How do you replace or modify a character at a specific index in a Python string?](https://forum.a1lab.tech/post/547/replace-modify-character-specific-index-python-string)** *(2026-11-29)*
   > Because Python strings (str) are immutable, you cannot assign directly to an index (s[i] = "x" raises TypeError); instead, build a new string via slicing concatenation (s[:i] + new_char + s[i + 1:]) for...
 - **[What are metaclasses in Python and when should you use them?](https://forum.a1lab.tech/post/546/metaclasses-python-should-use-them)** *(2026-11-29)*
