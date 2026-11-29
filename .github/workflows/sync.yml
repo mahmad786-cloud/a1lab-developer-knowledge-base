@@ -23,11 +23,9 @@ jobs:
       - name: Install Hugging Face Hub & Requests
         run: pip install --quiet huggingface_hub requests
 
-      - name: Sync GitHub, IndexNow, Hugging Face, Dev.to & Hashnode
+      - name: Sync GitHub, IndexNow, Hugging Face & RSS Feed
         env:
           DEVTO_API_KEY: ${{ secrets.DEVTO_API_KEY }}
-          HASHNODE_TOKEN: ${{ secrets.HASHNODE_TOKEN }}
-          HASHNODE_PUB_ID: ${{ secrets.HASHNODE_PUB_ID }}
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
           HF_DATASET_REPO: ${{ secrets.HF_DATASET_REPO }}
         run: python scripts/sync_forum.py
@@ -37,7 +35,7 @@ jobs:
           git config user.name "A1Lab Sync Bot"
           git config user.email "bot@a1lab.tech"
           mkdir -p docs data
-          git add -A README.md llms.txt docs data
-          git diff --staged --quiet || git commit -m "chore: auto-sync technical Q&A & syndication state"
+          git add -A README.md llms.txt feed.xml docs data
+          git diff --staged --quiet || git commit -m "chore: auto-sync technical Q&A & RSS feed"
           git pull --rebase origin main || true
           git push origin main
