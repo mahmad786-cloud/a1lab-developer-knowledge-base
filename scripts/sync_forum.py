@@ -15,6 +15,7 @@ INDEXNOW_KEY = "a3071ef3c90e4c4f8dc77102aba3d500"
 LINKS_PER_SHARD = 500
 DIGEST_BATCH_SIZE = 10
 
+# Yeh 5 values automatic aapke GitHub Secrets se load hongi
 DEVTO_API_KEY = os.environ.get("DEVTO_API_KEY", "").strip()
 HASHNODE_TOKEN = os.environ.get("HASHNODE_TOKEN", "").strip()
 HASHNODE_PUB_ID = os.environ.get("HASHNODE_PUB_ID", "").strip()
@@ -40,7 +41,6 @@ def make_canonical_slug(title: str) -> str:
 
 
 def fetch_all_posts() -> list[dict]:
-    """Fetches every single published post without any upper page limit."""
     all_posts = []
     seen_ids = set()
     page = 1
@@ -139,7 +139,6 @@ def submit_to_indexnow(urls: list[str]) -> None:
 
 
 def sync_to_huggingface(recent_posts: list[dict], now_utc: str) -> None:
-    """Uploads structured Q&A summaries + canonical links to Hugging Face Dataset for GEO/AEO."""
     if not HF_TOKEN or not HF_DATASET_REPO:
         print("Hugging Face secrets not configured; skipping HF sync.")
         return
@@ -211,7 +210,6 @@ def sync_to_huggingface(recent_posts: list[dict], now_utc: str) -> None:
 
 
 def build_digest_markdown(issue_num: int, batch: list[dict], total_posts: int) -> tuple[str, str]:
-    """Builds a non-duplicate curated engineering digest pointing back to canonical forum URLs."""
     date_str = datetime.now(timezone.utc).strftime("%b %d, %Y")
     title = f"A1Lab Engineering Digest #{issue_num}: {len(batch)} New Developer Solutions & Code Guides ({date_str})"
 
@@ -488,13 +486,9 @@ def main() -> None:
     Path("llms.txt").write_text("\n".join(llms_lines).strip() + "\n", encoding="utf-8")
     print(f"Successfully synced {total_posts} posts across {len(by_community)} communities.")
 
-    # 1. IndexNow Instant Search Engine Ping
     submit_to_indexnow([p["url"] for p in recent_posts])
-
-    # 2. Hugging Face GEO/AEO Dataset Sync (All posts)
     sync_to_huggingface(recent_posts, now_utc)
 
-    # 3. Dev.to & Hashnode Curated Link-Digest (Every 10 new posts)
     state = load_state()
     digested_ids = set(state.get("digested_ids", []))
     undigested = [p for p in reversed(recent_posts) if p["id"] not in digested_ids]
