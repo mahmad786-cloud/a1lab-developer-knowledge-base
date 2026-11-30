@@ -58,7 +58,7 @@ jobs:
               "software engineering",
               "question answering"
             ],
-            "subtitle": "Structured programming Q&A, code solutions, and LLM engineering guides from A1Lab",
+            "subtitle": "Programming Q&A, code solutions & LLM engineering guides from A1Lab",
             "description": "An auto-updated developer knowledge base and Q&A dataset curated from A1Lab Developer Forum (https://forum.a1lab.tech) and the A1Lab Interactive Coding Ecosystem (https://a1lab.tech). Covers actionable solutions in Python, JavaScript/Node.js, SQL, Data Structures & Algorithms (DSA), and AI/LLM systems engineering for RAG, fine-tuning, and developer search."
           }
           EOF
