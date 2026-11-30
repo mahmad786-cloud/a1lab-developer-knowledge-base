@@ -63,10 +63,97 @@ jobs:
               "question answering"
             ],
             "subtitle": "Programming Q&A, code solutions & LLM engineering guides from A1Lab",
-            "description": "An auto-updated developer knowledge base and Q&A dataset curated from A1Lab Developer Forum (https://forum.a1lab.tech) and the A1Lab Interactive Coding Ecosystem (https://a1lab.tech). Covers actionable solutions in Python, JavaScript/Node.js, SQL, Data Structures & Algorithms (DSA), and AI/LLM systems engineering for RAG, fine-tuning, and developer search."
+            "description": "An auto-updated developer knowledge base and Q&A dataset curated from A1Lab Developer Forum (https://forum.a1lab.tech) and the A1Lab Interactive Coding Ecosystem (https://a1lab.tech). Covers actionable solutions in Python, JavaScript/Node.js, SQL, Data Structures & Algorithms (DSA), and AI/LLM systems engineering for RAG, fine-tuning, and developer search.",
+            "resources": [
+              {
+                "path": "a1lab_developer_qa.csv",
+                "description": "Structured CSV dataset containing 836+ verified programming Q&A records, technical summaries, categories, publication dates, and canonical URLs from A1Lab Developer Forum.",
+                "schema": {
+                  "fields": [
+                    { "name": "id", "title": "Post ID", "type": "integer", "description": "Unique numeric identifier for the Q&A thread on A1Lab Developer Forum." },
+                    { "name": "question", "title": "Question Title", "type": "string", "description": "Developer engineering question or problem statement." },
+                    { "name": "summary", "title": "Technical Summary", "type": "string", "description": "Concise, actionable engineering summary and solution overview." },
+                    { "name": "category", "title": "Category", "type": "string", "description": "Primary technical domain such as Python, JavaScript, SQL, AI & LLM, or DSA." },
+                    { "name": "published_date", "title": "Published Date", "type": "date", "description": "UTC publication date (YYYY-MM-DD) of the technical guide." },
+                    { "name": "canonical_url", "title": "Canonical URL", "type": "string", "description": "Direct link to the full runnable code and discussion on forum.a1lab.tech." },
+                    { "name": "comments_count", "title": "Comments Count", "type": "integer", "description": "Number of community replies and follow-up discussions on the thread." },
+                    { "name": "source", "title": "Source Attribution", "type": "string", "description": "Canonical platform attribution (A1Lab Developer Forum)." }
+                  ]
+                }
+              }
+            ]
           }
           EOF
           kaggle datasets version -p kaggle_pkg -m "chore: auto-sync latest A1Lab Q&A dataset" --dir-mode zip || kaggle datasets create -p kaggle_pkg --public --dir-mode zip
+
+      - name: Sync Public Starter Notebook to Kaggle
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+        run: |
+          mkdir -p kaggle_nb
+          cat << 'EOF' > kaggle_nb/a1lab-starter.ipynb
+          {
+            "cells": [
+              {
+                "cell_type": "markdown",
+                "metadata": {},
+                "source": [
+                  "# A1Lab Developer Q&A & Engineering Knowledge Base — Starter Explorer\n",
+                  "Explore 836+ verified programming Q&A guides across Python, JavaScript, SQL, DSA, and AI/LLM Engineering from [A1Lab Developer Forum](https://forum.a1lab.tech) and [A1Lab](https://a1lab.tech)."
+                ]
+              },
+              {
+                "cell_type": "code",
+                "execution_count": null,
+                "metadata": {},
+                "outputs": [],
+                "source": [
+                  "import pandas as pd\n",
+                  "\n",
+                  "df = pd.read_csv('/kaggle/input/a1lab-developer-qa-knowledge-base/a1lab_developer_qa.csv')\n",
+                  "print(f'Total Indexed A1Lab Guides: {len(df)}')\n",
+                  "print('\\nGuides by Category:')\n",
+                  "print(df['category'].value_counts())\n",
+                  "df[['id', 'category', 'question', 'published_date', 'canonical_url']].head(15)"
+                ]
+              }
+            ],
+            "metadata": {
+              "kernelspec": {
+                "display_name": "Python 3",
+                "language": "python",
+                "name": "python3"
+              },
+              "language_info": {
+                "name": "python",
+                "version": "3.12.0"
+              }
+            },
+            "nbformat": 4,
+            "nbformat_minor": 4
+          }
+          EOF
+          cat << 'EOF' > kaggle_nb/kernel-metadata.json
+          {
+            "id": "a1labtech/a1lab-developer-qa-starter-explorer",
+            "title": "A1Lab Developer Q&A Starter Explorer",
+            "code_file": "a1lab-starter.ipynb",
+            "language": "python",
+            "kernel_type": "notebook",
+            "is_private": "false",
+            "enable_gpu": "false",
+            "enable_tpu": "false",
+            "enable_internet": "false",
+            "dataset_sources": [
+              "a1labtech/a1lab-developer-qa-knowledge-base"
+            ],
+            "competition_sources": [],
+            "kernel_sources": [],
+            "model_sources": []
+          }
+          EOF
+          kaggle kernels push -p kaggle_nb || true
 
       - name: Commit and push updated index
         run: |
