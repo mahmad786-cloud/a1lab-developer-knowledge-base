@@ -1,3 +1,4 @@
+import csv
 import html
 import json
 import math
@@ -99,6 +100,46 @@ def extract_clean_teaser(body: str, max_len: int = 210) -> str:
             return cut[: last_period + 1]
         return cut.rsplit(" ", 1)[0].rstrip(" ,;:") + "..."
     return ""
+
+
+def export_structured_dataset(recent_posts: list[dict]) -> None:
+    data_dir = Path("data")
+    data_dir.mkdir(parents=True, exist_ok=True)
+
+    csv_path = data_dir / "a1lab_developer_qa.csv"
+    jsonl_path = data_dir / "a1lab_developer_qa.jsonl"
+
+    fieldnames = [
+        "id",
+        "question",
+        "summary",
+        "category",
+        "published_date",
+        "canonical_url",
+        "comments_count",
+        "source",
+    ]
+
+    with csv_path.open("w", encoding="utf-8", newline="") as cf, jsonl_path.open(
+        "w", encoding="utf-8"
+    ) as jf:
+        writer = csv.DictWriter(cf, fieldnames=fieldnames)
+        writer.writeheader()
+        for p in recent_posts:
+            row = {
+                "id": p["id"],
+                "question": p["title"],
+                "summary": p["teaser"] or p["title"],
+                "category": p["community"],
+                "published_date": p["published"],
+                "canonical_url": p["url"],
+                "comments_count": p["comments"],
+                "source": "A1Lab Developer Forum ([https://forum.a1lab.tech](https://forum.a1lab.tech))",
+            }
+            writer.writerow(row)
+            jf.write(json.dumps(row, ensure_ascii=False) + "\n")
+
+    print(f"Exported {len(recent_posts)} records to {csv_path} and {jsonl_path}.")
 
 
 def generate_rss_feed(recent_posts: list[dict]) -> None:
@@ -217,7 +258,7 @@ def publish_to_telegraph(token: str, issue_num: int, batch: list[dict], total_po
         {
             "tag": "p",
             "children": [
-                f"Curated roundup of the latest programming solutions, debugging workflows, and code examples from ",
+                "Curated roundup of the latest programming solutions, debugging workflows, and code examples from ",
                 {"tag": "a", "attrs": {"href": SITE_URL}, "children": ["A1Lab Developer Forum"]},
                 f" (now indexing {total_posts}+ technical guides).",
             ],
@@ -534,6 +575,7 @@ def main() -> None:
         llms_lines.append(f"- [{p['title']}]({p['url']}){desc}")
 
     Path("llms.txt").write_text("\n".join(llms_lines).strip() + "\n", encoding="utf-8")
+    export_structured_dataset(recent_posts)
     generate_rss_feed(recent_posts)
     print(f"Successfully synced {total_posts} posts across {len(by_community)} communities (feed.xml updated).")
 
