@@ -6,7 +6,7 @@
     <atom:link href="https://raw.githubusercontent.com/mahmad786-cloud/a1lab-developer-knowledge-base/main/feed.xml" rel="self" type="application/rss+xml" />
     <description>Curated programming solutions, debugging guides, and system design discussions from A1Lab Developer Forum.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 23:25:47 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 04:49:36 +0000</lastBuildDate>
     <item>
       <title>How do you fix &quot;&quot;TypeError: &#x27;NoneType&#x27; object is not iterable&quot;&quot; in Python?</title>
       <link>https://forum.a1lab.tech/post/731/fix-typeerror-nonetype-object-not-iterable-python</link>
