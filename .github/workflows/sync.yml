@@ -22,14 +22,47 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install Hugging Face Hub
-        run: pip install --quiet huggingface_hub
+      - name: Install Hugging Face Hub & Kaggle CLI
+        run: pip install --quiet huggingface_hub kaggle
 
       - name: Sync GitHub, RSS Feed, IndexNow, Hugging Face & Telegra.ph
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
           HF_DATASET_REPO: ${{ secrets.HF_DATASET_REPO }}
         run: python scripts/sync_forum.py
+
+      - name: Publish & Sync Dataset to Kaggle
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+        run: |
+          mkdir -p kaggle_pkg
+          cp -r data/* kaggle_pkg/ 2>/dev/null || true
+          cp README.md kaggle_pkg/README.md
+          cat << 'EOF' > kaggle_pkg/dataset-metadata.json
+          {
+            "title": "A1Lab Developer Q&A & Engineering Knowledge Base",
+            "id": "a1labtech/a1lab-developer-qa-knowledge-base",
+            "licenses": [
+              {
+                "name": "CC-BY-SA-4.0"
+              }
+            ],
+            "keywords": [
+              "programming",
+              "python",
+              "javascript",
+              "sql",
+              "artificial intelligence",
+              "large language models",
+              "software engineering",
+              "question answering"
+            ],
+            "subtitle": "Structured programming Q&A, code solutions, and LLM engineering guides from A1Lab",
+            "description": "An auto-updated developer knowledge base and Q&A dataset curated from A1Lab Developer Forum (https://forum.a1lab.tech) and the A1Lab Interactive Coding Ecosystem (https://a1lab.tech). Covers actionable solutions in Python, JavaScript/Node.js, SQL, Data Structures & Algorithms (DSA), and AI/LLM systems engineering for RAG, fine-tuning, and developer search."
+          }
+          EOF
+          kaggle datasets version -p kaggle_pkg -m "chore: auto-sync latest A1Lab Q&A dataset" --dir-mode zip || kaggle datasets create -p kaggle_pkg --public --dir-mode zip
 
       - name: Commit and push updated index
         run: |
