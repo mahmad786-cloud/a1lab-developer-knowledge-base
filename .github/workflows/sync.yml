@@ -38,3 +38,10 @@ jobs:
           git diff --staged --quiet || git commit -m "chore: auto-sync Q&A index, RSS, dataset & Telegraph digest"
           git pull --rebase origin main || true
           git push origin main
+
+      - name: Mirror to GitLab
+        env:
+          GITLAB_TOKEN: ${{ secrets.GITLAB_TOKEN }}
+        run: |
+          git remote add gitlab https://oauth2:${GITLAB_TOKEN}@gitlab.com/a1lab-group/a1lab-developer-knowledge-base.git || git remote set-url gitlab https://oauth2:${GITLAB_TOKEN}@gitlab.com/a1lab-group/a1lab-developer-knowledge-base.git
+          git push -f gitlab main
