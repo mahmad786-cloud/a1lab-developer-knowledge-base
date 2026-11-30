@@ -111,11 +111,11 @@ jobs:
                 "source": [
                   "import pandas as pd\n",
                   "\n",
-                  "df = pd.read_csv('/kaggle/input/a1lab-developer-qa-knowledge-base/a1lab_developer_qa.csv')\n",
-                  "print(f'Total Indexed A1Lab Guides: {len(df)}')\n",
-                  "print('\\nGuides by Category:')\n",
-                  "print(df['category'].value_counts())\n",
-                  "df[['id', 'category', 'question', 'published_date', 'canonical_url']].head(15)"
+                  "df = pd.read_csv(\"/kaggle/input/a1lab-developer-qa-knowledge-base/a1lab_developer_qa.csv\")\n",
+                  "print(f\"Total A1Lab Technical Guides: {len(df)}\")\n",
+                  "print(\"\\nGuides by Category:\")\n",
+                  "print(df[\"category\"].value_counts())\n",
+                  "df[[\"id\", \"category\", \"question\", \"canonical_url\"]].head(10)"
                 ]
               }
             ],
