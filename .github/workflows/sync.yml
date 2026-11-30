@@ -23,7 +23,7 @@ jobs:
           python-version: "3.12"
 
       - name: Install Hugging Face Hub & Kaggle CLI
-        run: pip install --quiet huggingface_hub kaggle
+        run: pip install --quiet huggingface_hub kaggle six setuptools
 
       - name: Sync GitHub, RSS Feed, IndexNow, Hugging Face & Telegra.ph
         env:
