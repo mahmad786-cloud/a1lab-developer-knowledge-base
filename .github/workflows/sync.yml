@@ -14,6 +14,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -44,4 +46,4 @@ jobs:
           GITLAB_TOKEN: ${{ secrets.GITLAB_TOKEN }}
         run: |
           git remote add gitlab https://oauth2:${GITLAB_TOKEN}@gitlab.com/a1lab-group/a1lab-developer-knowledge-base.git || git remote set-url gitlab https://oauth2:${GITLAB_TOKEN}@gitlab.com/a1lab-group/a1lab-developer-knowledge-base.git
-          git push -f gitlab main
+          git push gitlab main
