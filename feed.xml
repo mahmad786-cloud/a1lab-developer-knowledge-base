@@ -6,246 +6,246 @@
     <atom:link href="https://raw.githubusercontent.com/mahmad786-cloud/a1lab-developer-knowledge-base/main/feed.xml" rel="self" type="application/rss+xml" />
     <description>Curated programming solutions, debugging guides, and system design discussions from A1Lab Developer Forum.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 04:49:36 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:09:03 +0000</lastBuildDate>
     <item>
-      <title>How do you fix &quot;&quot;TypeError: &#x27;NoneType&#x27; object is not iterable&quot;&quot; in Python?</title>
-      <link>https://forum.a1lab.tech/post/731/fix-typeerror-nonetype-object-not-iterable-python</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/731/fix-typeerror-nonetype-object-not-iterable-python</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 17:51:51 +0000</pubDate>
-      <description><![CDATA[<p>Inspect the variable or function call on the failing line that unexpectedly evaluated to None—most commonly from assigning the result of an in-place mutating method (list.sort(), list.append(), dict.update())...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/731/fix-typeerror-nonetype-object-not-iterable-python">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you insert a properly formatted datetime literal into SQL Server?</title>
+      <link>https://forum.a1lab.tech/post/845/insert-properly-formatted-datetime-literal-sql-server</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/845/insert-properly-formatted-datetime-literal-sql-server</guid>
+      <category>SQL</category>
+      <pubDate>Mon, 30 Nov 2026 14:06:11 +0000</pubDate>
+      <description><![CDATA[<p>To insert a properly formatted date or datetime literal into SQL Server (T-SQL) without regional/date-format ambiguity (MDY vs.</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/845/insert-properly-formatted-datetime-literal-sql-server">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you calculate the time difference between two Python datetime objects?</title>
-      <link>https://forum.a1lab.tech/post/730/calculate-time-difference-between-two-python-datetime-objects</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/730/calculate-time-difference-between-two-python-datetime-objects</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 17:50:23 +0000</pubDate>
-      <description><![CDATA[<p>Subtract one datetime object from another—delta = end_dt - start_dt—to obtain a datetime.timedelta object, then call delta.total_seconds() for the exact elapsed duration in seconds (or divide by 60, 3600, or...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/730/calculate-time-difference-between-two-python-datetime-objects">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you sort SQL query results by multiple columns using ORDER BY?</title>
+      <link>https://forum.a1lab.tech/post/844/sort-sql-query-results-multiple-columns-using-order</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/844/sort-sql-query-results-multiple-columns-using-order</guid>
+      <category>SQL</category>
+      <pubDate>Mon, 30 Nov 2026 14:05:34 +0000</pubDate>
+      <description><![CDATA[<p>o sort SQL query results by multiple columns in SQL Server (T-SQL), list the columns in priority order inside the ORDER BY clause, separated by commas, and specify ASC (ascending, default) or DESC (descending)...</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/844/sort-sql-query-results-multiple-columns-using-order">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you fix &quot;&quot;SyntaxError: Missing parentheses in call to &#x27;print&#x27;&quot;&quot; in Python 3?</title>
-      <link>https://forum.a1lab.tech/post/729/fix-syntaxerror-missing-parentheses-call-print-python-3</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/729/fix-syntaxerror-missing-parentheses-call-print-python-3</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 17:49:06 +0000</pubDate>
-      <description><![CDATA[<p>Wrap the arguments of every print statement in parentheses—changing Python 2&#x27;s print &quot;Hello&quot; syntax to Python 3&#x27;s function call print(&quot;Hello&quot;)—because print became a built-in function in Python 3.0+, or...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/729/fix-syntaxerror-missing-parentheses-call-print-python-3">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you select the very last record in an SQL table?</title>
+      <link>https://forum.a1lab.tech/post/843/select-very-last-record-sql-table</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/843/select-very-last-record-sql-table</guid>
+      <category>SQL</category>
+      <pubDate>Mon, 30 Nov 2026 14:04:33 +0000</pubDate>
+      <description><![CDATA[<p>In SQL, tables do not have an inherent row order unless you define one with an ORDER BY clause—so selecting the &quot;very last record&quot; means ordering by a deterministic column (such as an IDENTITY primary key, a...</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/843/select-very-last-record-sql-table">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you print all column names of a wide Pandas DataFrame?</title>
-      <link>https://forum.a1lab.tech/post/728/print-all-column-names-wide-pandas-dataframe</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/728/print-all-column-names-wide-pandas-dataframe</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 17:48:04 +0000</pubDate>
-      <description><![CDATA[<p>Convert df.columns to a standard Python list via list(df.columns) (or df.columns.tolist()) to print every column name without ...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/728/print-all-column-names-wide-pandas-dataframe">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>What is the most efficient way to convert SQL rows into columns using PIVOT or CASE?</title>
+      <link>https://forum.a1lab.tech/post/842/most-efficient-way-convert-sql-rows-columns-using-pivot-case</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/842/most-efficient-way-convert-sql-rows-columns-using-pivot-case</guid>
+      <category>SQL</category>
+      <pubDate>Mon, 30 Nov 2026 14:03:32 +0000</pubDate>
+      <description><![CDATA[<p>In SQL Server (T-SQL) and across relational engines in general, conditional aggregation (SUM(CASE WHEN ... THEN ... ELSE 0 END) or MAX(CASE WHEN ... THEN ...</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/842/most-efficient-way-convert-sql-rows-columns-using-pivot-case">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you normalize numeric columns in a Pandas DataFrame?</title>
-      <link>https://forum.a1lab.tech/post/727/normalize-numeric-columns-pandas-dataframe</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/727/normalize-numeric-columns-pandas-dataframe</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 17:44:04 +0000</pubDate>
-      <description><![CDATA[<p>Select the numeric columns via num_cols = df.select_dtypes(include=&quot;number&quot;).columns and apply vectorized arithmetic directly—using (df[num_cols] - df[num_cols].min()) / (df[num_cols].max() -...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/727/normalize-numeric-columns-pandas-dataframe">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you select all rows from one SQL table that do not exist in another table?</title>
+      <link>https://forum.a1lab.tech/post/841/select-all-rows-one-sql-table-not-exist-another-table</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/841/select-all-rows-one-sql-table-not-exist-another-table</guid>
+      <category>SQL</category>
+      <pubDate>Mon, 30 Nov 2026 14:02:43 +0000</pubDate>
+      <description><![CDATA[<p>o select all rows from one SQL table that do not exist in another table, use LEFT JOIN ... WHERE right_table.key IS NULL or NOT EXISTS (SELECT 1 FROM right_table WHERE ...).</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/841/select-all-rows-one-sql-table-not-exist-another-table">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you get or rename the index name of a Pandas DataFrame?</title>
-      <link>https://forum.a1lab.tech/post/726/get-rename-index-name-pandas-dataframe</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/726/get-rename-index-name-pandas-dataframe</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 17:43:18 +0000</pubDate>
-      <description><![CDATA[<p>Inspect df.index.name (or df.index.names for a MultiIndex) to read the current index label, and call df = df.rename_axis(&quot;new_name&quot;) (or assign df.index.name = &quot;new_name&quot; directly) to rename it—preferring...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/726/get-rename-index-name-pandas-dataframe">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you insert a newline or line break into a SQL Server VARCHAR or NVARCHAR string?</title>
+      <link>https://forum.a1lab.tech/post/840/insert-newline-line-break-sql-server-varchar-nvarchar-string</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/840/insert-newline-line-break-sql-server-varchar-nvarchar-string</guid>
+      <category>DSA</category>
+      <pubDate>Mon, 30 Nov 2026 14:01:30 +0000</pubDate>
+      <description><![CDATA[<p>To insert a newline or line break into a VARCHAR or NVARCHAR string in SQL Server (T-SQL), use CHAR(10) (line feed, \n), CHAR(13) (carriage return, \r), or CHAR(13) + CHAR(10) (CRLF, standard Windows/SQL...</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/840/insert-newline-line-break-sql-server-varchar-nvarchar-string">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you fix &quot;&quot;ImportError: No module named setuptools&quot;&quot; in Python 3?</title>
-      <link>https://forum.a1lab.tech/post/725/fix-importerror-no-module-named-setuptools-python-3</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/725/fix-importerror-no-module-named-setuptools-python-3</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 17:42:35 +0000</pubDate>
-      <description><![CDATA[<p>Install or upgrade setuptools inside the exact Python interpreter or virtual environment running your command via python -m pip install --upgrade setuptools (or recreate your virtual environment if pip itself...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/725/fix-importerror-no-module-named-setuptools-python-3">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you choose output values conditionally in an SQL SELECT statement using CASE or IF?</title>
+      <link>https://forum.a1lab.tech/post/839/choose-output-values-conditionally-sql-select-statement-using-case-if</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/839/choose-output-values-conditionally-sql-select-statement-using-case-if</guid>
+      <category>SQL</category>
+      <pubDate>Mon, 30 Nov 2026 13:26:44 +0000</pubDate>
+      <description><![CDATA[<p>Inside a SQL SELECT statement, use CASE (CASE WHEN ... THEN ... ELSE ... END)—not procedural IF ... ELSE statements—to choose output values conditionally per row. In SQL Server (T-SQL), procedural IF ...</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/839/choose-output-values-conditionally-sql-select-statement-using-case-if">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you fix &quot;&quot;ImportError: No module named Crypto.Cipher&quot;&quot; using PyCryptodome?</title>
-      <link>https://forum.a1lab.tech/post/724/fix-importerror-no-module-named-crypto-cipher-using-pycryptodome</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/724/fix-importerror-no-module-named-crypto-cipher-using-pycryptodome</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 17:41:50 +0000</pubDate>
-      <description><![CDATA[<p>Uninstall the unmaintained pycrypto and any conflicting crypto packages (python -m pip uninstall -y pycrypto crypto pycryptodome) and install pycryptodome (python -m pip install pycryptodome)—because...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/724/fix-importerror-no-module-named-crypto-cipher-using-pycryptodome">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you join three or more tables cleanly inside an SQL View?</title>
+      <link>https://forum.a1lab.tech/post/838/join-three-more-tables-cleanly-inside-sql-view</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/838/join-three-more-tables-cleanly-inside-sql-view</guid>
+      <category>SQL</category>
+      <pubDate>Mon, 30 Nov 2026 13:25:29 +0000</pubDate>
+      <description><![CDATA[<p>To join three or more tables cleanly inside an SQL view, use explicit JOIN ... ON clauses (preferring LEFT JOIN over LEFT OUTER JOIN), qualify every column with a consistent table alias, project only the...</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/838/join-three-more-tables-cleanly-inside-sql-view">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you get the size of a file in bytes using Python?</title>
-      <link>https://forum.a1lab.tech/post/723/get-size-file-bytes-using-python</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/723/get-size-file-bytes-using-python</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 17:41:04 +0000</pubDate>
-      <description><![CDATA[<p>Call Path(&quot;file.bin&quot;).stat().st_size from the built-in pathlib module (or os.path.getsize(&quot;file.bin&quot;)) to retrieve the exact file size in bytes as an int in $O(1)$ time via a single OS stat() syscall—without...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/723/get-size-file-bytes-using-python">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>What is the performance and behavior difference between UNION and UNION ALL in SQL?</title>
+      <link>https://forum.a1lab.tech/post/837/performance-behavior-difference-between-union-union-all-sql</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/837/performance-behavior-difference-between-union-union-all-sql</guid>
+      <category>SQL</category>
+      <pubDate>Mon, 30 Nov 2026 13:24:41 +0000</pubDate>
+      <description><![CDATA[<p>UNION ALL concatenates result sets directly without deduplication or sorting, making it faster and lighter on memory and tempdb.</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/837/performance-behavior-difference-between-union-union-all-sql">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you merge or join two Pandas DataFrames on multiple columns?&quot;</title>
-      <link>https://forum.a1lab.tech/post/722/merge-join-two-pandas-dataframes-multiple-columns</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/722/merge-join-two-pandas-dataframes-multiple-columns</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 17:40:14 +0000</pubDate>
-      <description><![CDATA[<p>Call pd.merge(left_df, right_df, on=[&quot;col_a&quot;, &quot;col_b&quot;], how=&quot;inner&quot;) (or pass left_on=[...] and right_on=[...] when the key columns have different names in each DataFrame) to combine two DataFrames using a...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/722/merge-join-two-pandas-dataframes-multiple-columns">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you rename an existing column in a SQL Server table using sp_rename?</title>
+      <link>https://forum.a1lab.tech/post/836/rename-existing-column-sql-server-table-using-sp-rename</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/836/rename-existing-column-sql-server-table-using-sp-rename</guid>
+      <category>SQL</category>
+      <pubDate>Mon, 30 Nov 2026 13:23:41 +0000</pubDate>
+      <description><![CDATA[<p>To rename an existing column in a SQL Server table using sp_rename, pass the schema-qualified table and current column name as @objname, the new column name as @newname, and &#x27;COLUMN&#x27; as @objtype:</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/836/rename-existing-column-sql-server-table-using-sp-rename">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you clear the Python interactive interpreter console screen?</title>
-      <link>https://forum.a1lab.tech/post/721/clear-python-interactive-interpreter-console-screen</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/721/clear-python-interactive-interpreter-console-screen</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 17:39:08 +0000</pubDate>
-      <description><![CDATA[<p>Press Ctrl + L in most modern terminals and Python 3.13+&#x27;s interactive shell (PyREPL) to clear the viewport without invoking a subprocess, or run os.system(&quot;cls&quot; if os.name == &quot;nt&quot; else &quot;clear&quot;) (wrapped in a...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/721/clear-python-interactive-interpreter-console-screen">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you write multiple conditions in an SQL CASE WHEN statement?</title>
+      <link>https://forum.a1lab.tech/post/835/write-multiple-conditions-sql-case-statement</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/835/write-multiple-conditions-sql-case-statement</guid>
+      <category>SQL</category>
+      <pubDate>Mon, 30 Nov 2026 13:22:32 +0000</pubDate>
+      <description><![CDATA[<p>To write multiple conditions in an SQL CASE WHEN expression, combine predicates using boolean logical operators (AND, OR, NOT) inside individual WHEN branches, or chain multiple WHEN branches so evaluation...</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/835/write-multiple-conditions-sql-case-statement">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you manage pip across multiple installed Python versions on the same machine?&quot;</title>
-      <link>https://forum.a1lab.tech/post/720/manage-pip-across-multiple-installed-python-versions-same-machine</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/720/manage-pip-across-multiple-installed-python-versions-same-machine</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 17:38:18 +0000</pubDate>
-      <description><![CDATA[<p>Always invoke pip as a module bound to the specific Python interpreter you intend to target—for example, python3.12 -m pip install &lt;pkg&gt; on Linux/macOS or py -3.12 -m pip install &lt;pkg&gt; on Windows—and isolate...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/720/manage-pip-across-multiple-installed-python-versions-same-machine">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you view all active user connections and sessions in SQL Server?</title>
+      <link>https://forum.a1lab.tech/post/834/view-all-active-user-connections-sessions-sql-server</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/834/view-all-active-user-connections-sessions-sql-server</guid>
+      <category>SQL</category>
+      <pubDate>Mon, 30 Nov 2026 13:21:36 +0000</pubDate>
+      <description><![CDATA[<p>To view all active user connections and sessions in SQL Server (T-SQL), query sys.dm_exec_sessions joined with sys.dm_exec_connections and sys.dm_exec_requests, filtering for user sessions (is_user_process =...</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/834/view-all-active-user-connections-sessions-sql-server">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you safely uninstall legacy Python 2.7 on macOS?</title>
-      <link>https://forum.a1lab.tech/post/719/safely-uninstall-legacy-python-2-7-macos</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/719/safely-uninstall-legacy-python-2-7-macos</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 17:37:03 +0000</pubDate>
-      <description><![CDATA[<p>Remove the third-party Python 2.7 framework directory (/Library/Frameworks/Python.framework/Versions/2.7), its /Applications/Python 2.7 folder, and any broken symbolic links inside /usr/local/bin pointing to...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/719/safely-uninstall-legacy-python-2-7-macos">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you format and convert a DateTime value to VarChar in SQL Server?</title>
+      <link>https://forum.a1lab.tech/post/833/format-convert-datetime-value-varchar-sql-server</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/833/format-convert-datetime-value-varchar-sql-server</guid>
+      <category>SQL</category>
+      <pubDate>Mon, 30 Nov 2026 13:20:14 +0000</pubDate>
+      <description><![CDATA[<p>To format and convert a DATETIME (or DATETIME2) value to VARCHAR in SQL Server (T-SQL), use CONVERT(VARCHAR(length), value, style_code) for fast, deterministic standard formats, or FORMAT(value, &#x27;pattern&#x27;) for...</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/833/format-convert-datetime-value-varchar-sql-server">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you reset the index of a Pandas DataFrame cleanly?</title>
-      <link>https://forum.a1lab.tech/post/718/reset-index-pandas-dataframe-cleanly</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/718/reset-index-pandas-dataframe-cleanly</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 17:35:22 +0000</pubDate>
-      <description><![CDATA[<p>Call df = df.reset_index(drop=True) after filtering, sorting, dropping rows, or concatenating DataFrames to discard the old fragmented index and replace it with a clean, sequential 0, 1, 2, ...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/718/reset-index-pandas-dataframe-cleanly">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you convert an INT column or value to VARCHAR in SQL?</title>
+      <link>https://forum.a1lab.tech/post/832/convert-int-column-value-varchar-sql</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/832/convert-int-column-value-varchar-sql</guid>
+      <category>SQL</category>
+      <pubDate>Mon, 30 Nov 2026 13:18:33 +0000</pubDate>
+      <description><![CDATA[<p>To convert an INT column or literal value to VARCHAR in SQL Server (T-SQL), use CAST(expression AS VARCHAR(length)) (ANSI standard, portable across SQL engines) or CONVERT(VARCHAR(length), expression) (T-SQL...</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/832/convert-int-column-value-varchar-sql">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you normalize a NumPy vector or array to a unit vector?</title>
-      <link>https://forum.a1lab.tech/post/717/normalize-numpy-vector-array-unit-vector</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/717/normalize-numpy-vector-array-unit-vector</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 17:34:28 +0000</pubDate>
-      <description><![CDATA[<p>Divide the array by its Euclidean ($L_2$) norm computed via np.linalg.norm(v)—for example, unit_v = v / np.linalg.norm(v) for a 1D vector or unit_rows = X / np.linalg.norm(X, axis=1, keepdims=True) for...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/717/normalize-numpy-vector-array-unit-vector">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you temporarily toggle IDENTITY_INSERT ON and OFF in SQL Server?</title>
+      <link>https://forum.a1lab.tech/post/831/temporarily-toggle-identity-insert-off-sql-server</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/831/temporarily-toggle-identity-insert-off-sql-server</guid>
+      <category>SQL</category>
+      <pubDate>Mon, 30 Nov 2026 13:17:34 +0000</pubDate>
+      <description><![CDATA[<p>To insert explicit values into an IDENTITY column in SQL Server (T-SQL), set SET IDENTITY_INSERT schema.table_name ON;, explicitly list all target columns (including the identity column) in your INSERT...</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/831/temporarily-toggle-identity-insert-off-sql-server">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you calculate the exact number of days between two dates in Python?</title>
-      <link>https://forum.a1lab.tech/post/716/calculate-exact-number-days-between-two-dates-python</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/716/calculate-exact-number-days-between-two-dates-python</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 17:33:27 +0000</pubDate>
-      <description><![CDATA[<p>Subtract one datetime.date (or datetime.datetime) object from another—(end_date - start_date).days—to get a datetime.timedelta object and access its .days integer attribute (or parse ISO strings with...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/716/calculate-exact-number-days-between-two-dates-python">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you extract only the Month and Year from an SQL DATE or DATETIME column?</title>
+      <link>https://forum.a1lab.tech/post/830/extract-only-month-year-sql-date-datetime-column</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/830/extract-only-month-year-sql-date-datetime-column</guid>
+      <category>SQL</category>
+      <pubDate>Mon, 30 Nov 2026 13:15:55 +0000</pubDate>
+      <description><![CDATA[<p>To extract only the month and year from a DATE, DATETIME, DATETIME2, or DATETIMEOFFSET column in SQL, use the functions provided by your SQL dialect—most commonly YEAR() + MONTH() or FORMAT() in SQL Server...</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/830/extract-only-month-year-sql-date-datetime-column">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you delete all files and subfolders inside a directory without deleting the folder itself?</title>
-      <link>https://forum.a1lab.tech/post/715/delete-all-files-subfolders-inside-directory-without-deleting-folder-itself</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/715/delete-all-files-subfolders-inside-directory-without-deleting-folder-itself</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 17:31:28 +0000</pubDate>
-      <description><![CDATA[<p>Iterate over pathlib.Path(target_dir).iterdir() and call shutil.rmtree(item) on subdirectories while calling item.unlink() on files and symlinks—which cleanly empties the folder in-place while preserving the...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/715/delete-all-files-subfolders-inside-directory-without-deleting-folder-itself">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you list all table names inside a specific database using an SQL query?</title>
+      <link>https://forum.a1lab.tech/post/829/list-all-table-names-inside-specific-database-using-sql-query</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/829/list-all-table-names-inside-specific-database-using-sql-query</guid>
+      <category>SQL</category>
+      <pubDate>Mon, 30 Nov 2026 13:14:21 +0000</pubDate>
+      <description><![CDATA[<p>To list all table names inside a specific database in SQL, query the system catalog views or INFORMATION_SCHEMA.TABLES for that database—most commonly in SQL Server (T-SQL) using sys.tables (or...</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/829/list-all-table-names-inside-specific-database-using-sql-query">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you fix &quot;&#x27;conda&#x27; is not recognized as an internal or external command&quot; on Windows?</title>
-      <link>https://forum.a1lab.tech/post/714/fix-conda-not-recognized-internal-external-command-windows</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/714/fix-conda-not-recognized-internal-external-command-windows</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 17:28:39 +0000</pubDate>
-      <description><![CDATA[<p>Initialize Conda for your Windows shell by launching Anaconda Prompt from the Start Menu and running conda init (e.g., conda init powershell or conda init cmd.exe), or add your Anaconda/Miniconda installation...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/714/fix-conda-not-recognized-internal-external-command-windows">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you fix SQL Server &quot;Conversion failed when converting date and/or time from character string?</title>
+      <link>https://forum.a1lab.tech/post/828/fix-sql-server-conversion-failed-converting-date-time-character-string</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/828/fix-sql-server-conversion-failed-converting-date-time-character-string</guid>
+      <category>SQL</category>
+      <pubDate>Mon, 30 Nov 2026 13:13:24 +0000</pubDate>
+      <description><![CDATA[<p>To fix SQL Server&#x27;s &quot;Conversion failed when converting date and/or time from character string&quot; error, find the string value or literal being implicitly or explicitly cast to DATE, DATETIME, DATETIME2...</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/828/fix-sql-server-conversion-failed-converting-date-time-character-string">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you install a Python package from a specific Git branch using pip?</title>
-      <link>https://forum.a1lab.tech/post/713/install-python-package-specific-git-branch-using-pip</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/713/install-python-package-specific-git-branch-using-pip</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 17:27:53 +0000</pubDate>
-      <description><![CDATA[<p>Pass the VCS URL prefixed with git+ and suffixed with @&lt;branch_name&gt; to python -m pip install—for example, python -m pip install &quot;git+https://github.com/org/repo.git@feature-branch&quot; (or append...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/713/install-python-package-specific-git-branch-using-pip">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you select the row with MAX(column) partitioned by another column in MySQL</title>
+      <link>https://forum.a1lab.tech/post/827/select-row-max-column-partitioned-another-column-mysql</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/827/select-row-max-column-partitioned-another-column-mysql</guid>
+      <category>SQL</category>
+      <pubDate>Mon, 30 Nov 2026 13:10:58 +0000</pubDate>
+      <description><![CDATA[<p>To select the full row containing the maximum value of a column within each partition (group) in MySQL, use a window function such as ROW_NUMBER(), RANK(), or DENSE_RANK() with OVER (PARTITION BY ...</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/827/select-row-max-column-partitioned-another-column-mysql">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you pass multiple arguments to a function using multiprocessing Pool.map in Python?</title>
-      <link>https://forum.a1lab.tech/post/712/pass-multiple-arguments-function-using-multiprocessing-pool-map-python</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/712/pass-multiple-arguments-function-using-multiprocessing-pool-map-python</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 17:27:04 +0000</pubDate>
-      <description><![CDATA[<p>Use pool.starmap(func, iterable_of_tuples) (built into Python 3.3+) to unpack each tuple of positional arguments as func(*args) across worker processes, functools.partial(func, fixed_arg=val) with pool.map()...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/712/pass-multiple-arguments-function-using-multiprocessing-pool-map-python">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you query MongoDB using wildcard matching equivalent to SQL LIKE?</title>
+      <link>https://forum.a1lab.tech/post/826/query-mongodb-using-wildcard-matching-equivalent-sql-like</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/826/query-mongodb-using-wildcard-matching-equivalent-sql-like</guid>
+      <category>SQL</category>
+      <pubDate>Mon, 30 Nov 2026 13:07:41 +0000</pubDate>
+      <description><![CDATA[<p>To query MongoDB with wildcard matching equivalent to SQL LIKE, use the $regex query operator (or a regular expression literal /.../ in mongosh and supported drivers) inside find() or an aggregation $match...</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/826/query-mongodb-using-wildcard-matching-equivalent-sql-like">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>What is Python&#x27;s default recursion limit and how can you increase it safely?</title>
-      <link>https://forum.a1lab.tech/post/711/python-s-default-recursion-limit-increase-safely</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/711/python-s-default-recursion-limit-increase-safely</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 17:26:22 +0000</pubDate>
-      <description><![CDATA[<p>Python&#x27;s default recursion limit is 1000 stack frames (checkable via sys.getrecursionlimit()), which prevents infinite recursion from exhausting the C call stack and crashing the interpreter with a...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/711/python-s-default-recursion-limit-increase-safely">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you select only the first row within each GROUP BY group in SQL?</title>
+      <link>https://forum.a1lab.tech/post/825/select-only-first-row-within-each-group-group-sql</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/825/select-only-first-row-within-each-group-group-sql</guid>
+      <category>SQL</category>
+      <pubDate>Mon, 30 Nov 2026 13:00:58 +0000</pubDate>
+      <description><![CDATA[<p>o select the first row within each group in SQL, pair a window function such as ROW_NUMBER() with a PARTITION BY clause instead of relying on GROUP BY alone.</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/825/select-only-first-row-within-each-group-group-sql">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you completely uninstall Python and remove leftover paths on Windows?</title>
-      <link>https://forum.a1lab.tech/post/710/completely-uninstall-python-remove-leftover-paths-windows</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/710/completely-uninstall-python-remove-leftover-paths-windows</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 17:25:28 +0000</pubDate>
-      <description><![CDATA[<p>Uninstall every Python version and the Python Launcher (py.exe) through Windows Installed apps, delete leftover installation folders (%LocalAppData%\Programs\Python and C:\Python*), clear global pip caches...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/710/completely-uninstall-python-remove-leftover-paths-windows">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>What is the cleanest way to create new HTML elements in jQuery?</title>
+      <link>https://forum.a1lab.tech/post/823/cleanest-way-create-new-html-elements-jquery</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/823/cleanest-way-create-new-html-elements-jquery</guid>
+      <category>JavaScript</category>
+      <pubDate>Mon, 30 Nov 2026 12:57:55 +0000</pubDate>
+      <description><![CDATA[<p>The cleanest way to create new HTML elements in jQuery is passing an HTML tag string paired with a plain attributes/properties object to $(&quot;&lt;tag&gt;&quot;, { ...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/823/cleanest-way-create-new-html-elements-jquery">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you convert a Pandas GroupBy MultiIndex Series back into a flat DataFrame?</title>
-      <link>https://forum.a1lab.tech/post/709/convert-pandas-groupby-multiindex-series-back-flat-dataframe</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/709/convert-pandas-groupby-multiindex-series-back-flat-dataframe</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 17:24:19 +0000</pubDate>
-      <description><![CDATA[<p>Call .reset_index() (or .reset_index(name=&quot;value_col&quot;) when the aggregated Series has no column name, such as .size()) on the MultiIndex Series to move every grouping index level back into regular columns and...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/709/convert-pandas-groupby-multiindex-series-back-flat-dataframe">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you reseed and reset an IDENTITY column after deleting rows in SQL Server?</title>
+      <link>https://forum.a1lab.tech/post/822/reseed-reset-identity-column-after-deleting-rows-sql-server</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/822/reseed-reset-identity-column-after-deleting-rows-sql-server</guid>
+      <category>SQL</category>
+      <pubDate>Mon, 30 Nov 2026 12:05:48 +0000</pubDate>
+      <description><![CDATA[<p>In SQL Server (T-SQL), you reseed or reset an IDENTITY column using DBCC CHECKIDENT (&#x27;schema.table_name&#x27;, RESEED, new_reseed_value).</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/822/reseed-reset-identity-column-after-deleting-rows-sql-server">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you install a Python package into a custom target directory using pip?</title>
-      <link>https://forum.a1lab.tech/post/708/install-python-package-custom-target-directory-using-pip</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/708/install-python-package-custom-target-directory-using-pip</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 17:23:35 +0000</pubDate>
-      <description><![CDATA[<p>Pass the --target &lt;directory&gt; (or -t &lt;directory&gt;) flag to python -m pip install—for example, python -m pip install --target ./vendor requests—to unpack the package and its dependencies directly into that...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/708/install-python-package-custom-target-directory-using-pip">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you select COUNT(*) combined with DISTINCT values in SQL?</title>
+      <link>https://forum.a1lab.tech/post/821/select-count-combined-distinct-values-sql</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/821/select-count-combined-distinct-values-sql</guid>
+      <category>SQL</category>
+      <pubDate>Mon, 30 Nov 2026 12:04:31 +0000</pubDate>
+      <description><![CDATA[<p>In SQL, you combine total row counts and unique-value counts in the same query by placing **COUNT(*) alongside COUNT(DISTINCT column_name) (or COUNT(DISTINCT expr)**) inside a SELECT statement.</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/821/select-count-combined-distinct-values-sql">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you copy selected columns from one Pandas DataFrame into a new DataFrame?</title>
-      <link>https://forum.a1lab.tech/post/707/copy-selected-columns-one-pandas-dataframe-new-dataframe</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/707/copy-selected-columns-one-pandas-dataframe-new-dataframe</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 17:22:15 +0000</pubDate>
-      <description><![CDATA[<p>Use new_df = df[[&quot;col_a&quot;, &quot;col_b&quot;]].copy() (or df.loc[:, [&quot;col_a&quot;, &quot;col_b&quot;]].copy()) to extract a subset of columns as an independent DataFrame—always chaining .copy() so subsequent modifications to new_df...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/707/copy-selected-columns-one-pandas-dataframe-new-dataframe">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you properly escape single quotes inside string literals in SQL Server?</title>
+      <link>https://forum.a1lab.tech/post/820/properly-escape-single-quotes-inside-string-literals-sql-server</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/820/properly-escape-single-quotes-inside-string-literals-sql-server</guid>
+      <category>SQL</category>
+      <pubDate>Mon, 30 Nov 2026 12:03:37 +0000</pubDate>
+      <description><![CDATA[<p>In SQL Server (T-SQL), single quotes (&#x27;) delimit string literals, so to include a literal single quote inside a string, double the single quote (&#x27;&#x27;)—never use a backslash (\&#x27;), which SQL Server treats as a...</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/820/properly-escape-single-quotes-inside-string-literals-sql-server">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you add a live progress bar to loops in Python?</title>
-      <link>https://forum.a1lab.tech/post/706/add-live-progress-bar-loops-python</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/706/add-live-progress-bar-loops-python</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 17:21:26 +0000</pubDate>
-      <description><![CDATA[<p>Wrap any iterable with tqdm(iterable) from the tqdm library (pip install tqdm) for an instant, zero-configuration terminal/Jupyter progress bar with live ETA and iteration speed, rich.progress.track(iterable)...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/706/add-live-progress-bar-loops-python">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>What is the difference between NOT IN and NOT EXISTS in SQL performance and NULL handling?</title>
+      <link>https://forum.a1lab.tech/post/819/difference-between-not-not-exists-sql-performance-null-handling</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/819/difference-between-not-not-exists-sql-performance-null-handling</guid>
+      <category>SQL</category>
+      <pubDate>Mon, 30 Nov 2026 12:02:39 +0000</pubDate>
+      <description><![CDATA[<p>In SQL, NOT EXISTS is generally safer and faster than NOT IN when checking for non-matching rows because NOT EXISTS handles NULL values intuitively, whereas NOT IN returns zero rows whenever the subquery or...</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/819/difference-between-not-not-exists-sql-performance-null-handling">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you find the index of the first occurrence of a value in a NumPy array?</title>
-      <link>https://forum.a1lab.tech/post/705/find-index-first-occurrence-value-numpy-array</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/705/find-index-first-occurrence-value-numpy-array</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 17:20:35 +0000</pubDate>
-      <description><![CDATA[<p>Use int(np.flatnonzero(arr == target)[0]) (or np.argmax(arr == target) after checking (arr == target).any()) to get the index of the first matching element in a 1D NumPy array without scanning or converting...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/705/find-index-first-occurrence-value-numpy-array">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you reset the AUTO_INCREMENT counter value in a MySQL table?</title>
+      <link>https://forum.a1lab.tech/post/818/reset-auto-increment-counter-value-mysql-table</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/818/reset-auto-increment-counter-value-mysql-table</guid>
+      <category>SQL</category>
+      <pubDate>Mon, 30 Nov 2026 12:01:31 +0000</pubDate>
+      <description><![CDATA[<p>To reset the AUTO_INCREMENT counter in MySQL, use ALTER TABLE table_name AUTO_INCREMENT = N; where N is the next integer value you want assigned to the next inserted row.</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/818/reset-auto-increment-counter-value-mysql-table">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>What is the most memory-efficient way to count lines in a large file in Python?</title>
-      <link>https://forum.a1lab.tech/post/704/most-memory-efficient-way-count-lines-large-file-python</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/704/most-memory-efficient-way-count-lines-large-file-python</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 17:19:43 +0000</pubDate>
-      <description><![CDATA[<p>Iterate lazily over the open file object inside a generator expression passed to sum(1 for _ in f) (or read fixed-size binary chunks via iter(lambda: f.read(1024 * 1024), b&quot;&quot;) and count b&quot;\n&quot; occurrences in...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/704/most-memory-efficient-way-count-lines-large-file-python">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you create a temporary table using SELECT INTO from a CTE query in SQL Server?</title>
+      <link>https://forum.a1lab.tech/post/817/create-temporary-table-using-select-cte-query-sql-server</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/817/create-temporary-table-using-select-cte-query-sql-server</guid>
+      <category>SQL</category>
+      <pubDate>Mon, 30 Nov 2026 12:00:31 +0000</pubDate>
+      <description><![CDATA[<p>In SQL Server (T-SQL), you cannot write WITH cte AS (...) SELECT ... INTO #temp FROM cte; directly because a Common Table Expression (CTE) must be immediately followed by a single SELECT, INSERT, UPDATE...</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/817/create-temporary-table-using-select-cte-query-sql-server">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>What is the key difference between @staticmethod and @classmethod in Python?</title>
-      <link>https://forum.a1lab.tech/post/703/key-difference-between-staticmethod-classmethod-python</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/703/key-difference-between-staticmethod-classmethod-python</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 17:18:53 +0000</pubDate>
-      <description><![CDATA[<p>A @classmethod receives the class itself (cls) as its implicit first argument—allowing it to access or mutate class-level state and construct instances polymorphically in subclasses (return cls(...))—whereas a...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/703/key-difference-between-staticmethod-classmethod-python">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you query SQL Server records with dates greater than a specific date?</title>
+      <link>https://forum.a1lab.tech/post/816/query-sql-server-records-dates-greater-than-specific-date</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/816/query-sql-server-records-dates-greater-than-specific-date</guid>
+      <category>SQL</category>
+      <pubDate>Mon, 30 Nov 2026 11:59:25 +0000</pubDate>
+      <description><![CDATA[<p>To query SQL Server records with dates strictly greater than a specific date, use the &gt; operator with an unambiguous ISO date literal (YYYY-MM-DD or YYYY-MM-DDTHH:MM:SS) in the WHERE clause.</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/816/query-sql-server-records-dates-greater-than-specific-date">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>Why does pip install an older cached package version and how do you bypass the cache?</title>
-      <link>https://forum.a1lab.tech/post/702/pip-install-older-cached-package-version-bypass-cache</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/702/pip-install-older-cached-package-version-bypass-cache</guid>
-      <category>Python</category>
-      <pubDate>Sun, 29 Nov 2026 17:17:55 +0000</pubDate>
-      <description><![CDATA[<p>pip installs an older cached package version when an offline/local cache (--find-links), pinned constraint file, outdated index metadata, or a locally built wheel in pip&#x27;s cache directory matches your...</p><p><strong>Category:</strong> Python</p><p><a href="https://forum.a1lab.tech/post/702/pip-install-older-cached-package-version-bypass-cache">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>Is there any difference between LEFT JOIN and LEFT OUTER JOIN in SQL?</title>
+      <link>https://forum.a1lab.tech/post/815/there-any-difference-between-left-join-left-outer-join-sql</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/815/there-any-difference-between-left-join-left-outer-join-sql</guid>
+      <category>SQL</category>
+      <pubDate>Mon, 30 Nov 2026 11:57:09 +0000</pubDate>
+      <description><![CDATA[<p>No—LEFT JOIN and LEFT OUTER JOIN are 100% identical in behavior, syntax meaning, and query execution across SQL dialects (including SQL Server/T-SQL, PostgreSQL, MySQL, Oracle, and SQLite).</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/815/there-any-difference-between-left-join-left-outer-join-sql">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
   </channel>
 </rss>

@@ -63,13 +63,24 @@
     38,
     39,
     40,
-    41
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
   ],
-  "telegraph_issue": 4,
+  "telegraph_issue": 5,
   "telegraph_pages": [
     "https://telegra.ph/A1Lab-Engineering-Digest-1-10-New-Developer-Solutions-Nov-29-2026-11-29",
     "https://telegra.ph/A1Lab-Engineering-Digest-2-10-New-Developer-Solutions-Nov-29-2026-11-29",
     "https://telegra.ph/A1Lab-Engineering-Digest-3-10-New-Developer-Solutions-Nov-29-2026-11-29",
-    "https://telegra.ph/A1Lab-Engineering-Digest-4-10-New-Developer-Solutions-Nov-30-2026-11-30"
+    "https://telegra.ph/A1Lab-Engineering-Digest-4-10-New-Developer-Solutions-Nov-30-2026-11-30",
+    "https://telegra.ph/A1Lab-Engineering-Digest-5-10-New-Developer-Solutions-Nov-30-2026-11-30"
   ]
 }

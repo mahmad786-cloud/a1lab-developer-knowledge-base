@@ -1,9 +1,11 @@
 # 📂 JavaScript — A1Lab Developer Knowledge Base (Part 1/1)
 
-> Live Forum Category: **[JavaScript on A1Lab Forum](https://forum.a1lab.tech/c/javascript)** | Guides in this part: **357** / **357** | Last Synced: `2026-11-30 04:49 UTC`
+> Live Forum Category: **[JavaScript on A1Lab Forum](https://forum.a1lab.tech/c/javascript)** | Guides in this part: **358** / **358** | Last Synced: `2026-11-30 14:09 UTC`
 
 ---
 
+- **[What is the cleanest way to create new HTML elements in jQuery?](https://forum.a1lab.tech/post/823/cleanest-way-create-new-html-elements-jquery)** *(2026-11-30)*
+  > The cleanest way to create new HTML elements in jQuery is passing an HTML tag string paired with a plain attributes/properties object to $("<tag>", { ...
 - **[How do you pass extra parameters to an HTML select onchange handler?](https://forum.a1lab.tech/post/692/pass-extra-parameters-html-select-onchange-handler)** *(2026-11-29)*
   > To pass extra parameters to an HTML <select> onchange handler, avoid inline string onchange="fn(this.value, extra)" handlers when possible and instead bind a JavaScript event listener...
 - **[How do you download a file asynchronously using AJAX and Blob in JavaScript?](https://forum.a1lab.tech/post/691/download-file-asynchronously-using-ajax-blob-javascript)** *(2026-11-29)*

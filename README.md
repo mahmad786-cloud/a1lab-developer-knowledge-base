@@ -2,48 +2,49 @@
 
 An automatically synchronized technical index of actionable programming solutions, code examples, and developer discussions published on **[A1Lab Developer Forum](https://forum.a1lab.tech)** (part of the **[A1Lab Ecosystem](https://a1lab.tech)**).
 
-[![Explore Forum](https://img.shields.io/badge/A1Lab_Forum-forum.a1lab.tech-04AA6D?style=flat-square)](https://forum.a1lab.tech) [![Courses & Tools](https://img.shields.io/badge/Main_Platform-a1lab.tech-111827?style=flat-square)](https://a1lab.tech) [![Indexed Guides](https://img.shields.io/badge/Indexed_Guides-722-0A66C2?style=flat-square)](https://forum.a1lab.tech)
+[![Explore Forum](https://img.shields.io/badge/A1Lab_Forum-forum.a1lab.tech-04AA6D?style=flat-square)](https://forum.a1lab.tech) [![Courses & Tools](https://img.shields.io/badge/Main_Platform-a1lab.tech-111827?style=flat-square)](https://a1lab.tech) [![Indexed Guides](https://img.shields.io/badge/Indexed_Guides-835-0A66C2?style=flat-square)](https://forum.a1lab.tech)
 
-> **Auto-Synced Every 6 Hours** | Last Updated: `2026-11-30 04:49 UTC` | Full runnable code & discussions: [https://forum.a1lab.tech](https://forum.a1lab.tech)
+> **Auto-Synced Every 6 Hours** | Last Updated: `2026-11-30 14:09 UTC` | Full runnable code & discussions: [https://forum.a1lab.tech](https://forum.a1lab.tech)
 
 ---
 
 ## 📌 Complete Knowledge Base Archives
 
 - **AI & LLM (80 Guides):** [Part 1](docs/aillm.md) — [Live Forum](https://forum.a1lab.tech/c/aillm)
-- **JavaScript (357 Guides):** [Part 1](docs/javascript.md) — [Live Forum](https://forum.a1lab.tech/c/javascript)
-- **Python (284 Guides):** [Part 1](docs/python.md) — [Live Forum](https://forum.a1lab.tech/c/python)
-- **SQL (1 Guides):** [Part 1](docs/sql.md) — [Live Forum](https://forum.a1lab.tech/c/sql)
+- **DSA (1 Guides):** [Part 1](docs/dsa.md) — [Live Forum](https://forum.a1lab.tech/c/dsa)
+- **JavaScript (358 Guides):** [Part 1](docs/javascript.md) — [Live Forum](https://forum.a1lab.tech/c/javascript)
+- **Python (350 Guides):** [Part 1](docs/python.md) — [Live Forum](https://forum.a1lab.tech/c/python)
+- **SQL (46 Guides):** [Part 1](docs/sql.md) — [Live Forum](https://forum.a1lab.tech/c/sql)
 
 ---
 
 ## 🆕 Latest 25 Published Technical Guides
 
-- **[How do you fix ""TypeError: 'NoneType' object is not iterable"" in Python?](https://forum.a1lab.tech/post/731/fix-typeerror-nonetype-object-not-iterable-python)** — *Python* (`2026-11-29`)
-- **[How do you calculate the time difference between two Python datetime objects?](https://forum.a1lab.tech/post/730/calculate-time-difference-between-two-python-datetime-objects)** — *Python* (`2026-11-29`)
-- **[How do you fix ""SyntaxError: Missing parentheses in call to 'print'"" in Python 3?](https://forum.a1lab.tech/post/729/fix-syntaxerror-missing-parentheses-call-print-python-3)** — *Python* (`2026-11-29`)
-- **[How do you print all column names of a wide Pandas DataFrame?](https://forum.a1lab.tech/post/728/print-all-column-names-wide-pandas-dataframe)** — *Python* (`2026-11-29`)
-- **[How do you normalize numeric columns in a Pandas DataFrame?](https://forum.a1lab.tech/post/727/normalize-numeric-columns-pandas-dataframe)** — *Python* (`2026-11-29`)
-- **[How do you get or rename the index name of a Pandas DataFrame?](https://forum.a1lab.tech/post/726/get-rename-index-name-pandas-dataframe)** — *Python* (`2026-11-29`)
-- **[How do you fix ""ImportError: No module named setuptools"" in Python 3?](https://forum.a1lab.tech/post/725/fix-importerror-no-module-named-setuptools-python-3)** — *Python* (`2026-11-29`)
-- **[How do you fix ""ImportError: No module named Crypto.Cipher"" using PyCryptodome?](https://forum.a1lab.tech/post/724/fix-importerror-no-module-named-crypto-cipher-using-pycryptodome)** — *Python* (`2026-11-29`)
-- **[How do you get the size of a file in bytes using Python?](https://forum.a1lab.tech/post/723/get-size-file-bytes-using-python)** — *Python* (`2026-11-29`)
-- **[How do you merge or join two Pandas DataFrames on multiple columns?"](https://forum.a1lab.tech/post/722/merge-join-two-pandas-dataframes-multiple-columns)** — *Python* (`2026-11-29`)
-- **[How do you clear the Python interactive interpreter console screen?](https://forum.a1lab.tech/post/721/clear-python-interactive-interpreter-console-screen)** — *Python* (`2026-11-29`)
-- **[How do you manage pip across multiple installed Python versions on the same machine?"](https://forum.a1lab.tech/post/720/manage-pip-across-multiple-installed-python-versions-same-machine)** — *Python* (`2026-11-29`)
-- **[How do you safely uninstall legacy Python 2.7 on macOS?](https://forum.a1lab.tech/post/719/safely-uninstall-legacy-python-2-7-macos)** — *Python* (`2026-11-29`)
-- **[How do you reset the index of a Pandas DataFrame cleanly?](https://forum.a1lab.tech/post/718/reset-index-pandas-dataframe-cleanly)** — *Python* (`2026-11-29`)
-- **[How do you normalize a NumPy vector or array to a unit vector?](https://forum.a1lab.tech/post/717/normalize-numpy-vector-array-unit-vector)** — *Python* (`2026-11-29`)
-- **[How do you calculate the exact number of days between two dates in Python?](https://forum.a1lab.tech/post/716/calculate-exact-number-days-between-two-dates-python)** — *Python* (`2026-11-29`)
-- **[How do you delete all files and subfolders inside a directory without deleting the folder itself?](https://forum.a1lab.tech/post/715/delete-all-files-subfolders-inside-directory-without-deleting-folder-itself)** — *Python* (`2026-11-29`)
-- **[How do you fix "'conda' is not recognized as an internal or external command" on Windows?](https://forum.a1lab.tech/post/714/fix-conda-not-recognized-internal-external-command-windows)** — *Python* (`2026-11-29`)
-- **[How do you install a Python package from a specific Git branch using pip?](https://forum.a1lab.tech/post/713/install-python-package-specific-git-branch-using-pip)** — *Python* (`2026-11-29`)
-- **[How do you pass multiple arguments to a function using multiprocessing Pool.map in Python?](https://forum.a1lab.tech/post/712/pass-multiple-arguments-function-using-multiprocessing-pool-map-python)** — *Python* (`2026-11-29`)
-- **[What is Python's default recursion limit and how can you increase it safely?](https://forum.a1lab.tech/post/711/python-s-default-recursion-limit-increase-safely)** — *Python* (`2026-11-29`)
-- **[How do you completely uninstall Python and remove leftover paths on Windows?](https://forum.a1lab.tech/post/710/completely-uninstall-python-remove-leftover-paths-windows)** — *Python* (`2026-11-29`)
-- **[How do you convert a Pandas GroupBy MultiIndex Series back into a flat DataFrame?](https://forum.a1lab.tech/post/709/convert-pandas-groupby-multiindex-series-back-flat-dataframe)** — *Python* (`2026-11-29`)
-- **[How do you install a Python package into a custom target directory using pip?](https://forum.a1lab.tech/post/708/install-python-package-custom-target-directory-using-pip)** — *Python* (`2026-11-29`)
-- **[How do you copy selected columns from one Pandas DataFrame into a new DataFrame?](https://forum.a1lab.tech/post/707/copy-selected-columns-one-pandas-dataframe-new-dataframe)** — *Python* (`2026-11-29`)
+- **[How do you insert a properly formatted datetime literal into SQL Server?](https://forum.a1lab.tech/post/845/insert-properly-formatted-datetime-literal-sql-server)** — *SQL* (`2026-11-30`)
+- **[How do you sort SQL query results by multiple columns using ORDER BY?](https://forum.a1lab.tech/post/844/sort-sql-query-results-multiple-columns-using-order)** — *SQL* (`2026-11-30`)
+- **[How do you select the very last record in an SQL table?](https://forum.a1lab.tech/post/843/select-very-last-record-sql-table)** — *SQL* (`2026-11-30`)
+- **[What is the most efficient way to convert SQL rows into columns using PIVOT or CASE?](https://forum.a1lab.tech/post/842/most-efficient-way-convert-sql-rows-columns-using-pivot-case)** — *SQL* (`2026-11-30`)
+- **[How do you select all rows from one SQL table that do not exist in another table?](https://forum.a1lab.tech/post/841/select-all-rows-one-sql-table-not-exist-another-table)** — *SQL* (`2026-11-30`)
+- **[How do you insert a newline or line break into a SQL Server VARCHAR or NVARCHAR string?](https://forum.a1lab.tech/post/840/insert-newline-line-break-sql-server-varchar-nvarchar-string)** — *DSA* (`2026-11-30`)
+- **[How do you choose output values conditionally in an SQL SELECT statement using CASE or IF?](https://forum.a1lab.tech/post/839/choose-output-values-conditionally-sql-select-statement-using-case-if)** — *SQL* (`2026-11-30`)
+- **[How do you join three or more tables cleanly inside an SQL View?](https://forum.a1lab.tech/post/838/join-three-more-tables-cleanly-inside-sql-view)** — *SQL* (`2026-11-30`)
+- **[What is the performance and behavior difference between UNION and UNION ALL in SQL?](https://forum.a1lab.tech/post/837/performance-behavior-difference-between-union-union-all-sql)** — *SQL* (`2026-11-30`)
+- **[How do you rename an existing column in a SQL Server table using sp_rename?](https://forum.a1lab.tech/post/836/rename-existing-column-sql-server-table-using-sp-rename)** — *SQL* (`2026-11-30`)
+- **[How do you write multiple conditions in an SQL CASE WHEN statement?](https://forum.a1lab.tech/post/835/write-multiple-conditions-sql-case-statement)** — *SQL* (`2026-11-30`)
+- **[How do you view all active user connections and sessions in SQL Server?](https://forum.a1lab.tech/post/834/view-all-active-user-connections-sessions-sql-server)** — *SQL* (`2026-11-30`)
+- **[How do you format and convert a DateTime value to VarChar in SQL Server?](https://forum.a1lab.tech/post/833/format-convert-datetime-value-varchar-sql-server)** — *SQL* (`2026-11-30`)
+- **[How do you convert an INT column or value to VARCHAR in SQL?](https://forum.a1lab.tech/post/832/convert-int-column-value-varchar-sql)** — *SQL* (`2026-11-30`)
+- **[How do you temporarily toggle IDENTITY_INSERT ON and OFF in SQL Server?](https://forum.a1lab.tech/post/831/temporarily-toggle-identity-insert-off-sql-server)** — *SQL* (`2026-11-30`)
+- **[How do you extract only the Month and Year from an SQL DATE or DATETIME column?](https://forum.a1lab.tech/post/830/extract-only-month-year-sql-date-datetime-column)** — *SQL* (`2026-11-30`)
+- **[How do you list all table names inside a specific database using an SQL query?](https://forum.a1lab.tech/post/829/list-all-table-names-inside-specific-database-using-sql-query)** — *SQL* (`2026-11-30`)
+- **[How do you fix SQL Server "Conversion failed when converting date and/or time from character string?](https://forum.a1lab.tech/post/828/fix-sql-server-conversion-failed-converting-date-time-character-string)** — *SQL* (`2026-11-30`)
+- **[How do you select the row with MAX(column) partitioned by another column in MySQL](https://forum.a1lab.tech/post/827/select-row-max-column-partitioned-another-column-mysql)** — *SQL* (`2026-11-30`)
+- **[How do you query MongoDB using wildcard matching equivalent to SQL LIKE?](https://forum.a1lab.tech/post/826/query-mongodb-using-wildcard-matching-equivalent-sql-like)** — *SQL* (`2026-11-30`)
+- **[How do you select only the first row within each GROUP BY group in SQL?](https://forum.a1lab.tech/post/825/select-only-first-row-within-each-group-group-sql)** — *SQL* (`2026-11-30`)
+- **[What is the cleanest way to create new HTML elements in jQuery?](https://forum.a1lab.tech/post/823/cleanest-way-create-new-html-elements-jquery)** — *JavaScript* (`2026-11-30`)
+- **[How do you reseed and reset an IDENTITY column after deleting rows in SQL Server?](https://forum.a1lab.tech/post/822/reseed-reset-identity-column-after-deleting-rows-sql-server)** — *SQL* (`2026-11-30`)
+- **[How do you select COUNT(*) combined with DISTINCT values in SQL?](https://forum.a1lab.tech/post/821/select-count-combined-distinct-values-sql)** — *SQL* (`2026-11-30`)
+- **[How do you properly escape single quotes inside string literals in SQL Server?](https://forum.a1lab.tech/post/820/properly-escape-single-quotes-inside-string-literals-sql-server)** — *SQL* (`2026-11-30`)
 
 ---
 
@@ -92,10 +93,19 @@ View all **80 guides** in **[docs/aillm.md](docs/aillm.md)** or live on **[AI & 
 - **[How do you use Google Vertex AI Context Caching for querying 500k-token codebases repeatedly?](https://forum.a1lab.tech/post/583/use-google-vertex-ai-context-caching-querying-500k-token-codebases-repeatedly)** *(2026-11-29)*
   > For repeatedly querying a ~500k-token codebase against Gemini on Google Vertex AI, explicit context caching precomputes and stores the key-value (KV) state of your static codebase prefix so repeated queries...
 
+## 📂 DSA
+
+View all **1 guides** in **[docs/dsa.md](docs/dsa.md)** or live on **[DSA Forum](https://forum.a1lab.tech/c/dsa)**:
+
+- **[How do you insert a newline or line break into a SQL Server VARCHAR or NVARCHAR string?](https://forum.a1lab.tech/post/840/insert-newline-line-break-sql-server-varchar-nvarchar-string)** *(2026-11-30)*
+  > To insert a newline or line break into a VARCHAR or NVARCHAR string in SQL Server (T-SQL), use CHAR(10) (line feed, \n), CHAR(13) (carriage return, \r), or CHAR(13) + CHAR(10) (CRLF, standard Windows/SQL...
+
 ## 📂 JavaScript
 
-View all **357 guides** in **[docs/javascript.md](docs/javascript.md)** or live on **[JavaScript Forum](https://forum.a1lab.tech/c/javascript)**:
+View all **358 guides** in **[docs/javascript.md](docs/javascript.md)** or live on **[JavaScript Forum](https://forum.a1lab.tech/c/javascript)**:
 
+- **[What is the cleanest way to create new HTML elements in jQuery?](https://forum.a1lab.tech/post/823/cleanest-way-create-new-html-elements-jquery)** *(2026-11-30)*
+  > The cleanest way to create new HTML elements in jQuery is passing an HTML tag string paired with a plain attributes/properties object to $("<tag>", { ...
 - **[How do you pass extra parameters to an HTML select onchange handler?](https://forum.a1lab.tech/post/692/pass-extra-parameters-html-select-onchange-handler)** *(2026-11-29)*
   > To pass extra parameters to an HTML <select> onchange handler, avoid inline string onchange="fn(this.value, extra)" handlers when possible and instead bind a JavaScript event listener...
 - **[How do you download a file asynchronously using AJAX and Blob in JavaScript?](https://forum.a1lab.tech/post/691/download-file-asynchronously-using-ajax-blob-javascript)** *(2026-11-29)*
@@ -134,57 +144,93 @@ View all **357 guides** in **[docs/javascript.md](docs/javascript.md)** or live 
   > To read and parse a CSV file in JavaScript in the browser or Node.js, read the file text safely (File.prototype.text() / FileReader from an <input type="file"> in the browser, or fs.promises.readFile(path...
 - **[What is the fastest way to count the number of keys in a JavaScript object?](https://forum.a1lab.tech/post/674/fastest-way-count-number-keys-javascript-object)** *(2026-11-29)*
   > To count the number of keys in a JavaScript object, validate that the input is a non-null plain/record object (typeof target === "object" && target !== null && !Array.isArray(target)), use...
-- **[How do you disable right-click context menus on a webpage using JavaScript?](https://forum.a1lab.tech/post/673/disable-right-click-context-menus-webpage-using-javascript)** *(2026-11-29)*
-  > To disable right-click context menus on a webpage using JavaScript, attach a listener for the "contextmenu" event on a target EventTarget (such as document, window, or a specific HTMLElement), validate the...
 
 ## 📂 Python
 
-View all **284 guides** in **[docs/python.md](docs/python.md)** or live on **[Python Forum](https://forum.a1lab.tech/c/python)**:
+View all **350 guides** in **[docs/python.md](docs/python.md)** or live on **[Python Forum](https://forum.a1lab.tech/c/python)**:
 
-- **[How do you fix ""TypeError: 'NoneType' object is not iterable"" in Python?](https://forum.a1lab.tech/post/731/fix-typeerror-nonetype-object-not-iterable-python)** *(2026-11-29)*
-  > Inspect the variable or function call on the failing line that unexpectedly evaluated to None—most commonly from assigning the result of an in-place mutating method (list.sort(), list.append(), dict.update())...
-- **[How do you calculate the time difference between two Python datetime objects?](https://forum.a1lab.tech/post/730/calculate-time-difference-between-two-python-datetime-objects)** *(2026-11-29)*
-  > Subtract one datetime object from another—delta = end_dt - start_dt—to obtain a datetime.timedelta object, then call delta.total_seconds() for the exact elapsed duration in seconds (or divide by 60, 3600, or...
-- **[How do you fix ""SyntaxError: Missing parentheses in call to 'print'"" in Python 3?](https://forum.a1lab.tech/post/729/fix-syntaxerror-missing-parentheses-call-print-python-3)** *(2026-11-29)*
-  > Wrap the arguments of every print statement in parentheses—changing Python 2's print "Hello" syntax to Python 3's function call print("Hello")—because print became a built-in function in Python 3.0+, or...
-- **[How do you print all column names of a wide Pandas DataFrame?](https://forum.a1lab.tech/post/728/print-all-column-names-wide-pandas-dataframe)** *(2026-11-29)*
-  > Convert df.columns to a standard Python list via list(df.columns) (or df.columns.tolist()) to print every column name without ...
-- **[How do you normalize numeric columns in a Pandas DataFrame?](https://forum.a1lab.tech/post/727/normalize-numeric-columns-pandas-dataframe)** *(2026-11-29)*
-  > Select the numeric columns via num_cols = df.select_dtypes(include="number").columns and apply vectorized arithmetic directly—using (df[num_cols] - df[num_cols].min()) / (df[num_cols].max() -...
-- **[How do you get or rename the index name of a Pandas DataFrame?](https://forum.a1lab.tech/post/726/get-rename-index-name-pandas-dataframe)** *(2026-11-29)*
-  > Inspect df.index.name (or df.index.names for a MultiIndex) to read the current index label, and call df = df.rename_axis("new_name") (or assign df.index.name = "new_name" directly) to rename it—preferring...
-- **[How do you fix ""ImportError: No module named setuptools"" in Python 3?](https://forum.a1lab.tech/post/725/fix-importerror-no-module-named-setuptools-python-3)** *(2026-11-29)*
-  > Install or upgrade setuptools inside the exact Python interpreter or virtual environment running your command via python -m pip install --upgrade setuptools (or recreate your virtual environment if pip itself...
-- **[How do you fix ""ImportError: No module named Crypto.Cipher"" using PyCryptodome?](https://forum.a1lab.tech/post/724/fix-importerror-no-module-named-crypto-cipher-using-pycryptodome)** *(2026-11-29)*
-  > Uninstall the unmaintained pycrypto and any conflicting crypto packages (python -m pip uninstall -y pycrypto crypto pycryptodome) and install pycryptodome (python -m pip install pycryptodome)—because...
-- **[How do you get the size of a file in bytes using Python?](https://forum.a1lab.tech/post/723/get-size-file-bytes-using-python)** *(2026-11-29)*
-  > Call Path("file.bin").stat().st_size from the built-in pathlib module (or os.path.getsize("file.bin")) to retrieve the exact file size in bytes as an int in $O(1)$ time via a single OS stat() syscall—without...
-- **[How do you merge or join two Pandas DataFrames on multiple columns?"](https://forum.a1lab.tech/post/722/merge-join-two-pandas-dataframes-multiple-columns)** *(2026-11-29)*
-  > Call pd.merge(left_df, right_df, on=["col_a", "col_b"], how="inner") (or pass left_on=[...] and right_on=[...] when the key columns have different names in each DataFrame) to combine two DataFrames using a...
-- **[How do you clear the Python interactive interpreter console screen?](https://forum.a1lab.tech/post/721/clear-python-interactive-interpreter-console-screen)** *(2026-11-29)*
-  > Press Ctrl + L in most modern terminals and Python 3.13+'s interactive shell (PyREPL) to clear the viewport without invoking a subprocess, or run os.system("cls" if os.name == "nt" else "clear") (wrapped in a...
-- **[How do you manage pip across multiple installed Python versions on the same machine?"](https://forum.a1lab.tech/post/720/manage-pip-across-multiple-installed-python-versions-same-machine)** *(2026-11-29)*
-  > Always invoke pip as a module bound to the specific Python interpreter you intend to target—for example, python3.12 -m pip install <pkg> on Linux/macOS or py -3.12 -m pip install <pkg> on Windows—and isolate...
-- **[How do you safely uninstall legacy Python 2.7 on macOS?](https://forum.a1lab.tech/post/719/safely-uninstall-legacy-python-2-7-macos)** *(2026-11-29)*
-  > Remove the third-party Python 2.7 framework directory (/Library/Frameworks/Python.framework/Versions/2.7), its /Applications/Python 2.7 folder, and any broken symbolic links inside /usr/local/bin pointing to...
-- **[How do you reset the index of a Pandas DataFrame cleanly?](https://forum.a1lab.tech/post/718/reset-index-pandas-dataframe-cleanly)** *(2026-11-29)*
-  > Call df = df.reset_index(drop=True) after filtering, sorting, dropping rows, or concatenating DataFrames to discard the old fragmented index and replace it with a clean, sequential 0, 1, 2, ...
-- **[How do you normalize a NumPy vector or array to a unit vector?](https://forum.a1lab.tech/post/717/normalize-numpy-vector-array-unit-vector)** *(2026-11-29)*
-  > Divide the array by its Euclidean ($L_2$) norm computed via np.linalg.norm(v)—for example, unit_v = v / np.linalg.norm(v) for a 1D vector or unit_rows = X / np.linalg.norm(X, axis=1, keepdims=True) for...
-- **[How do you calculate the exact number of days between two dates in Python?](https://forum.a1lab.tech/post/716/calculate-exact-number-days-between-two-dates-python)** *(2026-11-29)*
-  > Subtract one datetime.date (or datetime.datetime) object from another—(end_date - start_date).days—to get a datetime.timedelta object and access its .days integer attribute (or parse ISO strings with...
-- **[How do you delete all files and subfolders inside a directory without deleting the folder itself?](https://forum.a1lab.tech/post/715/delete-all-files-subfolders-inside-directory-without-deleting-folder-itself)** *(2026-11-29)*
-  > Iterate over pathlib.Path(target_dir).iterdir() and call shutil.rmtree(item) on subdirectories while calling item.unlink() on files and symlinks—which cleanly empties the folder in-place while preserving the...
-- **[How do you fix "'conda' is not recognized as an internal or external command" on Windows?](https://forum.a1lab.tech/post/714/fix-conda-not-recognized-internal-external-command-windows)** *(2026-11-29)*
-  > Initialize Conda for your Windows shell by launching Anaconda Prompt from the Start Menu and running conda init (e.g., conda init powershell or conda init cmd.exe), or add your Anaconda/Miniconda installation...
-- **[How do you install a Python package from a specific Git branch using pip?](https://forum.a1lab.tech/post/713/install-python-package-specific-git-branch-using-pip)** *(2026-11-29)*
-  > Pass the VCS URL prefixed with git+ and suffixed with @<branch_name> to python -m pip install—for example, python -m pip install "git+https://github.com/org/repo.git@feature-branch" (or append...
-- **[How do you pass multiple arguments to a function using multiprocessing Pool.map in Python?](https://forum.a1lab.tech/post/712/pass-multiple-arguments-function-using-multiprocessing-pool-map-python)** *(2026-11-29)*
-  > Use pool.starmap(func, iterable_of_tuples) (built into Python 3.3+) to unpack each tuple of positional arguments as func(*args) across worker processes, functools.partial(func, fixed_arg=val) with pool.map()...
+- **[How do you use apply() on a single column in a Pandas DataFrame?](https://forum.a1lab.tech/post/810/use-apply-single-column-pandas-dataframe)** *(2026-11-30)*
+  > Call df["col"].apply(func) directly on the target Series (do not pass axis=1, since a single column is 1-dimensional) to invoke a custom Python function element-by-element across every value in that column...
+- **[How do you rename a file or folder in Python?](https://forum.a1lab.tech/post/809/rename-file-folder-python)** *(2026-11-30)*
+  > Use Path("old_name").rename("new_name") from Python's built-in pathlib module (or os.rename("old_name", "new_name"))—preferring Path.replace("new_name") (or os.replace()) when you need cross-platform atomic...
+- **[How do you fix virtualenv activation errors on Windows and Linux?](https://forum.a1lab.tech/post/808/fix-virtualenv-activation-errors-windows-linux)** *(2026-11-30)*
+  > Resolve virtual environment activation errors on Windows PowerShell (running scripts is disabled on this system / UnauthorizedAccess) by permitting local scripts for your user via Set-ExecutionPolicy...
+- **[How do you generate a range of dates between two dates in Python?](https://forum.a1lab.tech/post/807/generate-range-dates-between-two-dates-python)** *(2026-11-30)*
+  > Generate a range of dates between start_date and end_date in pure Python using a generator or list comprehension with datetime.date and datetime.timedelta(days=1)—specifically [start + timedelta(days=i) for i...
+- **[How do you improve subplot spacing and prevent overlapping labels in Matplotlib?](https://forum.a1lab.tech/post/806/improve-subplot-spacing-prevent-overlapping-labels-matplotlib)** *(2026-11-30)*
+  > Enable Matplotlib's modern layout engine by passing layout="constrained" to plt.subplots(..., layout="constrained") (or fig = plt.figure(layout="constrained")), which automatically calculates and reserves...
+- **[How do you reload an updated Python module at runtime without restarting?](https://forum.a1lab.tech/post/805/reload-updated-python-module-runtime-without-restarting)** *(2026-11-30)*
+  > Call importlib.reload(module) from Python's built-in importlib module—passing the already-imported module object (not a string name)—to re-execute the module's top-level source file in place and update its...
+- **[Why should you use the with open() context manager when working with files in Python?](https://forum.a1lab.tech/post/804/should-use-open-context-manager-working-files-python)** *(2026-11-30)*
+  > Use with open(...) as f: because Python's context manager protocol guarantees that f.close() is called deterministically the instant execution leaves the with block—even if an exception, early return, break...
+- **[How do you reformat datetime strings in a Pandas DataFrame column?](https://forum.a1lab.tech/post/803/reformat-datetime-strings-pandas-dataframe-column)** *(2026-11-30)*
+  > Parse the string column into a true datetime64 Series with pd.to_datetime(df["date_str"], format="...") and format it into your target string layout using the vectorized .dt.strftime("...") accessor—passing...
+- **[How do you execute a Python script from inside a Bash shell script?](https://forum.a1lab.tech/post/802/execute-python-script-inside-bash-shell-script)** *(2026-11-30)*
+  > Invoke the target interpreter directly inside your Bash script—preferring the project virtual environment's explicit binary ("$SCRIPT_DIR/.venv/bin/python" "$SCRIPT_DIR/process.py" "$@") or python3...
+- **[How do you convert a TensorFlow tensor into a NumPy array?](https://forum.a1lab.tech/post/801/convert-tensorflow-tensor-numpy-array)** *(2026-11-30)*
+  > Call .numpy() directly on the tf.Tensor (or np.asarray(tensor)) when running in TensorFlow 2.x's default eager execution mode—which copies GPU tensors back to host RAM automatically and shares zero-copy memory...
+- **[How do you save a NumPy array directly as an image file?](https://forum.a1lab.tech/post/800/save-numpy-array-directly-image-file)** *(2026-11-30)*
+  > Convert the NumPy array to uint8 pixel values (0–255) and save it directly via Image.fromarray(arr).save("output.png") using Pillow (recommended for standard RGB/grayscale image files with zero extra...
+- **[How does Python handle dynamic typing for function parameters?](https://forum.a1lab.tech/post/799/python-handle-dynamic-typing-function-parameters)** *(2026-11-30)*
+  > Python uses dynamic, strong typing with pass-by-object-reference (call-by-sharing): function parameters have no static type constraints at compile time, so any object can be passed into any parameter slot...
+- **[Why does IPython show "SyntaxError: unexpected EOF while parsing" on incomplete blocks?](https://forum.a1lab.tech/post/798/ipython-show-syntaxerror-unexpected-eof-while-parsing-incomplete-blocks)** *(2026-11-30)*
+  > IPython raises SyntaxError: unexpected EOF while parsing (or SyntaxError: incomplete input in Python 3.10+) when its input transformer (InputTransformerManager / codeop.compile_command) misclassifies an...
+- **[How do you unit test that a Python function raises an expected exception?](https://forum.a1lab.tech/post/797/unit-test-python-function-raises-expected-exception)** *(2026-11-30)*
+  > Wrap the function call inside with pytest.raises(ExpectedException, match=r"...") as exc_info: when using pytest (recommended) or with self.assertRaisesRegex(ExpectedException, r"...") as cm: (or...
+- **[How do you extract everything in a string after a specific substring in Python?](https://forum.a1lab.tech/post/796/extract-everything-string-after-specific-substring-python)** *(2026-11-30)*
+  > Call text.partition(sep)[2] to extract everything after the first occurrence of sep—which splits text into (before, sep, after) in a single C-level pass and safely returns "" if sep is missing without raising...
+- **[How do you fix "JSONDecodeError: Expecting property name enclosed in double quotes" in Python?](https://forum.a1lab.tech/post/795/fix-jsondecodeerror-expecting-property-name-enclosed-double-quotes-python)** *(2026-11-30)*
+  > Fix json.decoder.JSONDecodeError: Expecting property name enclosed in double quotes by ensuring your input uses strict RFC 8259 JSON syntax—specifically double quotes ("key") instead of single quotes ('key')...
+- **[How do you temporarily disable foreign key checks in MySQL from Python?](https://forum.a1lab.tech/post/794/temporarily-disable-foreign-key-checks-mysql-python)** *(2026-11-30)*
+  > Execute SET FOREIGN_KEY_CHECKS = 0; on the active database cursor before running your DDL/DML statements (such as TRUNCATE TABLE, bulk imports, or out-of-order schema drops) and always re-enable it via SET...
+- **[How do you check whether a string contains any characters from a specific set in Python?](https://forum.a1lab.tech/post/793/check-whether-string-contains-any-characters-specific-set-python)** *(2026-11-30)*
+  > Use any(ch in target_chars for ch in text) with a set (or frozenset) of target characters for short-circuiting $O(N)$ detection with zero imports, not target_chars.isdisjoint(text) for the fastest pure-Python...
+- **[Why is dict.get(key) safer than dict[key] in Python?](https://forum.a1lab.tech/post/792/dict-get-key-safer-than-dict-key-python)** *(2026-11-30)*
+  > Calling dict.get(key, default=None) is safer than dict[key] for optional or untrusted keys because dict.get(key) returns None (or your custom fallback value) when key is absent instead of crashing the program...
+- **[How do you retrieve a dictionary key name as a string in Python?](https://forum.a1lab.tech/post/791/retrieve-dictionary-key-name-string-python)** *(2026-11-30)*
+  > Iterate directly over the dictionary (for key in my_dict:) or unpack my_dict.keys() (e.g., next(iter(my_dict)) for the first key or list(my_dict.keys()) for all keys) to retrieve the exact dictionary key...
 
 ## 📂 SQL
 
-View all **1 guides** in **[docs/sql.md](docs/sql.md)** or live on **[SQL Forum](https://forum.a1lab.tech/c/sql)**:
+View all **46 guides** in **[docs/sql.md](docs/sql.md)** or live on **[SQL Forum](https://forum.a1lab.tech/c/sql)**:
 
-- **[How do you run an SQL UPDATE statement using values from a SELECT query?](https://forum.a1lab.tech/post/506/run-sql-update-statement-using-values-select-query)** *(2026-11-29)*
-  > To update rows in an SQL table using values from a SELECT query, use a JOIN, a correlated subquery, or a Common Table Expression (CTE) depending on your SQL dialect and how many columns or tables you are...
+- **[How do you insert a properly formatted datetime literal into SQL Server?](https://forum.a1lab.tech/post/845/insert-properly-formatted-datetime-literal-sql-server)** *(2026-11-30)*
+  > To insert a properly formatted date or datetime literal into SQL Server (T-SQL) without regional/date-format ambiguity (MDY vs.
+- **[How do you sort SQL query results by multiple columns using ORDER BY?](https://forum.a1lab.tech/post/844/sort-sql-query-results-multiple-columns-using-order)** *(2026-11-30)*
+  > o sort SQL query results by multiple columns in SQL Server (T-SQL), list the columns in priority order inside the ORDER BY clause, separated by commas, and specify ASC (ascending, default) or DESC (descending)...
+- **[How do you select the very last record in an SQL table?](https://forum.a1lab.tech/post/843/select-very-last-record-sql-table)** *(2026-11-30)*
+  > In SQL, tables do not have an inherent row order unless you define one with an ORDER BY clause—so selecting the "very last record" means ordering by a deterministic column (such as an IDENTITY primary key, a...
+- **[What is the most efficient way to convert SQL rows into columns using PIVOT or CASE?](https://forum.a1lab.tech/post/842/most-efficient-way-convert-sql-rows-columns-using-pivot-case)** *(2026-11-30)*
+  > In SQL Server (T-SQL) and across relational engines in general, conditional aggregation (SUM(CASE WHEN ... THEN ... ELSE 0 END) or MAX(CASE WHEN ... THEN ...
+- **[How do you select all rows from one SQL table that do not exist in another table?](https://forum.a1lab.tech/post/841/select-all-rows-one-sql-table-not-exist-another-table)** *(2026-11-30)*
+  > o select all rows from one SQL table that do not exist in another table, use LEFT JOIN ... WHERE right_table.key IS NULL or NOT EXISTS (SELECT 1 FROM right_table WHERE ...).
+- **[How do you choose output values conditionally in an SQL SELECT statement using CASE or IF?](https://forum.a1lab.tech/post/839/choose-output-values-conditionally-sql-select-statement-using-case-if)** *(2026-11-30)*
+  > Inside a SQL SELECT statement, use CASE (CASE WHEN ... THEN ... ELSE ... END)—not procedural IF ... ELSE statements—to choose output values conditionally per row. In SQL Server (T-SQL), procedural IF ...
+- **[How do you join three or more tables cleanly inside an SQL View?](https://forum.a1lab.tech/post/838/join-three-more-tables-cleanly-inside-sql-view)** *(2026-11-30)*
+  > To join three or more tables cleanly inside an SQL view, use explicit JOIN ... ON clauses (preferring LEFT JOIN over LEFT OUTER JOIN), qualify every column with a consistent table alias, project only the...
+- **[What is the performance and behavior difference between UNION and UNION ALL in SQL?](https://forum.a1lab.tech/post/837/performance-behavior-difference-between-union-union-all-sql)** *(2026-11-30)*
+  > UNION ALL concatenates result sets directly without deduplication or sorting, making it faster and lighter on memory and tempdb.
+- **[How do you rename an existing column in a SQL Server table using sp_rename?](https://forum.a1lab.tech/post/836/rename-existing-column-sql-server-table-using-sp-rename)** *(2026-11-30)*
+  > To rename an existing column in a SQL Server table using sp_rename, pass the schema-qualified table and current column name as @objname, the new column name as @newname, and 'COLUMN' as @objtype:
+- **[How do you write multiple conditions in an SQL CASE WHEN statement?](https://forum.a1lab.tech/post/835/write-multiple-conditions-sql-case-statement)** *(2026-11-30)*
+  > To write multiple conditions in an SQL CASE WHEN expression, combine predicates using boolean logical operators (AND, OR, NOT) inside individual WHEN branches, or chain multiple WHEN branches so evaluation...
+- **[How do you view all active user connections and sessions in SQL Server?](https://forum.a1lab.tech/post/834/view-all-active-user-connections-sessions-sql-server)** *(2026-11-30)*
+  > To view all active user connections and sessions in SQL Server (T-SQL), query sys.dm_exec_sessions joined with sys.dm_exec_connections and sys.dm_exec_requests, filtering for user sessions (is_user_process =...
+- **[How do you format and convert a DateTime value to VarChar in SQL Server?](https://forum.a1lab.tech/post/833/format-convert-datetime-value-varchar-sql-server)** *(2026-11-30)*
+  > To format and convert a DATETIME (or DATETIME2) value to VARCHAR in SQL Server (T-SQL), use CONVERT(VARCHAR(length), value, style_code) for fast, deterministic standard formats, or FORMAT(value, 'pattern') for...
+- **[How do you convert an INT column or value to VARCHAR in SQL?](https://forum.a1lab.tech/post/832/convert-int-column-value-varchar-sql)** *(2026-11-30)*
+  > To convert an INT column or literal value to VARCHAR in SQL Server (T-SQL), use CAST(expression AS VARCHAR(length)) (ANSI standard, portable across SQL engines) or CONVERT(VARCHAR(length), expression) (T-SQL...
+- **[How do you temporarily toggle IDENTITY_INSERT ON and OFF in SQL Server?](https://forum.a1lab.tech/post/831/temporarily-toggle-identity-insert-off-sql-server)** *(2026-11-30)*
+  > To insert explicit values into an IDENTITY column in SQL Server (T-SQL), set SET IDENTITY_INSERT schema.table_name ON;, explicitly list all target columns (including the identity column) in your INSERT...
+- **[How do you extract only the Month and Year from an SQL DATE or DATETIME column?](https://forum.a1lab.tech/post/830/extract-only-month-year-sql-date-datetime-column)** *(2026-11-30)*
+  > To extract only the month and year from a DATE, DATETIME, DATETIME2, or DATETIMEOFFSET column in SQL, use the functions provided by your SQL dialect—most commonly YEAR() + MONTH() or FORMAT() in SQL Server...
+- **[How do you list all table names inside a specific database using an SQL query?](https://forum.a1lab.tech/post/829/list-all-table-names-inside-specific-database-using-sql-query)** *(2026-11-30)*
+  > To list all table names inside a specific database in SQL, query the system catalog views or INFORMATION_SCHEMA.TABLES for that database—most commonly in SQL Server (T-SQL) using sys.tables (or...
+- **[How do you fix SQL Server "Conversion failed when converting date and/or time from character string?](https://forum.a1lab.tech/post/828/fix-sql-server-conversion-failed-converting-date-time-character-string)** *(2026-11-30)*
+  > To fix SQL Server's "Conversion failed when converting date and/or time from character string" error, find the string value or literal being implicitly or explicitly cast to DATE, DATETIME, DATETIME2...
+- **[How do you select the row with MAX(column) partitioned by another column in MySQL](https://forum.a1lab.tech/post/827/select-row-max-column-partitioned-another-column-mysql)** *(2026-11-30)*
+  > To select the full row containing the maximum value of a column within each partition (group) in MySQL, use a window function such as ROW_NUMBER(), RANK(), or DENSE_RANK() with OVER (PARTITION BY ...
+- **[How do you query MongoDB using wildcard matching equivalent to SQL LIKE?](https://forum.a1lab.tech/post/826/query-mongodb-using-wildcard-matching-equivalent-sql-like)** *(2026-11-30)*
+  > To query MongoDB with wildcard matching equivalent to SQL LIKE, use the $regex query operator (or a regular expression literal /.../ in mongosh and supported drivers) inside find() or an aggregation $match...
+- **[How do you select only the first row within each GROUP BY group in SQL?](https://forum.a1lab.tech/post/825/select-only-first-row-within-each-group-group-sql)** *(2026-11-30)*
+  > o select the first row within each group in SQL, pair a window function such as ROW_NUMBER() with a PARTITION BY clause instead of relying on GROUP BY alone.
