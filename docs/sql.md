@@ -1,9 +1,11 @@
 # 📂 SQL — A1Lab Developer Knowledge Base (Part 1/1)
 
-> Live Forum Category: **[SQL on A1Lab Forum](https://forum.a1lab.tech/c/sql)** | Guides in this part: **46** / **46** | Last Synced: `2026-11-30 14:12 UTC`
+> Live Forum Category: **[SQL on A1Lab Forum](https://forum.a1lab.tech/c/sql)** | Guides in this part: **47** / **47** | Last Synced: `2026-11-30 15:10 UTC`
 
 ---
 
+- **[How do you set a column cell value to NULL in SQL Server Management Studio (SSMS)?](https://forum.a1lab.tech/post/846/set-column-cell-value-null-sql-server-management-studio-ssms)** *(2026-11-30)*
+  > In SQL Server Management Studio (SSMS), you can set a column cell value to NULL either directly in the Edit Top 200 Rows grid by pressing Ctrl + 0 (or right-clicking the cell and choosing NULL), or by running...
 - **[How do you insert a properly formatted datetime literal into SQL Server?](https://forum.a1lab.tech/post/845/insert-properly-formatted-datetime-literal-sql-server)** *(2026-11-30)*
   > To insert a properly formatted date or datetime literal into SQL Server (T-SQL) without regional/date-format ambiguity (MDY vs.
 - **[How do you sort SQL query results by multiple columns using ORDER BY?](https://forum.a1lab.tech/post/844/sort-sql-query-results-multiple-columns-using-order)** *(2026-11-30)*

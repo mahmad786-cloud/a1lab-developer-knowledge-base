@@ -6,7 +6,15 @@
     <atom:link href="https://raw.githubusercontent.com/mahmad786-cloud/a1lab-developer-knowledge-base/main/feed.xml" rel="self" type="application/rss+xml" />
     <description>Curated programming solutions, debugging guides, and system design discussions from A1Lab Developer Forum.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 14:12:53 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:10:32 +0000</lastBuildDate>
+    <item>
+      <title>How do you set a column cell value to NULL in SQL Server Management Studio (SSMS)?</title>
+      <link>https://forum.a1lab.tech/post/846/set-column-cell-value-null-sql-server-management-studio-ssms</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/846/set-column-cell-value-null-sql-server-management-studio-ssms</guid>
+      <category>SQL</category>
+      <pubDate>Mon, 30 Nov 2026 14:16:01 +0000</pubDate>
+      <description><![CDATA[<p>In SQL Server Management Studio (SSMS), you can set a column cell value to NULL either directly in the Edit Top 200 Rows grid by pressing Ctrl + 0 (or right-clicking the cell and choosing NULL), or by running...</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/846/set-column-cell-value-null-sql-server-management-studio-ssms">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
     <item>
       <title>How do you insert a properly formatted datetime literal into SQL Server?</title>
       <link>https://forum.a1lab.tech/post/845/insert-properly-formatted-datetime-literal-sql-server</link>
@@ -238,14 +246,6 @@
       <category>SQL</category>
       <pubDate>Mon, 30 Nov 2026 11:59:25 +0000</pubDate>
       <description><![CDATA[<p>To query SQL Server records with dates strictly greater than a specific date, use the &gt; operator with an unambiguous ISO date literal (YYYY-MM-DD or YYYY-MM-DDTHH:MM:SS) in the WHERE clause.</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/816/query-sql-server-records-dates-greater-than-specific-date">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>Is there any difference between LEFT JOIN and LEFT OUTER JOIN in SQL?</title>
-      <link>https://forum.a1lab.tech/post/815/there-any-difference-between-left-join-left-outer-join-sql</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/815/there-any-difference-between-left-join-left-outer-join-sql</guid>
-      <category>SQL</category>
-      <pubDate>Mon, 30 Nov 2026 11:57:09 +0000</pubDate>
-      <description><![CDATA[<p>No—LEFT JOIN and LEFT OUTER JOIN are 100% identical in behavior, syntax meaning, and query execution across SQL dialects (including SQL Server/T-SQL, PostgreSQL, MySQL, Oracle, and SQLite).</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/815/there-any-difference-between-left-join-left-outer-join-sql">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
   </channel>
 </rss>

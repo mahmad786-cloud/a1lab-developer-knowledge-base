@@ -2,9 +2,9 @@
 
 An automatically synchronized technical index of actionable programming solutions, code examples, and developer discussions published on **[A1Lab Developer Forum](https://forum.a1lab.tech)** (part of the **[A1Lab Ecosystem](https://a1lab.tech)**).
 
-[![Explore Forum](https://img.shields.io/badge/A1Lab_Forum-forum.a1lab.tech-04AA6D?style=flat-square)](https://forum.a1lab.tech) [![Courses & Tools](https://img.shields.io/badge/Main_Platform-a1lab.tech-111827?style=flat-square)](https://a1lab.tech) [![Indexed Guides](https://img.shields.io/badge/Indexed_Guides-835-0A66C2?style=flat-square)](https://forum.a1lab.tech)
+[![Explore Forum](https://img.shields.io/badge/A1Lab_Forum-forum.a1lab.tech-04AA6D?style=flat-square)](https://forum.a1lab.tech) [![Courses & Tools](https://img.shields.io/badge/Main_Platform-a1lab.tech-111827?style=flat-square)](https://a1lab.tech) [![Indexed Guides](https://img.shields.io/badge/Indexed_Guides-836-0A66C2?style=flat-square)](https://forum.a1lab.tech)
 
-> **Auto-Synced Every 6 Hours** | Last Updated: `2026-11-30 14:12 UTC` | Full runnable code & discussions: [https://forum.a1lab.tech](https://forum.a1lab.tech)
+> **Auto-Synced Every 6 Hours** | Last Updated: `2026-11-30 15:10 UTC` | Full runnable code & discussions: [https://forum.a1lab.tech](https://forum.a1lab.tech)
 
 ---
 
@@ -14,12 +14,13 @@ An automatically synchronized technical index of actionable programming solution
 - **DSA (1 Guides):** [Part 1](docs/dsa.md) — [Live Forum](https://forum.a1lab.tech/c/dsa)
 - **JavaScript (358 Guides):** [Part 1](docs/javascript.md) — [Live Forum](https://forum.a1lab.tech/c/javascript)
 - **Python (350 Guides):** [Part 1](docs/python.md) — [Live Forum](https://forum.a1lab.tech/c/python)
-- **SQL (46 Guides):** [Part 1](docs/sql.md) — [Live Forum](https://forum.a1lab.tech/c/sql)
+- **SQL (47 Guides):** [Part 1](docs/sql.md) — [Live Forum](https://forum.a1lab.tech/c/sql)
 
 ---
 
 ## 🆕 Latest 25 Published Technical Guides
 
+- **[How do you set a column cell value to NULL in SQL Server Management Studio (SSMS)?](https://forum.a1lab.tech/post/846/set-column-cell-value-null-sql-server-management-studio-ssms)** — *SQL* (`2026-11-30`)
 - **[How do you insert a properly formatted datetime literal into SQL Server?](https://forum.a1lab.tech/post/845/insert-properly-formatted-datetime-literal-sql-server)** — *SQL* (`2026-11-30`)
 - **[How do you sort SQL query results by multiple columns using ORDER BY?](https://forum.a1lab.tech/post/844/sort-sql-query-results-multiple-columns-using-order)** — *SQL* (`2026-11-30`)
 - **[How do you select the very last record in an SQL table?](https://forum.a1lab.tech/post/843/select-very-last-record-sql-table)** — *SQL* (`2026-11-30`)
@@ -44,7 +45,6 @@ An automatically synchronized technical index of actionable programming solution
 - **[What is the cleanest way to create new HTML elements in jQuery?](https://forum.a1lab.tech/post/823/cleanest-way-create-new-html-elements-jquery)** — *JavaScript* (`2026-11-30`)
 - **[How do you reseed and reset an IDENTITY column after deleting rows in SQL Server?](https://forum.a1lab.tech/post/822/reseed-reset-identity-column-after-deleting-rows-sql-server)** — *SQL* (`2026-11-30`)
 - **[How do you select COUNT(*) combined with DISTINCT values in SQL?](https://forum.a1lab.tech/post/821/select-count-combined-distinct-values-sql)** — *SQL* (`2026-11-30`)
-- **[How do you properly escape single quotes inside string literals in SQL Server?](https://forum.a1lab.tech/post/820/properly-escape-single-quotes-inside-string-literals-sql-server)** — *SQL* (`2026-11-30`)
 
 ---
 
@@ -192,8 +192,10 @@ View all **350 guides** in **[docs/python.md](docs/python.md)** or live on **[Py
 
 ## 📂 SQL
 
-View all **46 guides** in **[docs/sql.md](docs/sql.md)** or live on **[SQL Forum](https://forum.a1lab.tech/c/sql)**:
+View all **47 guides** in **[docs/sql.md](docs/sql.md)** or live on **[SQL Forum](https://forum.a1lab.tech/c/sql)**:
 
+- **[How do you set a column cell value to NULL in SQL Server Management Studio (SSMS)?](https://forum.a1lab.tech/post/846/set-column-cell-value-null-sql-server-management-studio-ssms)** *(2026-11-30)*
+  > In SQL Server Management Studio (SSMS), you can set a column cell value to NULL either directly in the Edit Top 200 Rows grid by pressing Ctrl + 0 (or right-clicking the cell and choosing NULL), or by running...
 - **[How do you insert a properly formatted datetime literal into SQL Server?](https://forum.a1lab.tech/post/845/insert-properly-formatted-datetime-literal-sql-server)** *(2026-11-30)*
   > To insert a properly formatted date or datetime literal into SQL Server (T-SQL) without regional/date-format ambiguity (MDY vs.
 - **[How do you sort SQL query results by multiple columns using ORDER BY?](https://forum.a1lab.tech/post/844/sort-sql-query-results-multiple-columns-using-order)** *(2026-11-30)*
@@ -232,5 +234,3 @@ View all **46 guides** in **[docs/sql.md](docs/sql.md)** or live on **[SQL Forum
   > To select the full row containing the maximum value of a column within each partition (group) in MySQL, use a window function such as ROW_NUMBER(), RANK(), or DENSE_RANK() with OVER (PARTITION BY ...
 - **[How do you query MongoDB using wildcard matching equivalent to SQL LIKE?](https://forum.a1lab.tech/post/826/query-mongodb-using-wildcard-matching-equivalent-sql-like)** *(2026-11-30)*
   > To query MongoDB with wildcard matching equivalent to SQL LIKE, use the $regex query operator (or a regular expression literal /.../ in mongosh and supported drivers) inside find() or an aggregation $match...
-- **[How do you select only the first row within each GROUP BY group in SQL?](https://forum.a1lab.tech/post/825/select-only-first-row-within-each-group-group-sql)** *(2026-11-30)*
-  > o select the first row within each group in SQL, pair a window function such as ROW_NUMBER() with a PARTITION BY clause instead of relying on GROUP BY alone.
