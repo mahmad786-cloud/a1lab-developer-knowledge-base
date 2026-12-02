@@ -2,16 +2,16 @@
 
 An automatically synchronized technical index of actionable programming solutions, code examples, and developer discussions published on **[A1Lab Developer Forum](https://forum.a1lab.tech)** (part of the **[A1Lab Ecosystem](https://a1lab.tech)**).
 
-[![Explore Forum](https://img.shields.io/badge/A1Lab_Forum-forum.a1lab.tech-04AA6D?style=flat-square)](https://forum.a1lab.tech) [![Courses & Tools](https://img.shields.io/badge/Main_Platform-a1lab.tech-111827?style=flat-square)](https://a1lab.tech) [![Indexed Guides](https://img.shields.io/badge/Indexed_Guides-836-0A66C2?style=flat-square)](https://forum.a1lab.tech)
+[![Explore Forum](https://img.shields.io/badge/A1Lab_Forum-forum.a1lab.tech-04AA6D?style=flat-square)](https://forum.a1lab.tech) [![Courses & Tools](https://img.shields.io/badge/Main_Platform-a1lab.tech-111827?style=flat-square)](https://a1lab.tech) [![Indexed Guides](https://img.shields.io/badge/Indexed_Guides-866-0A66C2?style=flat-square)](https://forum.a1lab.tech)
 
-> **Auto-Synced Every 6 Hours** | Last Updated: `2026-12-01 08:00 UTC` | Full runnable code & discussions: [https://forum.a1lab.tech](https://forum.a1lab.tech)
+> **Auto-Synced Every 6 Hours** | Last Updated: `2026-12-02 09:38 UTC` | Full runnable code & discussions: [https://forum.a1lab.tech](https://forum.a1lab.tech)
 
 ---
 
 ## 📌 Complete Knowledge Base Archives
 
-- **AI & LLM (80 Guides):** [Part 1](docs/aillm.md) — [Live Forum](https://forum.a1lab.tech/c/aillm)
-- **DSA (1 Guides):** [Part 1](docs/dsa.md) — [Live Forum](https://forum.a1lab.tech/c/dsa)
+- **AI & LLM (82 Guides):** [Part 1](docs/aillm.md) — [Live Forum](https://forum.a1lab.tech/c/aillm)
+- **DSA (29 Guides):** [Part 1](docs/dsa.md) — [Live Forum](https://forum.a1lab.tech/c/dsa)
 - **JavaScript (358 Guides):** [Part 1](docs/javascript.md) — [Live Forum](https://forum.a1lab.tech/c/javascript)
 - **Python (350 Guides):** [Part 1](docs/python.md) — [Live Forum](https://forum.a1lab.tech/c/python)
 - **SQL (47 Guides):** [Part 1](docs/sql.md) — [Live Forum](https://forum.a1lab.tech/c/sql)
@@ -20,38 +20,42 @@ An automatically synchronized technical index of actionable programming solution
 
 ## 🆕 Latest 25 Published Technical Guides
 
-- **[How do you set a column cell value to NULL in SQL Server Management Studio (SSMS)?](https://forum.a1lab.tech/post/846/set-column-cell-value-null-sql-server-management-studio-ssms)** — *SQL* (`2026-11-30`)
-- **[How do you insert a properly formatted datetime literal into SQL Server?](https://forum.a1lab.tech/post/845/insert-properly-formatted-datetime-literal-sql-server)** — *SQL* (`2026-11-30`)
-- **[How do you sort SQL query results by multiple columns using ORDER BY?](https://forum.a1lab.tech/post/844/sort-sql-query-results-multiple-columns-using-order)** — *SQL* (`2026-11-30`)
-- **[How do you select the very last record in an SQL table?](https://forum.a1lab.tech/post/843/select-very-last-record-sql-table)** — *SQL* (`2026-11-30`)
-- **[What is the most efficient way to convert SQL rows into columns using PIVOT or CASE?](https://forum.a1lab.tech/post/842/most-efficient-way-convert-sql-rows-columns-using-pivot-case)** — *SQL* (`2026-11-30`)
-- **[How do you select all rows from one SQL table that do not exist in another table?](https://forum.a1lab.tech/post/841/select-all-rows-one-sql-table-not-exist-another-table)** — *SQL* (`2026-11-30`)
-- **[How do you insert a newline or line break into a SQL Server VARCHAR or NVARCHAR string?](https://forum.a1lab.tech/post/840/insert-newline-line-break-sql-server-varchar-nvarchar-string)** — *DSA* (`2026-11-30`)
-- **[How do you choose output values conditionally in an SQL SELECT statement using CASE or IF?](https://forum.a1lab.tech/post/839/choose-output-values-conditionally-sql-select-statement-using-case-if)** — *SQL* (`2026-11-30`)
-- **[How do you join three or more tables cleanly inside an SQL View?](https://forum.a1lab.tech/post/838/join-three-more-tables-cleanly-inside-sql-view)** — *SQL* (`2026-11-30`)
-- **[What is the performance and behavior difference between UNION and UNION ALL in SQL?](https://forum.a1lab.tech/post/837/performance-behavior-difference-between-union-union-all-sql)** — *SQL* (`2026-11-30`)
-- **[How do you rename an existing column in a SQL Server table using sp_rename?](https://forum.a1lab.tech/post/836/rename-existing-column-sql-server-table-using-sp-rename)** — *SQL* (`2026-11-30`)
-- **[How do you write multiple conditions in an SQL CASE WHEN statement?](https://forum.a1lab.tech/post/835/write-multiple-conditions-sql-case-statement)** — *SQL* (`2026-11-30`)
-- **[How do you view all active user connections and sessions in SQL Server?](https://forum.a1lab.tech/post/834/view-all-active-user-connections-sessions-sql-server)** — *SQL* (`2026-11-30`)
-- **[How do you format and convert a DateTime value to VarChar in SQL Server?](https://forum.a1lab.tech/post/833/format-convert-datetime-value-varchar-sql-server)** — *SQL* (`2026-11-30`)
-- **[How do you convert an INT column or value to VARCHAR in SQL?](https://forum.a1lab.tech/post/832/convert-int-column-value-varchar-sql)** — *SQL* (`2026-11-30`)
-- **[How do you temporarily toggle IDENTITY_INSERT ON and OFF in SQL Server?](https://forum.a1lab.tech/post/831/temporarily-toggle-identity-insert-off-sql-server)** — *SQL* (`2026-11-30`)
-- **[How do you extract only the Month and Year from an SQL DATE or DATETIME column?](https://forum.a1lab.tech/post/830/extract-only-month-year-sql-date-datetime-column)** — *SQL* (`2026-11-30`)
-- **[How do you list all table names inside a specific database using an SQL query?](https://forum.a1lab.tech/post/829/list-all-table-names-inside-specific-database-using-sql-query)** — *SQL* (`2026-11-30`)
-- **[How do you fix SQL Server "Conversion failed when converting date and/or time from character string?](https://forum.a1lab.tech/post/828/fix-sql-server-conversion-failed-converting-date-time-character-string)** — *SQL* (`2026-11-30`)
-- **[How do you select the row with MAX(column) partitioned by another column in MySQL](https://forum.a1lab.tech/post/827/select-row-max-column-partitioned-another-column-mysql)** — *SQL* (`2026-11-30`)
-- **[How do you query MongoDB using wildcard matching equivalent to SQL LIKE?](https://forum.a1lab.tech/post/826/query-mongodb-using-wildcard-matching-equivalent-sql-like)** — *SQL* (`2026-11-30`)
-- **[How do you select only the first row within each GROUP BY group in SQL?](https://forum.a1lab.tech/post/825/select-only-first-row-within-each-group-group-sql)** — *SQL* (`2026-11-30`)
-- **[What is the cleanest way to create new HTML elements in jQuery?](https://forum.a1lab.tech/post/823/cleanest-way-create-new-html-elements-jquery)** — *JavaScript* (`2026-11-30`)
-- **[How do you reseed and reset an IDENTITY column after deleting rows in SQL Server?](https://forum.a1lab.tech/post/822/reseed-reset-identity-column-after-deleting-rows-sql-server)** — *SQL* (`2026-11-30`)
-- **[How do you select COUNT(*) combined with DISTINCT values in SQL?](https://forum.a1lab.tech/post/821/select-count-combined-distinct-values-sql)** — *SQL* (`2026-11-30`)
+- **[How do you detect if a 9x9 Sudoku board is valid in a single pass using bitmasks instead of hash sets?](https://forum.a1lab.tech/post/877/detect-if-9x9-sudoku-board-valid-single-pass-using-bitmasks-instead-hash-sets)** — *DSA* (`2026-12-01`)
+- **[How do you find the longest well-performing interval where tiring days strictly exceed non-tiring days?](https://forum.a1lab.tech/post/876/find-longest-well-performing-interval-tiring-days-strictly-exceed-non-tiring-day)** — *DSA* (`2026-12-01`)
+- **[How do you rearrange positive and negative integers alternately while preserving relative order?](https://forum.a1lab.tech/post/875/rearrange-positive-negative-integers-alternately-while-preserving-relative-order)** — *DSA* (`2026-12-01`)
+- **[How do you find the equilibrium pivot index where left prefix sum equals right suffix sum in O(1) space?](https://forum.a1lab.tech/post/874/find-equilibrium-pivot-index-left-prefix-sum-equals-right-suffix-sum-o-1-space)** — *DSA* (`2026-12-01`)
+- **[How do you find the equilibrium pivot index where left prefix sum equals right suffix sum in O(1) space?](https://forum.a1lab.tech/post/873/find-equilibrium-pivot-index-left-prefix-sum-equals-right-suffix-sum-o-1-space)** — *DSA* (`2026-12-01`)
+- **[How do you count pairs with absolute difference K in O(n) time while handling duplicate values accurately?](https://forum.a1lab.tech/post/872/count-pairs-absolute-difference-k-o-n-time-while-handling-duplicate-values-accur)** — *DSA* (`2026-12-01`)
+- **[How do you find the maximum product subarray when negative numbers flip minimum products into maximums?](https://forum.a1lab.tech/post/871/find-maximum-product-subarray-negative-numbers-flip-minimum-products-maximums)** — *DSA* (`2026-12-01`)
+- **[How do you implement RandomizedSet with O(1) insert, delete, and getRandom using an array and index hash map?](https://forum.a1lab.tech/post/870/implement-randomizedset-o-1-insert-delete-getrandom-using-array-index-hash-map)** — *DSA* (`2026-12-01`)
+- **[How do you find the duplicate number in an array of n+1 integers in O(1) space without modifying the input array?](https://forum.a1lab.tech/post/869/find-duplicate-number-array-n-1-integers-o-1-space-without-modifying-input-array)** — *DSA* (`2026-12-01`)
+- **[How do you design a custom hash function for custom objects in C++ unordered_map and Java HashMap?](https://forum.a1lab.tech/post/868/design-custom-hash-function-custom-objects-c-unordered-map-java-hashmap)** — *DSA* (`2026-12-01`)
+- **[How do you traverse a matrix in spiral order without getting off-by-one boundary bugs on rectangular grids?](https://forum.a1lab.tech/post/867/traverse-matrix-spiral-order-without-getting-off-one-boundary-bugs-rectangular-g)** — *DSA* (`2026-12-01`)
+- **[How do you find the maximum circular subarray sum by comparing normal Kadane with total sum minus minimum subarray?](https://forum.a1lab.tech/post/866/find-maximum-circular-subarray-sum-comparing-normal-kadane-total-sum-minus-minim)** — *DSA* (`2026-12-01`)
+- **[How do you check if a subarray sum is a multiple of K using modulo remainder collisions in a hash map?](https://forum.a1lab.tech/post/865/check-if-subarray-sum-multiple-k-using-modulo-remainder-collisions-hash-map)** — *DSA* (`2026-12-01`)
+- **[How do you find a contiguous subarray with equal numbers of 0s and 1s by mapping 0 to -1?](https://forum.a1lab.tech/post/864/find-contiguous-subarray-equal-numbers-0s-1s-mapping-0-1)** — *DSA* (`2026-12-01`)
+- **[How do you merge two sorted arrays in-place from the back without overwriting unmerged elements?](https://forum.a1lab.tech/post/863/merge-two-sorted-arrays-place-back-without-overwriting-unmerged-elements)** — *DSA* (`2026-12-01`)
+- **[How does the Dutch National Flag three-way partitioning algorithm sort 0s, 1s, and 2s in a single pass?](https://forum.a1lab.tech/post/862/dutch-national-flag-three-way-partitioning-algorithm-sort-0s-1s-2s-single-pass)** — *DSA* (`2026-12-01`)
+- **[How do you find the next lexicographical permutation of an array in O(n) time and O(1) space?](https://forum.a1lab.tech/post/861/find-next-lexicographical-permutation-array-o-n-time-o-1-space)** — *DSA* (`2026-12-01`)
+- **[How do you mark zeroes in an m x n matrix in O(1) space using the first row and column as flag markers?](https://forum.a1lab.tech/post/860/mark-zeroes-m-x-n-matrix-o-1-space-using-first-row-column-flag-markers)** — *DSA* (`2026-12-01`)
+- **[How do you rotate an n x n matrix 90 degrees clockwise in-place using transpose and row reversal?](https://forum.a1lab.tech/post/859/rotate-n-x-n-matrix-90-degrees-clockwise-place-using-transpose-row-reversal)** — *DSA* (`2026-12-01`)
+- **[How do you use a difference array to apply thousands of range increment updates in O(1) per update?](https://forum.a1lab.tech/post/858/use-difference-array-apply-thousands-range-increment-updates-o-1-per-update)** — *DSA* (`2026-12-01`)
+- **[How do you implement a 2D prefix sum matrix to answer submatrix range sum queries in O(1) time?](https://forum.a1lab.tech/post/857/implement-2d-prefix-sum-matrix-answer-submatrix-range-sum-queries-o-1-time)** — *DSA* (`2026-12-01`)
+- **[Why does finding the longest consecutive sequence take O(n) time with a hash set despite nested while loops?](https://forum.a1lab.tech/post/856/finding-longest-consecutive-sequence-take-o-n-time-hash-set-despite-nested-while)** — *DSA* (`2026-12-01`)
+- **[How do you group anagrams in O(n * k) time using character frequency tuples instead of sorting each string?](https://forum.a1lab.tech/post/855/group-anagrams-o-n-k-time-using-character-frequency-tuples-instead-sorting-each)** — *DSA* (`2026-12-01`)
+- **[How do you compute product of array except self without division while avoiding integer overflow?](https://forum.a1lab.tech/post/854/compute-product-array-except-self-without-division-while-avoiding-integer-overfl)** — *DSA* (`2026-12-01`)
+- **[How do you find the first missing positive integer in an unsorted array in O(n) time using cyclic index placement?](https://forum.a1lab.tech/post/853/find-first-missing-positive-integer-unsorted-array-o-n-time-using-cyclic-index-p)** — *DSA* (`2026-12-01`)
 
 ---
 
 ## 📂 AI & LLM
 
-View all **80 guides** in **[docs/aillm.md](docs/aillm.md)** or live on **[AI & LLM Forum](https://forum.a1lab.tech/c/aillm)**:
+View all **82 guides** in **[docs/aillm.md](docs/aillm.md)** or live on **[AI & LLM Forum](https://forum.a1lab.tech/c/aillm)**:
 
+- **[Why do some LLMs degrade in accuracy when relevant facts are placed in the middle of a long prompt (Lost in the Middle)?](https://forum.a1lab.tech/post/848/some-llms-degrade-accuracy-relevant-facts-placed-middle-long-prompt-lost-middle)** *(2026-12-01)*
+  > LLMs often pay strong attention to the start and end of a prompt while missing facts placed in the middle, which creates a U-shaped accuracy curve called Lost in the Middle.
+- **[How do you use Mistral Function Calling and JSON mode via their official TypeScript client?](https://forum.a1lab.tech/post/847/use-mistral-function-calling-json-mode-via-their-official-typescript-client)** *(2026-12-01)*
+  > With the official @mistralai/mistralai TypeScript client, you use Function Calling to let the AI run your local functions and JSON Mode to force the AI to reply only in valid JSON format.
 - **[How do you validate that an LLM summary contains zero unsupported claims against the provided source text?](https://forum.a1lab.tech/post/631/validate-llm-summary-contains-zero-unsupported-claims-against-provided-source-te)** *(2026-11-29)*
   > An LLM summary can add facts, numbers, or names that do not appear in the source text.
 - **[How do you implement a semantic cache in Redis that returns cached LLM answers for paraphrased user queries?](https://forum.a1lab.tech/post/630/implement-semantic-cache-redis-returns-cached-llm-answers-paraphrased-user-queri)** *(2026-11-29)*
@@ -88,17 +92,51 @@ View all **80 guides** in **[docs/aillm.md](docs/aillm.md)** or live on **[AI & 
   > In Python async workloads against OpenAI, configuring HTTP/2 connection pooling in httpx (AsyncClient / httpx.Limits) lets multiple concurrent requests multiplex over established TCP/TLS connections rather...
 - **[What is the most reliable way to ask an LLM to return diffs or unified patches for large source code files?](https://forum.a1lab.tech/post/587/most-reliable-way-ask-llm-return-diffs-unified-patches-large-source-code-files)** *(2026-11-29)*
   > Asking an LLM to generate raw standard unified diffs (@@ -start,count +start,count @@) for large source files frequently breaks git apply or patch because LLMs struggle with exact line counting, hunk length...
-- **[How do you detect and strip chain-of-thought reasoning tags from streamed responses before showing them to end users?](https://forum.a1lab.tech/post/585/detect-strip-chain-thought-reasoning-tags-streamed-responses-before-showing-them)** *(2026-11-29)*
-  > Reasoning models and custom prompt templates often emit internal chain-of-thought inside delimited tags—such as <think>...</think>, <thought>...</thought>, <reasoning>...</reasoning>, or...
-- **[How do you use Google Vertex AI Context Caching for querying 500k-token codebases repeatedly?](https://forum.a1lab.tech/post/583/use-google-vertex-ai-context-caching-querying-500k-token-codebases-repeatedly)** *(2026-11-29)*
-  > For repeatedly querying a ~500k-token codebase against Gemini on Google Vertex AI, explicit context caching precomputes and stores the key-value (KV) state of your static codebase prefix so repeated queries...
 
 ## 📂 DSA
 
-View all **1 guides** in **[docs/dsa.md](docs/dsa.md)** or live on **[DSA Forum](https://forum.a1lab.tech/c/dsa)**:
+View all **29 guides** in **[docs/dsa.md](docs/dsa.md)** or live on **[DSA Forum](https://forum.a1lab.tech/c/dsa)**:
 
-- **[How do you insert a newline or line break into a SQL Server VARCHAR or NVARCHAR string?](https://forum.a1lab.tech/post/840/insert-newline-line-break-sql-server-varchar-nvarchar-string)** *(2026-11-30)*
-  > To insert a newline or line break into a VARCHAR or NVARCHAR string in SQL Server (T-SQL), use CHAR(10) (line feed, \n), CHAR(13) (carriage return, \r), or CHAR(13) + CHAR(10) (CRLF, standard Windows/SQL...
+- **[How do you detect if a 9x9 Sudoku board is valid in a single pass using bitmasks instead of hash sets?](https://forum.a1lab.tech/post/877/detect-if-9x9-sudoku-board-valid-single-pass-using-bitmasks-instead-hash-sets)** *(2026-12-01)*
+  > Jab aap 9x9 Sudoku board validate karte hain, to aam taur par log 9 row sets, 9 column sets, aur 9 box sets banate hain.
+- **[How do you find the longest well-performing interval where tiring days strictly exceed non-tiring days?](https://forum.a1lab.tech/post/876/find-longest-well-performing-interval-tiring-days-strictly-exceed-non-tiring-day)** *(2026-12-01)*
+  > A well-performing interval is a contiguous subarray where tiring days strictly outnumber non-tiring days. Map each element x to:
+- **[How do you rearrange positive and negative integers alternately while preserving relative order?](https://forum.a1lab.tech/post/875/rearrange-positive-negative-integers-alternately-while-preserving-relative-order)** *(2026-12-01)*
+  > Rearranging positive and negative integers alternately (pos, neg, pos, neg, ... or starting with neg) while preserving relative order (stability) has two distinct cases depending on constraints:
+- **[How do you find the equilibrium pivot index where left prefix sum equals right suffix sum in O(1) space?](https://forum.a1lab.tech/post/874/find-equilibrium-pivot-index-left-prefix-sum-equals-right-suffix-sum-o-1-space)** *(2026-12-01)*
+  > An equilibrium pivot index is an index i where the sum of all elements strictly to the left of i equals the sum of all elements strictly to the right of i:
+- **[How do you find the equilibrium pivot index where left prefix sum equals right suffix sum in O(1) space?](https://forum.a1lab.tech/post/873/find-equilibrium-pivot-index-left-prefix-sum-equals-right-suffix-sum-o-1-space)** *(2026-12-01)*
+  > An equilibrium pivot index is an index i where the sum of all elements strictly to the left of i equals the sum of all elements strictly to the right of i:
+- **[How do you count pairs with absolute difference K in O(n) time while handling duplicate values accurately?](https://forum.a1lab.tech/post/872/count-pairs-absolute-difference-k-o-n-time-while-handling-duplicate-values-accur)** *(2026-12-01)*
+  > To count pairs $(i, j)$ with $i < j$ (or unordered value pairs, depending on problem convention) such that $\vert{}a - b\vert{} = K$ in $O(n)$ time:
+- **[How do you find the maximum product subarray when negative numbers flip minimum products into maximums?](https://forum.a1lab.tech/post/871/find-maximum-product-subarray-negative-numbers-flip-minimum-products-maximums)** *(2026-12-01)*
+  > Unlike maximum subarray sum (where Kadane's algorithm only tracks a single running sum), multiplication with negative numbers flips signs:
+- **[How do you implement RandomizedSet with O(1) insert, delete, and getRandom using an array and index hash map?](https://forum.a1lab.tech/post/870/implement-randomizedset-o-1-insert-delete-getrandom-using-array-index-hash-map)** *(2026-12-01)*
+  > A standard array gives $O(1)$ random access (getRandom) and $O(1)$ amortized push/pop at the back, but deleting an arbitrary element takes $O(n)$ because later elements must shift.
+- **[How do you find the duplicate number in an array of n+1 integers in O(1) space without modifying the input array?](https://forum.a1lab.tech/post/869/find-duplicate-number-array-n-1-integers-o-1-space-without-modifying-input-array)** *(2026-12-01)*
+  > Jab aap ke paas $n + 1$ integers ka array ho jahan har number $1$ se $n$ ke darmiyan ho (Pigeonhole Principle ki wajah se kam az kam aik number duplicate hoga), aur aap input array ko modify nahi kar sakte aur...
+- **[How do you design a custom hash function for custom objects in C++ unordered_map and Java HashMap?](https://forum.a1lab.tech/post/868/design-custom-hash-function-custom-objects-c-unordered-map-java-hashmap)** *(2026-12-01)*
+  > Jab kisi custom class ya struct ko hash table ki key banana ho, to hash function aur equality comparison dono ka synchronized hona zaroori hai.
+- **[How do you traverse a matrix in spiral order without getting off-by-one boundary bugs on rectangular grids?](https://forum.a1lab.tech/post/867/traverse-matrix-spiral-order-without-getting-off-one-boundary-bugs-rectangular-g)** *(2026-12-01)*
+  > Rectangular ($m \times n$) matrix ko spiral order mein traverse karne mein sab se common bug top-to-bottom aur right-to-left loops chalate waqt aata hai.
+- **[How do you find the maximum circular subarray sum by comparing normal Kadane with total sum minus minimum subarray?](https://forum.a1lab.tech/post/866/find-maximum-circular-subarray-sum-comparing-normal-kadane-total-sum-minus-minim)** *(2026-12-01)*
+  > Circular array mein subarray end se wrap ho kar start mein aa sakta hai. Is ko solve karne ke liye hum do cases dekhte hain aur un mein se jo maximum ho woh lete hain:
+- **[How do you check if a subarray sum is a multiple of K using modulo remainder collisions in a hash map?](https://forum.a1lab.tech/post/865/check-if-subarray-sum-multiple-k-using-modulo-remainder-collisions-hash-map)** *(2026-12-01)*
+  > Jab aapko check karna ho ke kisi array mein koi contiguous subarray aisa hai ya nahi jis ka sum $K$ ka multiple ho (yani sum % K == 0), to hum running prefix sum ke saath modulo remainder ka trick use karte...
+- **[How do you find a contiguous subarray with equal numbers of 0s and 1s by mapping 0 to -1?](https://forum.a1lab.tech/post/864/find-contiguous-subarray-equal-numbers-0s-1s-mapping-0-1)** *(2026-12-01)*
+  > Yeh tamam 15 advanced array, prefix sum, matrix, aur two-pointer problems ki complete, professional guide hai.
+- **[How do you merge two sorted arrays in-place from the back without overwriting unmerged elements?](https://forum.a1lab.tech/post/863/merge-two-sorted-arrays-place-back-without-overwriting-unmerged-elements)** *(2026-12-01)*
+  > Given two sorted integer arrays nums1 of size $m + n$ (with $m$ active elements and $n$ trailing blank/zero slots) and nums2 of size $n$, the task is to merge nums2 into nums1 as a single sorted array.
+- **[How does the Dutch National Flag three-way partitioning algorithm sort 0s, 1s, and 2s in a single pass?](https://forum.a1lab.tech/post/862/dutch-national-flag-three-way-partitioning-algorithm-sort-0s-1s-2s-single-pass)** *(2026-12-01)*
+  > The Dutch National Flag (DNF) Algorithm, designed by Edsger Dijkstra, partitions an array containing only three distinct keys (typically 0, 1, and 2) into sorted order in a single pass ($O(n)$ time) and...
+- **[How do you find the next lexicographical permutation of an array in O(n) time and O(1) space?](https://forum.a1lab.tech/post/861/find-next-lexicographical-permutation-array-o-n-time-o-1-space)** *(2026-12-01)*
+  > The Next Permutation algorithm rearranges an array of numbers into the lexicographically next greater permutation.
+- **[How do you mark zeroes in an m x n matrix in O(1) space using the first row and column as flag markers?](https://forum.a1lab.tech/post/860/mark-zeroes-m-x-n-matrix-o-1-space-using-first-row-column-flag-markers)** *(2026-12-01)*
+  > The Set Matrix Zeroes problem requires setting an entire row and column to zero whenever a cell contains 0, operating on an $m \times n$ matrix.
+- **[How do you rotate an n x n matrix 90 degrees clockwise in-place using transpose and row reversal?](https://forum.a1lab.tech/post/859/rotate-n-x-n-matrix-90-degrees-clockwise-place-using-transpose-row-reversal)** *(2026-12-01)*
+  > Rotating an $n \times n$ 2D matrix clockwise by $90^\circ$ requires moving each element at coordinate $(r, c)$ to the new coordinate $(c, n - 1 - r)$.
+- **[How do you use a difference array to apply thousands of range increment updates in O(1) per update?](https://forum.a1lab.tech/post/858/use-difference-array-apply-thousands-range-increment-updates-o-1-per-update)** *(2026-12-01)*
+  > Applying $Q$ range additions of the form $\text{add}(L, R, V)$ directly across an array of size $N$ takes $O(Q \cdot N)$ time, which becomes prohibitively slow when $Q$ and $N$ reach $10^5$.
 
 ## 📂 JavaScript
 

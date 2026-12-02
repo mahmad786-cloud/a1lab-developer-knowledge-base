@@ -1,9 +1,13 @@
 # 📂 AI & LLM — A1Lab Developer Knowledge Base (Part 1/1)
 
-> Live Forum Category: **[AI & LLM on A1Lab Forum](https://forum.a1lab.tech/c/aillm)** | Guides in this part: **80** / **80** | Last Synced: `2026-12-01 08:00 UTC`
+> Live Forum Category: **[AI & LLM on A1Lab Forum](https://forum.a1lab.tech/c/aillm)** | Guides in this part: **82** / **82** | Last Synced: `2026-12-02 09:38 UTC`
 
 ---
 
+- **[Why do some LLMs degrade in accuracy when relevant facts are placed in the middle of a long prompt (Lost in the Middle)?](https://forum.a1lab.tech/post/848/some-llms-degrade-accuracy-relevant-facts-placed-middle-long-prompt-lost-middle)** *(2026-12-01)*
+  > LLMs often pay strong attention to the start and end of a prompt while missing facts placed in the middle, which creates a U-shaped accuracy curve called Lost in the Middle.
+- **[How do you use Mistral Function Calling and JSON mode via their official TypeScript client?](https://forum.a1lab.tech/post/847/use-mistral-function-calling-json-mode-via-their-official-typescript-client)** *(2026-12-01)*
+  > With the official @mistralai/mistralai TypeScript client, you use Function Calling to let the AI run your local functions and JSON Mode to force the AI to reply only in valid JSON format.
 - **[How do you validate that an LLM summary contains zero unsupported claims against the provided source text?](https://forum.a1lab.tech/post/631/validate-llm-summary-contains-zero-unsupported-claims-against-provided-source-te)** *(2026-11-29)*
   > An LLM summary can add facts, numbers, or names that do not appear in the source text.
 - **[How do you implement a semantic cache in Redis that returns cached LLM answers for paraphrased user queries?](https://forum.a1lab.tech/post/630/implement-semantic-cache-redis-returns-cached-llm-answers-paraphrased-user-queri)** *(2026-11-29)*

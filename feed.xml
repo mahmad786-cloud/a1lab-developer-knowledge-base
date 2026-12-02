@@ -6,246 +6,246 @@
     <atom:link href="https://raw.githubusercontent.com/mahmad786-cloud/a1lab-developer-knowledge-base/main/feed.xml" rel="self" type="application/rss+xml" />
     <description>Curated programming solutions, debugging guides, and system design discussions from A1Lab Developer Forum.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 08:00:05 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 09:38:20 +0000</lastBuildDate>
     <item>
-      <title>How do you set a column cell value to NULL in SQL Server Management Studio (SSMS)?</title>
-      <link>https://forum.a1lab.tech/post/846/set-column-cell-value-null-sql-server-management-studio-ssms</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/846/set-column-cell-value-null-sql-server-management-studio-ssms</guid>
-      <category>SQL</category>
-      <pubDate>Mon, 30 Nov 2026 14:16:01 +0000</pubDate>
-      <description><![CDATA[<p>In SQL Server Management Studio (SSMS), you can set a column cell value to NULL either directly in the Edit Top 200 Rows grid by pressing Ctrl + 0 (or right-clicking the cell and choosing NULL), or by running...</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/846/set-column-cell-value-null-sql-server-management-studio-ssms">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you insert a properly formatted datetime literal into SQL Server?</title>
-      <link>https://forum.a1lab.tech/post/845/insert-properly-formatted-datetime-literal-sql-server</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/845/insert-properly-formatted-datetime-literal-sql-server</guid>
-      <category>SQL</category>
-      <pubDate>Mon, 30 Nov 2026 14:06:11 +0000</pubDate>
-      <description><![CDATA[<p>To insert a properly formatted date or datetime literal into SQL Server (T-SQL) without regional/date-format ambiguity (MDY vs.</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/845/insert-properly-formatted-datetime-literal-sql-server">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you sort SQL query results by multiple columns using ORDER BY?</title>
-      <link>https://forum.a1lab.tech/post/844/sort-sql-query-results-multiple-columns-using-order</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/844/sort-sql-query-results-multiple-columns-using-order</guid>
-      <category>SQL</category>
-      <pubDate>Mon, 30 Nov 2026 14:05:34 +0000</pubDate>
-      <description><![CDATA[<p>o sort SQL query results by multiple columns in SQL Server (T-SQL), list the columns in priority order inside the ORDER BY clause, separated by commas, and specify ASC (ascending, default) or DESC (descending)...</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/844/sort-sql-query-results-multiple-columns-using-order">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you select the very last record in an SQL table?</title>
-      <link>https://forum.a1lab.tech/post/843/select-very-last-record-sql-table</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/843/select-very-last-record-sql-table</guid>
-      <category>SQL</category>
-      <pubDate>Mon, 30 Nov 2026 14:04:33 +0000</pubDate>
-      <description><![CDATA[<p>In SQL, tables do not have an inherent row order unless you define one with an ORDER BY clause—so selecting the &quot;very last record&quot; means ordering by a deterministic column (such as an IDENTITY primary key, a...</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/843/select-very-last-record-sql-table">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>What is the most efficient way to convert SQL rows into columns using PIVOT or CASE?</title>
-      <link>https://forum.a1lab.tech/post/842/most-efficient-way-convert-sql-rows-columns-using-pivot-case</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/842/most-efficient-way-convert-sql-rows-columns-using-pivot-case</guid>
-      <category>SQL</category>
-      <pubDate>Mon, 30 Nov 2026 14:03:32 +0000</pubDate>
-      <description><![CDATA[<p>In SQL Server (T-SQL) and across relational engines in general, conditional aggregation (SUM(CASE WHEN ... THEN ... ELSE 0 END) or MAX(CASE WHEN ... THEN ...</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/842/most-efficient-way-convert-sql-rows-columns-using-pivot-case">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you select all rows from one SQL table that do not exist in another table?</title>
-      <link>https://forum.a1lab.tech/post/841/select-all-rows-one-sql-table-not-exist-another-table</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/841/select-all-rows-one-sql-table-not-exist-another-table</guid>
-      <category>SQL</category>
-      <pubDate>Mon, 30 Nov 2026 14:02:43 +0000</pubDate>
-      <description><![CDATA[<p>o select all rows from one SQL table that do not exist in another table, use LEFT JOIN ... WHERE right_table.key IS NULL or NOT EXISTS (SELECT 1 FROM right_table WHERE ...).</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/841/select-all-rows-one-sql-table-not-exist-another-table">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you insert a newline or line break into a SQL Server VARCHAR or NVARCHAR string?</title>
-      <link>https://forum.a1lab.tech/post/840/insert-newline-line-break-sql-server-varchar-nvarchar-string</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/840/insert-newline-line-break-sql-server-varchar-nvarchar-string</guid>
+      <title>How do you detect if a 9x9 Sudoku board is valid in a single pass using bitmasks instead of hash sets?</title>
+      <link>https://forum.a1lab.tech/post/877/detect-if-9x9-sudoku-board-valid-single-pass-using-bitmasks-instead-hash-sets</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/877/detect-if-9x9-sudoku-board-valid-single-pass-using-bitmasks-instead-hash-sets</guid>
       <category>DSA</category>
-      <pubDate>Mon, 30 Nov 2026 14:01:30 +0000</pubDate>
-      <description><![CDATA[<p>To insert a newline or line break into a VARCHAR or NVARCHAR string in SQL Server (T-SQL), use CHAR(10) (line feed, \n), CHAR(13) (carriage return, \r), or CHAR(13) + CHAR(10) (CRLF, standard Windows/SQL...</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/840/insert-newline-line-break-sql-server-varchar-nvarchar-string">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 14:50:24 +0000</pubDate>
+      <description><![CDATA[<p>Jab aap 9x9 Sudoku board validate karte hain, to aam taur par log 9 row sets, 9 column sets, aur 9 box sets banate hain.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/877/detect-if-9x9-sudoku-board-valid-single-pass-using-bitmasks-instead-hash-sets">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you choose output values conditionally in an SQL SELECT statement using CASE or IF?</title>
-      <link>https://forum.a1lab.tech/post/839/choose-output-values-conditionally-sql-select-statement-using-case-if</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/839/choose-output-values-conditionally-sql-select-statement-using-case-if</guid>
-      <category>SQL</category>
-      <pubDate>Mon, 30 Nov 2026 13:26:44 +0000</pubDate>
-      <description><![CDATA[<p>Inside a SQL SELECT statement, use CASE (CASE WHEN ... THEN ... ELSE ... END)—not procedural IF ... ELSE statements—to choose output values conditionally per row. In SQL Server (T-SQL), procedural IF ...</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/839/choose-output-values-conditionally-sql-select-statement-using-case-if">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you find the longest well-performing interval where tiring days strictly exceed non-tiring days?</title>
+      <link>https://forum.a1lab.tech/post/876/find-longest-well-performing-interval-tiring-days-strictly-exceed-non-tiring-day</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/876/find-longest-well-performing-interval-tiring-days-strictly-exceed-non-tiring-day</guid>
+      <category>DSA</category>
+      <pubDate>Tue, 01 Dec 2026 14:46:20 +0000</pubDate>
+      <description><![CDATA[<p>A well-performing interval is a contiguous subarray where tiring days strictly outnumber non-tiring days. Map each element x to:</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/876/find-longest-well-performing-interval-tiring-days-strictly-exceed-non-tiring-day">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you join three or more tables cleanly inside an SQL View?</title>
-      <link>https://forum.a1lab.tech/post/838/join-three-more-tables-cleanly-inside-sql-view</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/838/join-three-more-tables-cleanly-inside-sql-view</guid>
-      <category>SQL</category>
-      <pubDate>Mon, 30 Nov 2026 13:25:29 +0000</pubDate>
-      <description><![CDATA[<p>To join three or more tables cleanly inside an SQL view, use explicit JOIN ... ON clauses (preferring LEFT JOIN over LEFT OUTER JOIN), qualify every column with a consistent table alias, project only the...</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/838/join-three-more-tables-cleanly-inside-sql-view">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you rearrange positive and negative integers alternately while preserving relative order?</title>
+      <link>https://forum.a1lab.tech/post/875/rearrange-positive-negative-integers-alternately-while-preserving-relative-order</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/875/rearrange-positive-negative-integers-alternately-while-preserving-relative-order</guid>
+      <category>DSA</category>
+      <pubDate>Tue, 01 Dec 2026 14:43:47 +0000</pubDate>
+      <description><![CDATA[<p>Rearranging positive and negative integers alternately (pos, neg, pos, neg, ... or starting with neg) while preserving relative order (stability) has two distinct cases depending on constraints:</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/875/rearrange-positive-negative-integers-alternately-while-preserving-relative-order">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>What is the performance and behavior difference between UNION and UNION ALL in SQL?</title>
-      <link>https://forum.a1lab.tech/post/837/performance-behavior-difference-between-union-union-all-sql</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/837/performance-behavior-difference-between-union-union-all-sql</guid>
-      <category>SQL</category>
-      <pubDate>Mon, 30 Nov 2026 13:24:41 +0000</pubDate>
-      <description><![CDATA[<p>UNION ALL concatenates result sets directly without deduplication or sorting, making it faster and lighter on memory and tempdb.</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/837/performance-behavior-difference-between-union-union-all-sql">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you find the equilibrium pivot index where left prefix sum equals right suffix sum in O(1) space?</title>
+      <link>https://forum.a1lab.tech/post/874/find-equilibrium-pivot-index-left-prefix-sum-equals-right-suffix-sum-o-1-space</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/874/find-equilibrium-pivot-index-left-prefix-sum-equals-right-suffix-sum-o-1-space</guid>
+      <category>DSA</category>
+      <pubDate>Tue, 01 Dec 2026 14:41:29 +0000</pubDate>
+      <description><![CDATA[<p>An equilibrium pivot index is an index i where the sum of all elements strictly to the left of i equals the sum of all elements strictly to the right of i:</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/874/find-equilibrium-pivot-index-left-prefix-sum-equals-right-suffix-sum-o-1-space">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you rename an existing column in a SQL Server table using sp_rename?</title>
-      <link>https://forum.a1lab.tech/post/836/rename-existing-column-sql-server-table-using-sp-rename</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/836/rename-existing-column-sql-server-table-using-sp-rename</guid>
-      <category>SQL</category>
-      <pubDate>Mon, 30 Nov 2026 13:23:41 +0000</pubDate>
-      <description><![CDATA[<p>To rename an existing column in a SQL Server table using sp_rename, pass the schema-qualified table and current column name as @objname, the new column name as @newname, and &#x27;COLUMN&#x27; as @objtype:</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/836/rename-existing-column-sql-server-table-using-sp-rename">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you find the equilibrium pivot index where left prefix sum equals right suffix sum in O(1) space?</title>
+      <link>https://forum.a1lab.tech/post/873/find-equilibrium-pivot-index-left-prefix-sum-equals-right-suffix-sum-o-1-space</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/873/find-equilibrium-pivot-index-left-prefix-sum-equals-right-suffix-sum-o-1-space</guid>
+      <category>DSA</category>
+      <pubDate>Tue, 01 Dec 2026 14:41:10 +0000</pubDate>
+      <description><![CDATA[<p>An equilibrium pivot index is an index i where the sum of all elements strictly to the left of i equals the sum of all elements strictly to the right of i:</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/873/find-equilibrium-pivot-index-left-prefix-sum-equals-right-suffix-sum-o-1-space">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you write multiple conditions in an SQL CASE WHEN statement?</title>
-      <link>https://forum.a1lab.tech/post/835/write-multiple-conditions-sql-case-statement</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/835/write-multiple-conditions-sql-case-statement</guid>
-      <category>SQL</category>
-      <pubDate>Mon, 30 Nov 2026 13:22:32 +0000</pubDate>
-      <description><![CDATA[<p>To write multiple conditions in an SQL CASE WHEN expression, combine predicates using boolean logical operators (AND, OR, NOT) inside individual WHEN branches, or chain multiple WHEN branches so evaluation...</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/835/write-multiple-conditions-sql-case-statement">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you count pairs with absolute difference K in O(n) time while handling duplicate values accurately?</title>
+      <link>https://forum.a1lab.tech/post/872/count-pairs-absolute-difference-k-o-n-time-while-handling-duplicate-values-accur</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/872/count-pairs-absolute-difference-k-o-n-time-while-handling-duplicate-values-accur</guid>
+      <category>DSA</category>
+      <pubDate>Tue, 01 Dec 2026 14:40:09 +0000</pubDate>
+      <description><![CDATA[<p>To count pairs $(i, j)$ with $i &lt; j$ (or unordered value pairs, depending on problem convention) such that $\vert{}a - b\vert{} = K$ in $O(n)$ time:</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/872/count-pairs-absolute-difference-k-o-n-time-while-handling-duplicate-values-accur">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you view all active user connections and sessions in SQL Server?</title>
-      <link>https://forum.a1lab.tech/post/834/view-all-active-user-connections-sessions-sql-server</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/834/view-all-active-user-connections-sessions-sql-server</guid>
-      <category>SQL</category>
-      <pubDate>Mon, 30 Nov 2026 13:21:36 +0000</pubDate>
-      <description><![CDATA[<p>To view all active user connections and sessions in SQL Server (T-SQL), query sys.dm_exec_sessions joined with sys.dm_exec_connections and sys.dm_exec_requests, filtering for user sessions (is_user_process =...</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/834/view-all-active-user-connections-sessions-sql-server">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you find the maximum product subarray when negative numbers flip minimum products into maximums?</title>
+      <link>https://forum.a1lab.tech/post/871/find-maximum-product-subarray-negative-numbers-flip-minimum-products-maximums</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/871/find-maximum-product-subarray-negative-numbers-flip-minimum-products-maximums</guid>
+      <category>DSA</category>
+      <pubDate>Tue, 01 Dec 2026 14:38:02 +0000</pubDate>
+      <description><![CDATA[<p>Unlike maximum subarray sum (where Kadane&#x27;s algorithm only tracks a single running sum), multiplication with negative numbers flips signs:</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/871/find-maximum-product-subarray-negative-numbers-flip-minimum-products-maximums">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you format and convert a DateTime value to VarChar in SQL Server?</title>
-      <link>https://forum.a1lab.tech/post/833/format-convert-datetime-value-varchar-sql-server</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/833/format-convert-datetime-value-varchar-sql-server</guid>
-      <category>SQL</category>
-      <pubDate>Mon, 30 Nov 2026 13:20:14 +0000</pubDate>
-      <description><![CDATA[<p>To format and convert a DATETIME (or DATETIME2) value to VARCHAR in SQL Server (T-SQL), use CONVERT(VARCHAR(length), value, style_code) for fast, deterministic standard formats, or FORMAT(value, &#x27;pattern&#x27;) for...</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/833/format-convert-datetime-value-varchar-sql-server">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you implement RandomizedSet with O(1) insert, delete, and getRandom using an array and index hash map?</title>
+      <link>https://forum.a1lab.tech/post/870/implement-randomizedset-o-1-insert-delete-getrandom-using-array-index-hash-map</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/870/implement-randomizedset-o-1-insert-delete-getrandom-using-array-index-hash-map</guid>
+      <category>DSA</category>
+      <pubDate>Tue, 01 Dec 2026 14:36:25 +0000</pubDate>
+      <description><![CDATA[<p>A standard array gives $O(1)$ random access (getRandom) and $O(1)$ amortized push/pop at the back, but deleting an arbitrary element takes $O(n)$ because later elements must shift.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/870/implement-randomizedset-o-1-insert-delete-getrandom-using-array-index-hash-map">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you convert an INT column or value to VARCHAR in SQL?</title>
-      <link>https://forum.a1lab.tech/post/832/convert-int-column-value-varchar-sql</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/832/convert-int-column-value-varchar-sql</guid>
-      <category>SQL</category>
-      <pubDate>Mon, 30 Nov 2026 13:18:33 +0000</pubDate>
-      <description><![CDATA[<p>To convert an INT column or literal value to VARCHAR in SQL Server (T-SQL), use CAST(expression AS VARCHAR(length)) (ANSI standard, portable across SQL engines) or CONVERT(VARCHAR(length), expression) (T-SQL...</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/832/convert-int-column-value-varchar-sql">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you find the duplicate number in an array of n+1 integers in O(1) space without modifying the input array?</title>
+      <link>https://forum.a1lab.tech/post/869/find-duplicate-number-array-n-1-integers-o-1-space-without-modifying-input-array</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/869/find-duplicate-number-array-n-1-integers-o-1-space-without-modifying-input-array</guid>
+      <category>DSA</category>
+      <pubDate>Tue, 01 Dec 2026 14:35:22 +0000</pubDate>
+      <description><![CDATA[<p>Jab aap ke paas $n + 1$ integers ka array ho jahan har number $1$ se $n$ ke darmiyan ho (Pigeonhole Principle ki wajah se kam az kam aik number duplicate hoga), aur aap input array ko modify nahi kar sakte aur...</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/869/find-duplicate-number-array-n-1-integers-o-1-space-without-modifying-input-array">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you temporarily toggle IDENTITY_INSERT ON and OFF in SQL Server?</title>
-      <link>https://forum.a1lab.tech/post/831/temporarily-toggle-identity-insert-off-sql-server</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/831/temporarily-toggle-identity-insert-off-sql-server</guid>
-      <category>SQL</category>
-      <pubDate>Mon, 30 Nov 2026 13:17:34 +0000</pubDate>
-      <description><![CDATA[<p>To insert explicit values into an IDENTITY column in SQL Server (T-SQL), set SET IDENTITY_INSERT schema.table_name ON;, explicitly list all target columns (including the identity column) in your INSERT...</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/831/temporarily-toggle-identity-insert-off-sql-server">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you design a custom hash function for custom objects in C++ unordered_map and Java HashMap?</title>
+      <link>https://forum.a1lab.tech/post/868/design-custom-hash-function-custom-objects-c-unordered-map-java-hashmap</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/868/design-custom-hash-function-custom-objects-c-unordered-map-java-hashmap</guid>
+      <category>DSA</category>
+      <pubDate>Tue, 01 Dec 2026 14:14:11 +0000</pubDate>
+      <description><![CDATA[<p>Jab kisi custom class ya struct ko hash table ki key banana ho, to hash function aur equality comparison dono ka synchronized hona zaroori hai.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/868/design-custom-hash-function-custom-objects-c-unordered-map-java-hashmap">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you extract only the Month and Year from an SQL DATE or DATETIME column?</title>
-      <link>https://forum.a1lab.tech/post/830/extract-only-month-year-sql-date-datetime-column</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/830/extract-only-month-year-sql-date-datetime-column</guid>
-      <category>SQL</category>
-      <pubDate>Mon, 30 Nov 2026 13:15:55 +0000</pubDate>
-      <description><![CDATA[<p>To extract only the month and year from a DATE, DATETIME, DATETIME2, or DATETIMEOFFSET column in SQL, use the functions provided by your SQL dialect—most commonly YEAR() + MONTH() or FORMAT() in SQL Server...</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/830/extract-only-month-year-sql-date-datetime-column">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you traverse a matrix in spiral order without getting off-by-one boundary bugs on rectangular grids?</title>
+      <link>https://forum.a1lab.tech/post/867/traverse-matrix-spiral-order-without-getting-off-one-boundary-bugs-rectangular-g</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/867/traverse-matrix-spiral-order-without-getting-off-one-boundary-bugs-rectangular-g</guid>
+      <category>DSA</category>
+      <pubDate>Tue, 01 Dec 2026 14:12:14 +0000</pubDate>
+      <description><![CDATA[<p>Rectangular ($m \times n$) matrix ko spiral order mein traverse karne mein sab se common bug top-to-bottom aur right-to-left loops chalate waqt aata hai.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/867/traverse-matrix-spiral-order-without-getting-off-one-boundary-bugs-rectangular-g">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you list all table names inside a specific database using an SQL query?</title>
-      <link>https://forum.a1lab.tech/post/829/list-all-table-names-inside-specific-database-using-sql-query</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/829/list-all-table-names-inside-specific-database-using-sql-query</guid>
-      <category>SQL</category>
-      <pubDate>Mon, 30 Nov 2026 13:14:21 +0000</pubDate>
-      <description><![CDATA[<p>To list all table names inside a specific database in SQL, query the system catalog views or INFORMATION_SCHEMA.TABLES for that database—most commonly in SQL Server (T-SQL) using sys.tables (or...</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/829/list-all-table-names-inside-specific-database-using-sql-query">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you find the maximum circular subarray sum by comparing normal Kadane with total sum minus minimum subarray?</title>
+      <link>https://forum.a1lab.tech/post/866/find-maximum-circular-subarray-sum-comparing-normal-kadane-total-sum-minus-minim</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/866/find-maximum-circular-subarray-sum-comparing-normal-kadane-total-sum-minus-minim</guid>
+      <category>DSA</category>
+      <pubDate>Tue, 01 Dec 2026 14:09:23 +0000</pubDate>
+      <description><![CDATA[<p>Circular array mein subarray end se wrap ho kar start mein aa sakta hai. Is ko solve karne ke liye hum do cases dekhte hain aur un mein se jo maximum ho woh lete hain:</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/866/find-maximum-circular-subarray-sum-comparing-normal-kadane-total-sum-minus-minim">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you fix SQL Server &quot;Conversion failed when converting date and/or time from character string?</title>
-      <link>https://forum.a1lab.tech/post/828/fix-sql-server-conversion-failed-converting-date-time-character-string</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/828/fix-sql-server-conversion-failed-converting-date-time-character-string</guid>
-      <category>SQL</category>
-      <pubDate>Mon, 30 Nov 2026 13:13:24 +0000</pubDate>
-      <description><![CDATA[<p>To fix SQL Server&#x27;s &quot;Conversion failed when converting date and/or time from character string&quot; error, find the string value or literal being implicitly or explicitly cast to DATE, DATETIME, DATETIME2...</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/828/fix-sql-server-conversion-failed-converting-date-time-character-string">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you check if a subarray sum is a multiple of K using modulo remainder collisions in a hash map?</title>
+      <link>https://forum.a1lab.tech/post/865/check-if-subarray-sum-multiple-k-using-modulo-remainder-collisions-hash-map</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/865/check-if-subarray-sum-multiple-k-using-modulo-remainder-collisions-hash-map</guid>
+      <category>DSA</category>
+      <pubDate>Tue, 01 Dec 2026 14:05:46 +0000</pubDate>
+      <description><![CDATA[<p>Jab aapko check karna ho ke kisi array mein koi contiguous subarray aisa hai ya nahi jis ka sum $K$ ka multiple ho (yani sum % K == 0), to hum running prefix sum ke saath modulo remainder ka trick use karte...</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/865/check-if-subarray-sum-multiple-k-using-modulo-remainder-collisions-hash-map">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you select the row with MAX(column) partitioned by another column in MySQL</title>
-      <link>https://forum.a1lab.tech/post/827/select-row-max-column-partitioned-another-column-mysql</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/827/select-row-max-column-partitioned-another-column-mysql</guid>
-      <category>SQL</category>
-      <pubDate>Mon, 30 Nov 2026 13:10:58 +0000</pubDate>
-      <description><![CDATA[<p>To select the full row containing the maximum value of a column within each partition (group) in MySQL, use a window function such as ROW_NUMBER(), RANK(), or DENSE_RANK() with OVER (PARTITION BY ...</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/827/select-row-max-column-partitioned-another-column-mysql">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you find a contiguous subarray with equal numbers of 0s and 1s by mapping 0 to -1?</title>
+      <link>https://forum.a1lab.tech/post/864/find-contiguous-subarray-equal-numbers-0s-1s-mapping-0-1</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/864/find-contiguous-subarray-equal-numbers-0s-1s-mapping-0-1</guid>
+      <category>DSA</category>
+      <pubDate>Tue, 01 Dec 2026 14:00:57 +0000</pubDate>
+      <description><![CDATA[<p>Yeh tamam 15 advanced array, prefix sum, matrix, aur two-pointer problems ki complete, professional guide hai.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/864/find-contiguous-subarray-equal-numbers-0s-1s-mapping-0-1">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you query MongoDB using wildcard matching equivalent to SQL LIKE?</title>
-      <link>https://forum.a1lab.tech/post/826/query-mongodb-using-wildcard-matching-equivalent-sql-like</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/826/query-mongodb-using-wildcard-matching-equivalent-sql-like</guid>
-      <category>SQL</category>
-      <pubDate>Mon, 30 Nov 2026 13:07:41 +0000</pubDate>
-      <description><![CDATA[<p>To query MongoDB with wildcard matching equivalent to SQL LIKE, use the $regex query operator (or a regular expression literal /.../ in mongosh and supported drivers) inside find() or an aggregation $match...</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/826/query-mongodb-using-wildcard-matching-equivalent-sql-like">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you merge two sorted arrays in-place from the back without overwriting unmerged elements?</title>
+      <link>https://forum.a1lab.tech/post/863/merge-two-sorted-arrays-place-back-without-overwriting-unmerged-elements</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/863/merge-two-sorted-arrays-place-back-without-overwriting-unmerged-elements</guid>
+      <category>DSA</category>
+      <pubDate>Tue, 01 Dec 2026 13:54:38 +0000</pubDate>
+      <description><![CDATA[<p>Given two sorted integer arrays nums1 of size $m + n$ (with $m$ active elements and $n$ trailing blank/zero slots) and nums2 of size $n$, the task is to merge nums2 into nums1 as a single sorted array.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/863/merge-two-sorted-arrays-place-back-without-overwriting-unmerged-elements">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you select only the first row within each GROUP BY group in SQL?</title>
-      <link>https://forum.a1lab.tech/post/825/select-only-first-row-within-each-group-group-sql</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/825/select-only-first-row-within-each-group-group-sql</guid>
-      <category>SQL</category>
-      <pubDate>Mon, 30 Nov 2026 13:00:58 +0000</pubDate>
-      <description><![CDATA[<p>o select the first row within each group in SQL, pair a window function such as ROW_NUMBER() with a PARTITION BY clause instead of relying on GROUP BY alone.</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/825/select-only-first-row-within-each-group-group-sql">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How does the Dutch National Flag three-way partitioning algorithm sort 0s, 1s, and 2s in a single pass?</title>
+      <link>https://forum.a1lab.tech/post/862/dutch-national-flag-three-way-partitioning-algorithm-sort-0s-1s-2s-single-pass</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/862/dutch-national-flag-three-way-partitioning-algorithm-sort-0s-1s-2s-single-pass</guid>
+      <category>DSA</category>
+      <pubDate>Tue, 01 Dec 2026 13:53:21 +0000</pubDate>
+      <description><![CDATA[<p>The Dutch National Flag (DNF) Algorithm, designed by Edsger Dijkstra, partitions an array containing only three distinct keys (typically 0, 1, and 2) into sorted order in a single pass ($O(n)$ time) and...</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/862/dutch-national-flag-three-way-partitioning-algorithm-sort-0s-1s-2s-single-pass">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>What is the cleanest way to create new HTML elements in jQuery?</title>
-      <link>https://forum.a1lab.tech/post/823/cleanest-way-create-new-html-elements-jquery</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/823/cleanest-way-create-new-html-elements-jquery</guid>
-      <category>JavaScript</category>
-      <pubDate>Mon, 30 Nov 2026 12:57:55 +0000</pubDate>
-      <description><![CDATA[<p>The cleanest way to create new HTML elements in jQuery is passing an HTML tag string paired with a plain attributes/properties object to $(&quot;&lt;tag&gt;&quot;, { ...</p><p><strong>Category:</strong> JavaScript</p><p><a href="https://forum.a1lab.tech/post/823/cleanest-way-create-new-html-elements-jquery">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you find the next lexicographical permutation of an array in O(n) time and O(1) space?</title>
+      <link>https://forum.a1lab.tech/post/861/find-next-lexicographical-permutation-array-o-n-time-o-1-space</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/861/find-next-lexicographical-permutation-array-o-n-time-o-1-space</guid>
+      <category>DSA</category>
+      <pubDate>Tue, 01 Dec 2026 13:52:05 +0000</pubDate>
+      <description><![CDATA[<p>The Next Permutation algorithm rearranges an array of numbers into the lexicographically next greater permutation.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/861/find-next-lexicographical-permutation-array-o-n-time-o-1-space">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you reseed and reset an IDENTITY column after deleting rows in SQL Server?</title>
-      <link>https://forum.a1lab.tech/post/822/reseed-reset-identity-column-after-deleting-rows-sql-server</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/822/reseed-reset-identity-column-after-deleting-rows-sql-server</guid>
-      <category>SQL</category>
-      <pubDate>Mon, 30 Nov 2026 12:05:48 +0000</pubDate>
-      <description><![CDATA[<p>In SQL Server (T-SQL), you reseed or reset an IDENTITY column using DBCC CHECKIDENT (&#x27;schema.table_name&#x27;, RESEED, new_reseed_value).</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/822/reseed-reset-identity-column-after-deleting-rows-sql-server">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you mark zeroes in an m x n matrix in O(1) space using the first row and column as flag markers?</title>
+      <link>https://forum.a1lab.tech/post/860/mark-zeroes-m-x-n-matrix-o-1-space-using-first-row-column-flag-markers</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/860/mark-zeroes-m-x-n-matrix-o-1-space-using-first-row-column-flag-markers</guid>
+      <category>DSA</category>
+      <pubDate>Tue, 01 Dec 2026 13:51:20 +0000</pubDate>
+      <description><![CDATA[<p>The Set Matrix Zeroes problem requires setting an entire row and column to zero whenever a cell contains 0, operating on an $m \times n$ matrix.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/860/mark-zeroes-m-x-n-matrix-o-1-space-using-first-row-column-flag-markers">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you select COUNT(*) combined with DISTINCT values in SQL?</title>
-      <link>https://forum.a1lab.tech/post/821/select-count-combined-distinct-values-sql</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/821/select-count-combined-distinct-values-sql</guid>
-      <category>SQL</category>
-      <pubDate>Mon, 30 Nov 2026 12:04:31 +0000</pubDate>
-      <description><![CDATA[<p>In SQL, you combine total row counts and unique-value counts in the same query by placing **COUNT(*) alongside COUNT(DISTINCT column_name) (or COUNT(DISTINCT expr)**) inside a SELECT statement.</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/821/select-count-combined-distinct-values-sql">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you rotate an n x n matrix 90 degrees clockwise in-place using transpose and row reversal?</title>
+      <link>https://forum.a1lab.tech/post/859/rotate-n-x-n-matrix-90-degrees-clockwise-place-using-transpose-row-reversal</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/859/rotate-n-x-n-matrix-90-degrees-clockwise-place-using-transpose-row-reversal</guid>
+      <category>DSA</category>
+      <pubDate>Tue, 01 Dec 2026 13:50:47 +0000</pubDate>
+      <description><![CDATA[<p>Rotating an $n \times n$ 2D matrix clockwise by $90^\circ$ requires moving each element at coordinate $(r, c)$ to the new coordinate $(c, n - 1 - r)$.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/859/rotate-n-x-n-matrix-90-degrees-clockwise-place-using-transpose-row-reversal">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you properly escape single quotes inside string literals in SQL Server?</title>
-      <link>https://forum.a1lab.tech/post/820/properly-escape-single-quotes-inside-string-literals-sql-server</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/820/properly-escape-single-quotes-inside-string-literals-sql-server</guid>
-      <category>SQL</category>
-      <pubDate>Mon, 30 Nov 2026 12:03:37 +0000</pubDate>
-      <description><![CDATA[<p>In SQL Server (T-SQL), single quotes (&#x27;) delimit string literals, so to include a literal single quote inside a string, double the single quote (&#x27;&#x27;)—never use a backslash (\&#x27;), which SQL Server treats as a...</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/820/properly-escape-single-quotes-inside-string-literals-sql-server">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you use a difference array to apply thousands of range increment updates in O(1) per update?</title>
+      <link>https://forum.a1lab.tech/post/858/use-difference-array-apply-thousands-range-increment-updates-o-1-per-update</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/858/use-difference-array-apply-thousands-range-increment-updates-o-1-per-update</guid>
+      <category>DSA</category>
+      <pubDate>Tue, 01 Dec 2026 13:50:07 +0000</pubDate>
+      <description><![CDATA[<p>Applying $Q$ range additions of the form $\text{add}(L, R, V)$ directly across an array of size $N$ takes $O(Q \cdot N)$ time, which becomes prohibitively slow when $Q$ and $N$ reach $10^5$.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/858/use-difference-array-apply-thousands-range-increment-updates-o-1-per-update">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>What is the difference between NOT IN and NOT EXISTS in SQL performance and NULL handling?</title>
-      <link>https://forum.a1lab.tech/post/819/difference-between-not-not-exists-sql-performance-null-handling</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/819/difference-between-not-not-exists-sql-performance-null-handling</guid>
-      <category>SQL</category>
-      <pubDate>Mon, 30 Nov 2026 12:02:39 +0000</pubDate>
-      <description><![CDATA[<p>In SQL, NOT EXISTS is generally safer and faster than NOT IN when checking for non-matching rows because NOT EXISTS handles NULL values intuitively, whereas NOT IN returns zero rows whenever the subquery or...</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/819/difference-between-not-not-exists-sql-performance-null-handling">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you implement a 2D prefix sum matrix to answer submatrix range sum queries in O(1) time?</title>
+      <link>https://forum.a1lab.tech/post/857/implement-2d-prefix-sum-matrix-answer-submatrix-range-sum-queries-o-1-time</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/857/implement-2d-prefix-sum-matrix-answer-submatrix-range-sum-queries-o-1-time</guid>
+      <category>DSA</category>
+      <pubDate>Tue, 01 Dec 2026 13:49:25 +0000</pubDate>
+      <description><![CDATA[<p>Answering submatrix sum queries naively by iterating over cells takes $O(R \cdot C)$ time per query, where $R$ and $C$ are the submatrix row and column dimensions.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/857/implement-2d-prefix-sum-matrix-answer-submatrix-range-sum-queries-o-1-time">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you reset the AUTO_INCREMENT counter value in a MySQL table?</title>
-      <link>https://forum.a1lab.tech/post/818/reset-auto-increment-counter-value-mysql-table</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/818/reset-auto-increment-counter-value-mysql-table</guid>
-      <category>SQL</category>
-      <pubDate>Mon, 30 Nov 2026 12:01:31 +0000</pubDate>
-      <description><![CDATA[<p>To reset the AUTO_INCREMENT counter in MySQL, use ALTER TABLE table_name AUTO_INCREMENT = N; where N is the next integer value you want assigned to the next inserted row.</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/818/reset-auto-increment-counter-value-mysql-table">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>Why does finding the longest consecutive sequence take O(n) time with a hash set despite nested while loops?</title>
+      <link>https://forum.a1lab.tech/post/856/finding-longest-consecutive-sequence-take-o-n-time-hash-set-despite-nested-while</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/856/finding-longest-consecutive-sequence-take-o-n-time-hash-set-despite-nested-while</guid>
+      <category>DSA</category>
+      <pubDate>Tue, 01 Dec 2026 13:48:02 +0000</pubDate>
+      <description><![CDATA[<p>The Longest Consecutive Sequence problem asks for the length of the longest run of consecutive integers (e.g., [100, 4, 200, 1, 3, 2] yields 4 for [1, 2, 3, 4]) in an unsorted array.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/856/finding-longest-consecutive-sequence-take-o-n-time-hash-set-despite-nested-while">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you create a temporary table using SELECT INTO from a CTE query in SQL Server?</title>
-      <link>https://forum.a1lab.tech/post/817/create-temporary-table-using-select-cte-query-sql-server</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/817/create-temporary-table-using-select-cte-query-sql-server</guid>
-      <category>SQL</category>
-      <pubDate>Mon, 30 Nov 2026 12:00:31 +0000</pubDate>
-      <description><![CDATA[<p>In SQL Server (T-SQL), you cannot write WITH cte AS (...) SELECT ... INTO #temp FROM cte; directly because a Common Table Expression (CTE) must be immediately followed by a single SELECT, INSERT, UPDATE...</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/817/create-temporary-table-using-select-cte-query-sql-server">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you group anagrams in O(n * k) time using character frequency tuples instead of sorting each string?</title>
+      <link>https://forum.a1lab.tech/post/855/group-anagrams-o-n-k-time-using-character-frequency-tuples-instead-sorting-each</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/855/group-anagrams-o-n-k-time-using-character-frequency-tuples-instead-sorting-each</guid>
+      <category>DSA</category>
+      <pubDate>Tue, 01 Dec 2026 13:47:20 +0000</pubDate>
+      <description><![CDATA[<p>The standard approach to grouping anagrams sorts each word of length $k$, producing an $O(n \cdot k \log k)$ runtime across $n$ strings.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/855/group-anagrams-o-n-k-time-using-character-frequency-tuples-instead-sorting-each">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you query SQL Server records with dates greater than a specific date?</title>
-      <link>https://forum.a1lab.tech/post/816/query-sql-server-records-dates-greater-than-specific-date</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/816/query-sql-server-records-dates-greater-than-specific-date</guid>
-      <category>SQL</category>
-      <pubDate>Mon, 30 Nov 2026 11:59:25 +0000</pubDate>
-      <description><![CDATA[<p>To query SQL Server records with dates strictly greater than a specific date, use the &gt; operator with an unambiguous ISO date literal (YYYY-MM-DD or YYYY-MM-DDTHH:MM:SS) in the WHERE clause.</p><p><strong>Category:</strong> SQL</p><p><a href="https://forum.a1lab.tech/post/816/query-sql-server-records-dates-greater-than-specific-date">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>How do you compute product of array except self without division while avoiding integer overflow?</title>
+      <link>https://forum.a1lab.tech/post/854/compute-product-array-except-self-without-division-while-avoiding-integer-overfl</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/854/compute-product-array-except-self-without-division-while-avoiding-integer-overfl</guid>
+      <category>DSA</category>
+      <pubDate>Tue, 01 Dec 2026 13:46:36 +0000</pubDate>
+      <description><![CDATA[<p>The problem requires constructing an array result of length $n$ such that result[i] is equal to the product of all elements of nums except nums[i], without using division and in $O(n)$ time.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/854/compute-product-array-except-self-without-division-while-avoiding-integer-overfl">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>How do you find the first missing positive integer in an unsorted array in O(n) time using cyclic index placement?</title>
+      <link>https://forum.a1lab.tech/post/853/find-first-missing-positive-integer-unsorted-array-o-n-time-using-cyclic-index-p</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/853/find-first-missing-positive-integer-unsorted-array-o-n-time-using-cyclic-index-p</guid>
+      <category>DSA</category>
+      <pubDate>Tue, 01 Dec 2026 13:46:00 +0000</pubDate>
+      <description><![CDATA[<p>The First Missing Positive problem asks for the smallest positive integer ($1, 2, 3, \dots$) missing from an unsorted array of size $n$.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/853/find-first-missing-positive-integer-unsorted-array-o-n-time-using-cyclic-index-p">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>How does Boyer-Moore Majority Voting find elements appearing more than n/3 times in O(1) auxiliary space?</title>
+      <link>https://forum.a1lab.tech/post/852/boyer-moore-majority-voting-find-elements-appearing-more-than-n-3-times-o-1-auxi</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/852/boyer-moore-majority-voting-find-elements-appearing-more-than-n-3-times-o-1-auxi</guid>
+      <category>DSA</category>
+      <pubDate>Tue, 01 Dec 2026 13:45:14 +0000</pubDate>
+      <description><![CDATA[<p>The Boyer-Moore Majority Vote algorithm can be extended from the standard $&gt; \lfloor n/2 \rfloor$ problem to identify elements appearing strictly more than $\lfloor n/k \rfloor$ times.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/852/boyer-moore-majority-voting-find-elements-appearing-more-than-n-3-times-o-1-auxi">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>How do you count subarrays whose sum equals K with negative numbers using prefix sums and a hash map?</title>
+      <link>https://forum.a1lab.tech/post/851/count-subarrays-whose-sum-equals-k-negative-numbers-using-prefix-sums-hash-map</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/851/count-subarrays-whose-sum-equals-k-negative-numbers-using-prefix-sums-hash-map</guid>
+      <category>DSA</category>
+      <pubDate>Tue, 01 Dec 2026 13:44:25 +0000</pubDate>
+      <description><![CDATA[<p>When an array contains negative numbers or zeroes, the standard sliding window (two-pointer) technique fails because subarray sums are non-monotonic: expanding a window might decrease the sum, and shrinking it...</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/851/count-subarrays-whose-sum-equals-k-negative-numbers-using-prefix-sums-hash-map">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>Why does Kadane&#x27;s Algorithm handle all-negative arrays cleanly when initialized to nums[0] instead of zero?</title>
+      <link>https://forum.a1lab.tech/post/850/kadane-s-algorithm-handle-all-negative-arrays-cleanly-initialized-nums-0-instead</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/850/kadane-s-algorithm-handle-all-negative-arrays-cleanly-initialized-nums-0-instead</guid>
+      <category>DSA</category>
+      <pubDate>Tue, 01 Dec 2026 13:43:51 +0000</pubDate>
+      <description><![CDATA[<p>Kadane&#x27;s Algorithm solves the Maximum Subarray Problem in linear time ($O(n)$) using dynamic programming. A classic edge case occurs when all numbers in the array are negative (e.g., [-5, -2, -8, -1]).</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/850/kadane-s-algorithm-handle-all-negative-arrays-cleanly-initialized-nums-0-instead">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>How do you find all unique triplets summing to zero in O(n^2) time without using extra hash set memory?</title>
+      <link>https://forum.a1lab.tech/post/849/find-all-unique-triplets-summing-zero-o-n-2-time-without-using-extra-hash-set-me</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/849/find-all-unique-triplets-summing-zero-o-n-2-time-without-using-extra-hash-set-me</guid>
+      <category>DSA</category>
+      <pubDate>Tue, 01 Dec 2026 13:33:35 +0000</pubDate>
+      <description><![CDATA[<p>To find all unique triplets $[a, b, c]$ such that $a + b + c = 0$ without using an auxiliary hash set to track duplicates, sort the array first and combine a fixed anchor pointer with a two-pointer sweep.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/849/find-all-unique-triplets-summing-zero-o-n-2-time-without-using-extra-hash-set-me">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>Why do some LLMs degrade in accuracy when relevant facts are placed in the middle of a long prompt (Lost in the Middle)?</title>
+      <link>https://forum.a1lab.tech/post/848/some-llms-degrade-accuracy-relevant-facts-placed-middle-long-prompt-lost-middle</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/848/some-llms-degrade-accuracy-relevant-facts-placed-middle-long-prompt-lost-middle</guid>
+      <category>AI &amp; LLM</category>
+      <pubDate>Tue, 01 Dec 2026 13:06:49 +0000</pubDate>
+      <description><![CDATA[<p>LLMs often pay strong attention to the start and end of a prompt while missing facts placed in the middle, which creates a U-shaped accuracy curve called Lost in the Middle.</p><p><strong>Category:</strong> AI &amp; LLM</p><p><a href="https://forum.a1lab.tech/post/848/some-llms-degrade-accuracy-relevant-facts-placed-middle-long-prompt-lost-middle">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
   </channel>
 </rss>
