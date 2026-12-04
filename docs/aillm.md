@@ -1,9 +1,15 @@
 # 📂 AI & LLM — A1Lab Developer Knowledge Base (Part 1/1)
 
-> Live Forum Category: **[AI & LLM on A1Lab Forum](https://forum.a1lab.tech/c/aillm)** | Guides in this part: **82** / **82** | Last Synced: `2026-12-03 14:00 UTC`
+> Live Forum Category: **[AI & LLM on A1Lab Forum](https://forum.a1lab.tech/c/aillm)** | Guides in this part: **85** / **85** | Last Synced: `2026-12-04 09:21 UTC`
 
 ---
 
+- **[How do you use DSPy signatures and optimizers to automatically tune prompts instead of manual trial-and-error?](https://forum.a1lab.tech/post/880/use-dspy-signatures-optimizers-automatically-tune-prompts-instead-manual-trial-e)** *(2026-12-03)*
+  > DSPy replaces manual prompt writing with clean Python code. You define what inputs and outputs you want using a Signature, and an Optimizer automatically tests and picks the best prompt instructions and...
+- **[How do you store and replay full LLM conversation trees with branching edits like ChatGPT?](https://forum.a1lab.tech/post/879/store-replay-full-llm-conversation-trees-branching-edits-like-chatgpt)** *(2026-12-03)*
+  > To store and replay branching chats like ChatGPT, save every message as a node in a tree instead of a flat list.
+- **[How do you implement multi-model voting (self-consistency) to improve accuracy on complex math and logic tasks?](https://forum.a1lab.tech/post/878/implement-multi-model-voting-self-consistency-improve-accuracy-complex-math-logi)** *(2026-12-03)*
+  > Multi-model voting (also called self-consistency) asks a few AI models the same math or logic question at the same time. Then, it picks the answer that gets the most votes.
 - **[Why do some LLMs degrade in accuracy when relevant facts are placed in the middle of a long prompt (Lost in the Middle)?](https://forum.a1lab.tech/post/848/some-llms-degrade-accuracy-relevant-facts-placed-middle-long-prompt-lost-middle)** *(2026-12-01)*
   > LLMs often pay strong attention to the start and end of a prompt while missing facts placed in the middle, which creates a U-shaped accuracy curve called Lost in the Middle.
 - **[How do you use Mistral Function Calling and JSON mode via their official TypeScript client?](https://forum.a1lab.tech/post/847/use-mistral-function-calling-json-mode-via-their-official-typescript-client)** *(2026-12-01)*

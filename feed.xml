@@ -6,7 +6,39 @@
     <atom:link href="https://raw.githubusercontent.com/mahmad786-cloud/a1lab-developer-knowledge-base/main/feed.xml" rel="self" type="application/rss+xml" />
     <description>Curated programming solutions, debugging guides, and system design discussions from A1Lab Developer Forum.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 14:00:07 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 09:21:38 +0000</lastBuildDate>
+    <item>
+      <title>How does Radix Sort handle negative integers and 64-bit IEEE-754 floating-point numbers in O(n) time?</title>
+      <link>https://forum.a1lab.tech/post/881/radix-sort-handle-negative-integers-64-bit-ieee-754-floating-point-numbers-o-n-t</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/881/radix-sort-handle-negative-integers-64-bit-ieee-754-floating-point-numbers-o-n-t</guid>
+      <category>DSA</category>
+      <pubDate>Fri, 04 Dec 2026 07:51:59 +0000</pubDate>
+      <description><![CDATA[<p>Question: How does Radix Sort handle negative integers and 64-bit IEEE-754 floating-point numbers in $O(n)$ time?</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/881/radix-sort-handle-negative-integers-64-bit-ieee-754-floating-point-numbers-o-n-t">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>How do you use DSPy signatures and optimizers to automatically tune prompts instead of manual trial-and-error?</title>
+      <link>https://forum.a1lab.tech/post/880/use-dspy-signatures-optimizers-automatically-tune-prompts-instead-manual-trial-e</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/880/use-dspy-signatures-optimizers-automatically-tune-prompts-instead-manual-trial-e</guid>
+      <category>AI &amp; LLM</category>
+      <pubDate>Thu, 03 Dec 2026 15:36:33 +0000</pubDate>
+      <description><![CDATA[<p>DSPy replaces manual prompt writing with clean Python code. You define what inputs and outputs you want using a Signature, and an Optimizer automatically tests and picks the best prompt instructions and...</p><p><strong>Category:</strong> AI &amp; LLM</p><p><a href="https://forum.a1lab.tech/post/880/use-dspy-signatures-optimizers-automatically-tune-prompts-instead-manual-trial-e">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>How do you store and replay full LLM conversation trees with branching edits like ChatGPT?</title>
+      <link>https://forum.a1lab.tech/post/879/store-replay-full-llm-conversation-trees-branching-edits-like-chatgpt</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/879/store-replay-full-llm-conversation-trees-branching-edits-like-chatgpt</guid>
+      <category>AI &amp; LLM</category>
+      <pubDate>Thu, 03 Dec 2026 14:55:36 +0000</pubDate>
+      <description><![CDATA[<p>To store and replay branching chats like ChatGPT, save every message as a node in a tree instead of a flat list.</p><p><strong>Category:</strong> AI &amp; LLM</p><p><a href="https://forum.a1lab.tech/post/879/store-replay-full-llm-conversation-trees-branching-edits-like-chatgpt">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>How do you implement multi-model voting (self-consistency) to improve accuracy on complex math and logic tasks?</title>
+      <link>https://forum.a1lab.tech/post/878/implement-multi-model-voting-self-consistency-improve-accuracy-complex-math-logi</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/878/implement-multi-model-voting-self-consistency-improve-accuracy-complex-math-logi</guid>
+      <category>AI &amp; LLM</category>
+      <pubDate>Thu, 03 Dec 2026 14:45:28 +0000</pubDate>
+      <description><![CDATA[<p>Multi-model voting (also called self-consistency) asks a few AI models the same math or logic question at the same time. Then, it picks the answer that gets the most votes.</p><p><strong>Category:</strong> AI &amp; LLM</p><p><a href="https://forum.a1lab.tech/post/878/implement-multi-model-voting-self-consistency-improve-accuracy-complex-math-logi">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
     <item>
       <title>How do you detect if a 9x9 Sudoku board is valid in a single pass using bitmasks instead of hash sets?</title>
       <link>https://forum.a1lab.tech/post/877/detect-if-9x9-sudoku-board-valid-single-pass-using-bitmasks-instead-hash-sets</link>
@@ -214,38 +246,6 @@
       <category>DSA</category>
       <pubDate>Tue, 01 Dec 2026 13:45:14 +0000</pubDate>
       <description><![CDATA[<p>The Boyer-Moore Majority Vote algorithm can be extended from the standard $&gt; \lfloor n/2 \rfloor$ problem to identify elements appearing strictly more than $\lfloor n/k \rfloor$ times.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/852/boyer-moore-majority-voting-find-elements-appearing-more-than-n-3-times-o-1-auxi">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you count subarrays whose sum equals K with negative numbers using prefix sums and a hash map?</title>
-      <link>https://forum.a1lab.tech/post/851/count-subarrays-whose-sum-equals-k-negative-numbers-using-prefix-sums-hash-map</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/851/count-subarrays-whose-sum-equals-k-negative-numbers-using-prefix-sums-hash-map</guid>
-      <category>DSA</category>
-      <pubDate>Tue, 01 Dec 2026 13:44:25 +0000</pubDate>
-      <description><![CDATA[<p>When an array contains negative numbers or zeroes, the standard sliding window (two-pointer) technique fails because subarray sums are non-monotonic: expanding a window might decrease the sum, and shrinking it...</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/851/count-subarrays-whose-sum-equals-k-negative-numbers-using-prefix-sums-hash-map">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>Why does Kadane&#x27;s Algorithm handle all-negative arrays cleanly when initialized to nums[0] instead of zero?</title>
-      <link>https://forum.a1lab.tech/post/850/kadane-s-algorithm-handle-all-negative-arrays-cleanly-initialized-nums-0-instead</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/850/kadane-s-algorithm-handle-all-negative-arrays-cleanly-initialized-nums-0-instead</guid>
-      <category>DSA</category>
-      <pubDate>Tue, 01 Dec 2026 13:43:51 +0000</pubDate>
-      <description><![CDATA[<p>Kadane&#x27;s Algorithm solves the Maximum Subarray Problem in linear time ($O(n)$) using dynamic programming. A classic edge case occurs when all numbers in the array are negative (e.g., [-5, -2, -8, -1]).</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/850/kadane-s-algorithm-handle-all-negative-arrays-cleanly-initialized-nums-0-instead">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you find all unique triplets summing to zero in O(n^2) time without using extra hash set memory?</title>
-      <link>https://forum.a1lab.tech/post/849/find-all-unique-triplets-summing-zero-o-n-2-time-without-using-extra-hash-set-me</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/849/find-all-unique-triplets-summing-zero-o-n-2-time-without-using-extra-hash-set-me</guid>
-      <category>DSA</category>
-      <pubDate>Tue, 01 Dec 2026 13:33:35 +0000</pubDate>
-      <description><![CDATA[<p>To find all unique triplets $[a, b, c]$ such that $a + b + c = 0$ without using an auxiliary hash set to track duplicates, sort the array first and combine a fixed anchor pointer with a two-pointer sweep.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/849/find-all-unique-triplets-summing-zero-o-n-2-time-without-using-extra-hash-set-me">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>Why do some LLMs degrade in accuracy when relevant facts are placed in the middle of a long prompt (Lost in the Middle)?</title>
-      <link>https://forum.a1lab.tech/post/848/some-llms-degrade-accuracy-relevant-facts-placed-middle-long-prompt-lost-middle</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/848/some-llms-degrade-accuracy-relevant-facts-placed-middle-long-prompt-lost-middle</guid>
-      <category>AI &amp; LLM</category>
-      <pubDate>Tue, 01 Dec 2026 13:06:49 +0000</pubDate>
-      <description><![CDATA[<p>LLMs often pay strong attention to the start and end of a prompt while missing facts placed in the middle, which creates a U-shaped accuracy curve called Lost in the Middle.</p><p><strong>Category:</strong> AI &amp; LLM</p><p><a href="https://forum.a1lab.tech/post/848/some-llms-degrade-accuracy-relevant-facts-placed-middle-long-prompt-lost-middle">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
   </channel>
 </rss>

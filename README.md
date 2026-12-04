@@ -2,16 +2,16 @@
 
 An automatically synchronized technical index of actionable programming solutions, code examples, and developer discussions published on **[A1Lab Developer Forum](https://forum.a1lab.tech)** (part of the **[A1Lab Ecosystem](https://a1lab.tech)**).
 
-[![Explore Forum](https://img.shields.io/badge/A1Lab_Forum-forum.a1lab.tech-04AA6D?style=flat-square)](https://forum.a1lab.tech) [![Courses & Tools](https://img.shields.io/badge/Main_Platform-a1lab.tech-111827?style=flat-square)](https://a1lab.tech) [![Indexed Guides](https://img.shields.io/badge/Indexed_Guides-866-0A66C2?style=flat-square)](https://forum.a1lab.tech)
+[![Explore Forum](https://img.shields.io/badge/A1Lab_Forum-forum.a1lab.tech-04AA6D?style=flat-square)](https://forum.a1lab.tech) [![Courses & Tools](https://img.shields.io/badge/Main_Platform-a1lab.tech-111827?style=flat-square)](https://a1lab.tech) [![Indexed Guides](https://img.shields.io/badge/Indexed_Guides-870-0A66C2?style=flat-square)](https://forum.a1lab.tech)
 
-> **Auto-Synced Every 6 Hours** | Last Updated: `2026-12-03 14:00 UTC` | Full runnable code & discussions: [https://forum.a1lab.tech](https://forum.a1lab.tech)
+> **Auto-Synced Every 6 Hours** | Last Updated: `2026-12-04 09:21 UTC` | Full runnable code & discussions: [https://forum.a1lab.tech](https://forum.a1lab.tech)
 
 ---
 
 ## 📌 Complete Knowledge Base Archives
 
-- **AI & LLM (82 Guides):** [Part 1](docs/aillm.md) — [Live Forum](https://forum.a1lab.tech/c/aillm)
-- **DSA (29 Guides):** [Part 1](docs/dsa.md) — [Live Forum](https://forum.a1lab.tech/c/dsa)
+- **AI & LLM (85 Guides):** [Part 1](docs/aillm.md) — [Live Forum](https://forum.a1lab.tech/c/aillm)
+- **DSA (30 Guides):** [Part 1](docs/dsa.md) — [Live Forum](https://forum.a1lab.tech/c/dsa)
 - **JavaScript (358 Guides):** [Part 1](docs/javascript.md) — [Live Forum](https://forum.a1lab.tech/c/javascript)
 - **Python (350 Guides):** [Part 1](docs/python.md) — [Live Forum](https://forum.a1lab.tech/c/python)
 - **SQL (47 Guides):** [Part 1](docs/sql.md) — [Live Forum](https://forum.a1lab.tech/c/sql)
@@ -20,6 +20,10 @@ An automatically synchronized technical index of actionable programming solution
 
 ## 🆕 Latest 25 Published Technical Guides
 
+- **[How does Radix Sort handle negative integers and 64-bit IEEE-754 floating-point numbers in O(n) time?](https://forum.a1lab.tech/post/881/radix-sort-handle-negative-integers-64-bit-ieee-754-floating-point-numbers-o-n-t)** — *DSA* (`2026-12-04`)
+- **[How do you use DSPy signatures and optimizers to automatically tune prompts instead of manual trial-and-error?](https://forum.a1lab.tech/post/880/use-dspy-signatures-optimizers-automatically-tune-prompts-instead-manual-trial-e)** — *AI & LLM* (`2026-12-03`)
+- **[How do you store and replay full LLM conversation trees with branching edits like ChatGPT?](https://forum.a1lab.tech/post/879/store-replay-full-llm-conversation-trees-branching-edits-like-chatgpt)** — *AI & LLM* (`2026-12-03`)
+- **[How do you implement multi-model voting (self-consistency) to improve accuracy on complex math and logic tasks?](https://forum.a1lab.tech/post/878/implement-multi-model-voting-self-consistency-improve-accuracy-complex-math-logi)** — *AI & LLM* (`2026-12-03`)
 - **[How do you detect if a 9x9 Sudoku board is valid in a single pass using bitmasks instead of hash sets?](https://forum.a1lab.tech/post/877/detect-if-9x9-sudoku-board-valid-single-pass-using-bitmasks-instead-hash-sets)** — *DSA* (`2026-12-01`)
 - **[How do you find the longest well-performing interval where tiring days strictly exceed non-tiring days?](https://forum.a1lab.tech/post/876/find-longest-well-performing-interval-tiring-days-strictly-exceed-non-tiring-day)** — *DSA* (`2026-12-01`)
 - **[How do you rearrange positive and negative integers alternately while preserving relative order?](https://forum.a1lab.tech/post/875/rearrange-positive-negative-integers-alternately-while-preserving-relative-order)** — *DSA* (`2026-12-01`)
@@ -41,17 +45,19 @@ An automatically synchronized technical index of actionable programming solution
 - **[How do you rotate an n x n matrix 90 degrees clockwise in-place using transpose and row reversal?](https://forum.a1lab.tech/post/859/rotate-n-x-n-matrix-90-degrees-clockwise-place-using-transpose-row-reversal)** — *DSA* (`2026-12-01`)
 - **[How do you use a difference array to apply thousands of range increment updates in O(1) per update?](https://forum.a1lab.tech/post/858/use-difference-array-apply-thousands-range-increment-updates-o-1-per-update)** — *DSA* (`2026-12-01`)
 - **[How do you implement a 2D prefix sum matrix to answer submatrix range sum queries in O(1) time?](https://forum.a1lab.tech/post/857/implement-2d-prefix-sum-matrix-answer-submatrix-range-sum-queries-o-1-time)** — *DSA* (`2026-12-01`)
-- **[Why does finding the longest consecutive sequence take O(n) time with a hash set despite nested while loops?](https://forum.a1lab.tech/post/856/finding-longest-consecutive-sequence-take-o-n-time-hash-set-despite-nested-while)** — *DSA* (`2026-12-01`)
-- **[How do you group anagrams in O(n * k) time using character frequency tuples instead of sorting each string?](https://forum.a1lab.tech/post/855/group-anagrams-o-n-k-time-using-character-frequency-tuples-instead-sorting-each)** — *DSA* (`2026-12-01`)
-- **[How do you compute product of array except self without division while avoiding integer overflow?](https://forum.a1lab.tech/post/854/compute-product-array-except-self-without-division-while-avoiding-integer-overfl)** — *DSA* (`2026-12-01`)
-- **[How do you find the first missing positive integer in an unsorted array in O(n) time using cyclic index placement?](https://forum.a1lab.tech/post/853/find-first-missing-positive-integer-unsorted-array-o-n-time-using-cyclic-index-p)** — *DSA* (`2026-12-01`)
 
 ---
 
 ## 📂 AI & LLM
 
-View all **82 guides** in **[docs/aillm.md](docs/aillm.md)** or live on **[AI & LLM Forum](https://forum.a1lab.tech/c/aillm)**:
+View all **85 guides** in **[docs/aillm.md](docs/aillm.md)** or live on **[AI & LLM Forum](https://forum.a1lab.tech/c/aillm)**:
 
+- **[How do you use DSPy signatures and optimizers to automatically tune prompts instead of manual trial-and-error?](https://forum.a1lab.tech/post/880/use-dspy-signatures-optimizers-automatically-tune-prompts-instead-manual-trial-e)** *(2026-12-03)*
+  > DSPy replaces manual prompt writing with clean Python code. You define what inputs and outputs you want using a Signature, and an Optimizer automatically tests and picks the best prompt instructions and...
+- **[How do you store and replay full LLM conversation trees with branching edits like ChatGPT?](https://forum.a1lab.tech/post/879/store-replay-full-llm-conversation-trees-branching-edits-like-chatgpt)** *(2026-12-03)*
+  > To store and replay branching chats like ChatGPT, save every message as a node in a tree instead of a flat list.
+- **[How do you implement multi-model voting (self-consistency) to improve accuracy on complex math and logic tasks?](https://forum.a1lab.tech/post/878/implement-multi-model-voting-self-consistency-improve-accuracy-complex-math-logi)** *(2026-12-03)*
+  > Multi-model voting (also called self-consistency) asks a few AI models the same math or logic question at the same time. Then, it picks the answer that gets the most votes.
 - **[Why do some LLMs degrade in accuracy when relevant facts are placed in the middle of a long prompt (Lost in the Middle)?](https://forum.a1lab.tech/post/848/some-llms-degrade-accuracy-relevant-facts-placed-middle-long-prompt-lost-middle)** *(2026-12-01)*
   > LLMs often pay strong attention to the start and end of a prompt while missing facts placed in the middle, which creates a U-shaped accuracy curve called Lost in the Middle.
 - **[How do you use Mistral Function Calling and JSON mode via their official TypeScript client?](https://forum.a1lab.tech/post/847/use-mistral-function-calling-json-mode-via-their-official-typescript-client)** *(2026-12-01)*
@@ -86,17 +92,13 @@ View all **82 guides** in **[docs/aillm.md](docs/aillm.md)** or live on **[AI & 
   > Vision LLMs can read scanned invoices well, but they can still misread small numbers, tax rows, or totals.
 - **[Why do stop sequences sometimes get included or partially leaked in streaming responses and how do you trim them?](https://forum.a1lab.tech/post/598/stop-sequences-sometimes-get-included-partially-leaked-streaming-responses-trim)** *(2026-11-29)*
   > 1. Keep explanations brief: Each section will explain the core idea in 1 or 2 short lines.
-- **[How do you use Groq or Cerebras inference APIs for sub-200ms voice assistant response latency?](https://forum.a1lab.tech/post/593/use-groq-cerebras-inference-apis-sub-200ms-voice-assistant-response-latency)** *(2026-11-29)*
-  > Hitting sub-200ms end-to-end voice turn latency (from user speech end / turn detection to first audible TTS audio) requires treating ultra-fast LLM inference on Groq or Cerebras as only one slice of a...
-- **[How do you configure HTTP/2 connection pooling in Python httpx for high concurrency async OpenAI requests?](https://forum.a1lab.tech/post/589/configure-http-2-connection-pooling-python-httpx-high-concurrency-async-openai-r)** *(2026-11-29)*
-  > In Python async workloads against OpenAI, configuring HTTP/2 connection pooling in httpx (AsyncClient / httpx.Limits) lets multiple concurrent requests multiplex over established TCP/TLS connections rather...
-- **[What is the most reliable way to ask an LLM to return diffs or unified patches for large source code files?](https://forum.a1lab.tech/post/587/most-reliable-way-ask-llm-return-diffs-unified-patches-large-source-code-files)** *(2026-11-29)*
-  > Asking an LLM to generate raw standard unified diffs (@@ -start,count +start,count @@) for large source files frequently breaks git apply or patch because LLMs struggle with exact line counting, hunk length...
 
 ## 📂 DSA
 
-View all **29 guides** in **[docs/dsa.md](docs/dsa.md)** or live on **[DSA Forum](https://forum.a1lab.tech/c/dsa)**:
+View all **30 guides** in **[docs/dsa.md](docs/dsa.md)** or live on **[DSA Forum](https://forum.a1lab.tech/c/dsa)**:
 
+- **[How does Radix Sort handle negative integers and 64-bit IEEE-754 floating-point numbers in O(n) time?](https://forum.a1lab.tech/post/881/radix-sort-handle-negative-integers-64-bit-ieee-754-floating-point-numbers-o-n-t)** *(2026-12-04)*
+  > Question: How does Radix Sort handle negative integers and 64-bit IEEE-754 floating-point numbers in $O(n)$ time?
 - **[How do you detect if a 9x9 Sudoku board is valid in a single pass using bitmasks instead of hash sets?](https://forum.a1lab.tech/post/877/detect-if-9x9-sudoku-board-valid-single-pass-using-bitmasks-instead-hash-sets)** *(2026-12-01)*
   > Jab aap 9x9 Sudoku board validate karte hain, to aam taur par log 9 row sets, 9 column sets, aur 9 box sets banate hain.
 - **[How do you find the longest well-performing interval where tiring days strictly exceed non-tiring days?](https://forum.a1lab.tech/post/876/find-longest-well-performing-interval-tiring-days-strictly-exceed-non-tiring-day)** *(2026-12-01)*
@@ -135,8 +137,6 @@ View all **29 guides** in **[docs/dsa.md](docs/dsa.md)** or live on **[DSA Forum
   > The Set Matrix Zeroes problem requires setting an entire row and column to zero whenever a cell contains 0, operating on an $m \times n$ matrix.
 - **[How do you rotate an n x n matrix 90 degrees clockwise in-place using transpose and row reversal?](https://forum.a1lab.tech/post/859/rotate-n-x-n-matrix-90-degrees-clockwise-place-using-transpose-row-reversal)** *(2026-12-01)*
   > Rotating an $n \times n$ 2D matrix clockwise by $90^\circ$ requires moving each element at coordinate $(r, c)$ to the new coordinate $(c, n - 1 - r)$.
-- **[How do you use a difference array to apply thousands of range increment updates in O(1) per update?](https://forum.a1lab.tech/post/858/use-difference-array-apply-thousands-range-increment-updates-o-1-per-update)** *(2026-12-01)*
-  > Applying $Q$ range additions of the form $\text{add}(L, R, V)$ directly across an array of size $N$ takes $O(Q \cdot N)$ time, which becomes prohibitively slow when $Q$ and $N$ reach $10^5$.
 
 ## 📂 JavaScript
 
