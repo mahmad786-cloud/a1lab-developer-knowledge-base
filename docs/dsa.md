@@ -1,9 +1,17 @@
 # 📂 DSA — A1Lab Developer Knowledge Base (Part 1/1)
 
-> Live Forum Category: **[DSA on A1Lab Forum](https://forum.a1lab.tech/c/dsa)** | Guides in this part: **30** / **30** | Last Synced: `2026-12-04 09:21 UTC`
+> Live Forum Category: **[DSA on A1Lab Forum](https://forum.a1lab.tech/c/dsa)** | Guides in this part: **34** / **34** | Last Synced: `2026-12-04 19:59 UTC`
 
 ---
 
+- **[How do you find all leaders in an array (elements greater than all elements to their right) in a single right-to-left scan](https://forum.a1lab.tech/post/885/find-all-leaders-array-elements-greater-than-all-elements-their-right-single-rig)** *(2026-12-04)*
+  > Question: How do you find all leaders in an array (elements greater than all elements to their right) in a single right-to-left scan?
+- **[How do you encode and decode a list of arbitrary strings containing delimiters without escaping ambiguities](https://forum.a1lab.tech/post/884/encode-decode-list-arbitrary-strings-containing-delimiters-without-escaping-ambi)** *(2026-12-04)*
+  > Question: How do you encode and decode a list of arbitrary strings containing delimiters without escaping ambiguities?
+- **[How do you compute the H-Index of a researcher in O(n) time using bucket counting sort instead of O(n log n) sorting?](https://forum.a1lab.tech/post/883/compute-h-index-researcher-o-n-time-using-bucket-counting-sort-instead-o-n-log-n)** *(2026-12-04)*
+  > Question: How do you compute the H-Index of a researcher in $O(n)$ time using bucket counting sort instead of $O(n \log n)$ sorting?
+- **[How do you find the minimum number of swaps required to group all 1s together in a circular binary array?](https://forum.a1lab.tech/post/882/find-minimum-number-swaps-required-group-all-1s-together-circular-binary-array)** *(2026-12-04)*
+  > Question: How do you find the minimum number of swaps required to group all 1s together in a circular binary array?
 - **[How does Radix Sort handle negative integers and 64-bit IEEE-754 floating-point numbers in O(n) time?](https://forum.a1lab.tech/post/881/radix-sort-handle-negative-integers-64-bit-ieee-754-floating-point-numbers-o-n-t)** *(2026-12-04)*
   > Question: How does Radix Sort handle negative integers and 64-bit IEEE-754 floating-point numbers in $O(n)$ time?
 - **[How do you detect if a 9x9 Sudoku board is valid in a single pass using bitmasks instead of hash sets?](https://forum.a1lab.tech/post/877/detect-if-9x9-sudoku-board-valid-single-pass-using-bitmasks-instead-hash-sets)** *(2026-12-01)*

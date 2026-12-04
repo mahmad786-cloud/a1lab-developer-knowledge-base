@@ -6,7 +6,55 @@
     <atom:link href="https://raw.githubusercontent.com/mahmad786-cloud/a1lab-developer-knowledge-base/main/feed.xml" rel="self" type="application/rss+xml" />
     <description>Curated programming solutions, debugging guides, and system design discussions from A1Lab Developer Forum.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 09:21:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 19:59:14 +0000</lastBuildDate>
+    <item>
+      <title>What is constrained decoding with finite-state machines and how does it eliminate JSON syntax errors completely?</title>
+      <link>https://forum.a1lab.tech/post/887/constrained-decoding-finite-state-machines-eliminate-json-syntax-errors-complete</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/887/constrained-decoding-finite-state-machines-eliminate-json-syntax-errors-complete</guid>
+      <category>AI &amp; LLM</category>
+      <pubDate>Fri, 04 Dec 2026 17:47:40 +0000</pubDate>
+      <description><![CDATA[<p>Constrained decoding with a finite-state machine (FSM) forces an LLM to only pick valid next tokens that match a JSON schema.</p><p><strong>Category:</strong> AI &amp; LLM</p><p><a href="https://forum.a1lab.tech/post/887/constrained-decoding-finite-state-machines-eliminate-json-syntax-errors-complete">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>How do you handle CORS, authentication, and token budgets when exposing an LLM proxy endpoint to mobile apps?</title>
+      <link>https://forum.a1lab.tech/post/886/handle-cors-authentication-token-budgets-exposing-llm-proxy-endpoint-mobile-apps</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/886/handle-cors-authentication-token-budgets-exposing-llm-proxy-endpoint-mobile-apps</guid>
+      <category>AI &amp; LLM</category>
+      <pubDate>Fri, 04 Dec 2026 15:54:23 +0000</pubDate>
+      <description><![CDATA[<p>Mobile apps should never store your real LLM API key inside the app, because anyone can decompile the app and steal it.</p><p><strong>Category:</strong> AI &amp; LLM</p><p><a href="https://forum.a1lab.tech/post/886/handle-cors-authentication-token-budgets-exposing-llm-proxy-endpoint-mobile-apps">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>How do you find all leaders in an array (elements greater than all elements to their right) in a single right-to-left scan</title>
+      <link>https://forum.a1lab.tech/post/885/find-all-leaders-array-elements-greater-than-all-elements-their-right-single-rig</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/885/find-all-leaders-array-elements-greater-than-all-elements-their-right-single-rig</guid>
+      <category>DSA</category>
+      <pubDate>Fri, 04 Dec 2026 13:31:42 +0000</pubDate>
+      <description><![CDATA[<p>Question: How do you find all leaders in an array (elements greater than all elements to their right) in a single right-to-left scan?</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/885/find-all-leaders-array-elements-greater-than-all-elements-their-right-single-rig">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>How do you encode and decode a list of arbitrary strings containing delimiters without escaping ambiguities</title>
+      <link>https://forum.a1lab.tech/post/884/encode-decode-list-arbitrary-strings-containing-delimiters-without-escaping-ambi</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/884/encode-decode-list-arbitrary-strings-containing-delimiters-without-escaping-ambi</guid>
+      <category>DSA</category>
+      <pubDate>Fri, 04 Dec 2026 13:28:40 +0000</pubDate>
+      <description><![CDATA[<p>Question: How do you encode and decode a list of arbitrary strings containing delimiters without escaping ambiguities?</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/884/encode-decode-list-arbitrary-strings-containing-delimiters-without-escaping-ambi">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>How do you compute the H-Index of a researcher in O(n) time using bucket counting sort instead of O(n log n) sorting?</title>
+      <link>https://forum.a1lab.tech/post/883/compute-h-index-researcher-o-n-time-using-bucket-counting-sort-instead-o-n-log-n</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/883/compute-h-index-researcher-o-n-time-using-bucket-counting-sort-instead-o-n-log-n</guid>
+      <category>DSA</category>
+      <pubDate>Fri, 04 Dec 2026 13:25:25 +0000</pubDate>
+      <description><![CDATA[<p>Question: How do you compute the H-Index of a researcher in $O(n)$ time using bucket counting sort instead of $O(n \log n)$ sorting?</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/883/compute-h-index-researcher-o-n-time-using-bucket-counting-sort-instead-o-n-log-n">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>How do you find the minimum number of swaps required to group all 1s together in a circular binary array?</title>
+      <link>https://forum.a1lab.tech/post/882/find-minimum-number-swaps-required-group-all-1s-together-circular-binary-array</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/882/find-minimum-number-swaps-required-group-all-1s-together-circular-binary-array</guid>
+      <category>DSA</category>
+      <pubDate>Fri, 04 Dec 2026 13:19:35 +0000</pubDate>
+      <description><![CDATA[<p>Question: How do you find the minimum number of swaps required to group all 1s together in a circular binary array?</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/882/find-minimum-number-swaps-required-group-all-1s-together-circular-binary-array">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
     <item>
       <title>How does Radix Sort handle negative integers and 64-bit IEEE-754 floating-point numbers in O(n) time?</title>
       <link>https://forum.a1lab.tech/post/881/radix-sort-handle-negative-integers-64-bit-ieee-754-floating-point-numbers-o-n-t</link>
@@ -198,54 +246,6 @@
       <category>DSA</category>
       <pubDate>Tue, 01 Dec 2026 13:50:07 +0000</pubDate>
       <description><![CDATA[<p>Applying $Q$ range additions of the form $\text{add}(L, R, V)$ directly across an array of size $N$ takes $O(Q \cdot N)$ time, which becomes prohibitively slow when $Q$ and $N$ reach $10^5$.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/858/use-difference-array-apply-thousands-range-increment-updates-o-1-per-update">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you implement a 2D prefix sum matrix to answer submatrix range sum queries in O(1) time?</title>
-      <link>https://forum.a1lab.tech/post/857/implement-2d-prefix-sum-matrix-answer-submatrix-range-sum-queries-o-1-time</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/857/implement-2d-prefix-sum-matrix-answer-submatrix-range-sum-queries-o-1-time</guid>
-      <category>DSA</category>
-      <pubDate>Tue, 01 Dec 2026 13:49:25 +0000</pubDate>
-      <description><![CDATA[<p>Answering submatrix sum queries naively by iterating over cells takes $O(R \cdot C)$ time per query, where $R$ and $C$ are the submatrix row and column dimensions.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/857/implement-2d-prefix-sum-matrix-answer-submatrix-range-sum-queries-o-1-time">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>Why does finding the longest consecutive sequence take O(n) time with a hash set despite nested while loops?</title>
-      <link>https://forum.a1lab.tech/post/856/finding-longest-consecutive-sequence-take-o-n-time-hash-set-despite-nested-while</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/856/finding-longest-consecutive-sequence-take-o-n-time-hash-set-despite-nested-while</guid>
-      <category>DSA</category>
-      <pubDate>Tue, 01 Dec 2026 13:48:02 +0000</pubDate>
-      <description><![CDATA[<p>The Longest Consecutive Sequence problem asks for the length of the longest run of consecutive integers (e.g., [100, 4, 200, 1, 3, 2] yields 4 for [1, 2, 3, 4]) in an unsorted array.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/856/finding-longest-consecutive-sequence-take-o-n-time-hash-set-despite-nested-while">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you group anagrams in O(n * k) time using character frequency tuples instead of sorting each string?</title>
-      <link>https://forum.a1lab.tech/post/855/group-anagrams-o-n-k-time-using-character-frequency-tuples-instead-sorting-each</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/855/group-anagrams-o-n-k-time-using-character-frequency-tuples-instead-sorting-each</guid>
-      <category>DSA</category>
-      <pubDate>Tue, 01 Dec 2026 13:47:20 +0000</pubDate>
-      <description><![CDATA[<p>The standard approach to grouping anagrams sorts each word of length $k$, producing an $O(n \cdot k \log k)$ runtime across $n$ strings.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/855/group-anagrams-o-n-k-time-using-character-frequency-tuples-instead-sorting-each">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you compute product of array except self without division while avoiding integer overflow?</title>
-      <link>https://forum.a1lab.tech/post/854/compute-product-array-except-self-without-division-while-avoiding-integer-overfl</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/854/compute-product-array-except-self-without-division-while-avoiding-integer-overfl</guid>
-      <category>DSA</category>
-      <pubDate>Tue, 01 Dec 2026 13:46:36 +0000</pubDate>
-      <description><![CDATA[<p>The problem requires constructing an array result of length $n$ such that result[i] is equal to the product of all elements of nums except nums[i], without using division and in $O(n)$ time.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/854/compute-product-array-except-self-without-division-while-avoiding-integer-overfl">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you find the first missing positive integer in an unsorted array in O(n) time using cyclic index placement?</title>
-      <link>https://forum.a1lab.tech/post/853/find-first-missing-positive-integer-unsorted-array-o-n-time-using-cyclic-index-p</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/853/find-first-missing-positive-integer-unsorted-array-o-n-time-using-cyclic-index-p</guid>
-      <category>DSA</category>
-      <pubDate>Tue, 01 Dec 2026 13:46:00 +0000</pubDate>
-      <description><![CDATA[<p>The First Missing Positive problem asks for the smallest positive integer ($1, 2, 3, \dots$) missing from an unsorted array of size $n$.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/853/find-first-missing-positive-integer-unsorted-array-o-n-time-using-cyclic-index-p">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How does Boyer-Moore Majority Voting find elements appearing more than n/3 times in O(1) auxiliary space?</title>
-      <link>https://forum.a1lab.tech/post/852/boyer-moore-majority-voting-find-elements-appearing-more-than-n-3-times-o-1-auxi</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/852/boyer-moore-majority-voting-find-elements-appearing-more-than-n-3-times-o-1-auxi</guid>
-      <category>DSA</category>
-      <pubDate>Tue, 01 Dec 2026 13:45:14 +0000</pubDate>
-      <description><![CDATA[<p>The Boyer-Moore Majority Vote algorithm can be extended from the standard $&gt; \lfloor n/2 \rfloor$ problem to identify elements appearing strictly more than $\lfloor n/k \rfloor$ times.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/852/boyer-moore-majority-voting-find-elements-appearing-more-than-n-3-times-o-1-auxi">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
   </channel>
 </rss>

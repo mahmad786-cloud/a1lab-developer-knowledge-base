@@ -1,9 +1,13 @@
 # 📂 AI & LLM — A1Lab Developer Knowledge Base (Part 1/1)
 
-> Live Forum Category: **[AI & LLM on A1Lab Forum](https://forum.a1lab.tech/c/aillm)** | Guides in this part: **85** / **85** | Last Synced: `2026-12-04 09:21 UTC`
+> Live Forum Category: **[AI & LLM on A1Lab Forum](https://forum.a1lab.tech/c/aillm)** | Guides in this part: **87** / **87** | Last Synced: `2026-12-04 19:59 UTC`
 
 ---
 
+- **[What is constrained decoding with finite-state machines and how does it eliminate JSON syntax errors completely?](https://forum.a1lab.tech/post/887/constrained-decoding-finite-state-machines-eliminate-json-syntax-errors-complete)** *(2026-12-04)*
+  > Constrained decoding with a finite-state machine (FSM) forces an LLM to only pick valid next tokens that match a JSON schema.
+- **[How do you handle CORS, authentication, and token budgets when exposing an LLM proxy endpoint to mobile apps?](https://forum.a1lab.tech/post/886/handle-cors-authentication-token-budgets-exposing-llm-proxy-endpoint-mobile-apps)** *(2026-12-04)*
+  > Mobile apps should never store your real LLM API key inside the app, because anyone can decompile the app and steal it.
 - **[How do you use DSPy signatures and optimizers to automatically tune prompts instead of manual trial-and-error?](https://forum.a1lab.tech/post/880/use-dspy-signatures-optimizers-automatically-tune-prompts-instead-manual-trial-e)** *(2026-12-03)*
   > DSPy replaces manual prompt writing with clean Python code. You define what inputs and outputs you want using a Signature, and an Optimizer automatically tests and picks the best prompt instructions and...
 - **[How do you store and replay full LLM conversation trees with branching edits like ChatGPT?](https://forum.a1lab.tech/post/879/store-replay-full-llm-conversation-trees-branching-edits-like-chatgpt)** *(2026-12-03)*

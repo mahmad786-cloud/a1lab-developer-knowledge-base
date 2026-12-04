@@ -2,16 +2,16 @@
 
 An automatically synchronized technical index of actionable programming solutions, code examples, and developer discussions published on **[A1Lab Developer Forum](https://forum.a1lab.tech)** (part of the **[A1Lab Ecosystem](https://a1lab.tech)**).
 
-[![Explore Forum](https://img.shields.io/badge/A1Lab_Forum-forum.a1lab.tech-04AA6D?style=flat-square)](https://forum.a1lab.tech) [![Courses & Tools](https://img.shields.io/badge/Main_Platform-a1lab.tech-111827?style=flat-square)](https://a1lab.tech) [![Indexed Guides](https://img.shields.io/badge/Indexed_Guides-870-0A66C2?style=flat-square)](https://forum.a1lab.tech)
+[![Explore Forum](https://img.shields.io/badge/A1Lab_Forum-forum.a1lab.tech-04AA6D?style=flat-square)](https://forum.a1lab.tech) [![Courses & Tools](https://img.shields.io/badge/Main_Platform-a1lab.tech-111827?style=flat-square)](https://a1lab.tech) [![Indexed Guides](https://img.shields.io/badge/Indexed_Guides-876-0A66C2?style=flat-square)](https://forum.a1lab.tech)
 
-> **Auto-Synced Every 6 Hours** | Last Updated: `2026-12-04 09:21 UTC` | Full runnable code & discussions: [https://forum.a1lab.tech](https://forum.a1lab.tech)
+> **Auto-Synced Every 6 Hours** | Last Updated: `2026-12-04 19:59 UTC` | Full runnable code & discussions: [https://forum.a1lab.tech](https://forum.a1lab.tech)
 
 ---
 
 ## 📌 Complete Knowledge Base Archives
 
-- **AI & LLM (85 Guides):** [Part 1](docs/aillm.md) — [Live Forum](https://forum.a1lab.tech/c/aillm)
-- **DSA (30 Guides):** [Part 1](docs/dsa.md) — [Live Forum](https://forum.a1lab.tech/c/dsa)
+- **AI & LLM (87 Guides):** [Part 1](docs/aillm.md) — [Live Forum](https://forum.a1lab.tech/c/aillm)
+- **DSA (34 Guides):** [Part 1](docs/dsa.md) — [Live Forum](https://forum.a1lab.tech/c/dsa)
 - **JavaScript (358 Guides):** [Part 1](docs/javascript.md) — [Live Forum](https://forum.a1lab.tech/c/javascript)
 - **Python (350 Guides):** [Part 1](docs/python.md) — [Live Forum](https://forum.a1lab.tech/c/python)
 - **SQL (47 Guides):** [Part 1](docs/sql.md) — [Live Forum](https://forum.a1lab.tech/c/sql)
@@ -20,6 +20,12 @@ An automatically synchronized technical index of actionable programming solution
 
 ## 🆕 Latest 25 Published Technical Guides
 
+- **[What is constrained decoding with finite-state machines and how does it eliminate JSON syntax errors completely?](https://forum.a1lab.tech/post/887/constrained-decoding-finite-state-machines-eliminate-json-syntax-errors-complete)** — *AI & LLM* (`2026-12-04`)
+- **[How do you handle CORS, authentication, and token budgets when exposing an LLM proxy endpoint to mobile apps?](https://forum.a1lab.tech/post/886/handle-cors-authentication-token-budgets-exposing-llm-proxy-endpoint-mobile-apps)** — *AI & LLM* (`2026-12-04`)
+- **[How do you find all leaders in an array (elements greater than all elements to their right) in a single right-to-left scan](https://forum.a1lab.tech/post/885/find-all-leaders-array-elements-greater-than-all-elements-their-right-single-rig)** — *DSA* (`2026-12-04`)
+- **[How do you encode and decode a list of arbitrary strings containing delimiters without escaping ambiguities](https://forum.a1lab.tech/post/884/encode-decode-list-arbitrary-strings-containing-delimiters-without-escaping-ambi)** — *DSA* (`2026-12-04`)
+- **[How do you compute the H-Index of a researcher in O(n) time using bucket counting sort instead of O(n log n) sorting?](https://forum.a1lab.tech/post/883/compute-h-index-researcher-o-n-time-using-bucket-counting-sort-instead-o-n-log-n)** — *DSA* (`2026-12-04`)
+- **[How do you find the minimum number of swaps required to group all 1s together in a circular binary array?](https://forum.a1lab.tech/post/882/find-minimum-number-swaps-required-group-all-1s-together-circular-binary-array)** — *DSA* (`2026-12-04`)
 - **[How does Radix Sort handle negative integers and 64-bit IEEE-754 floating-point numbers in O(n) time?](https://forum.a1lab.tech/post/881/radix-sort-handle-negative-integers-64-bit-ieee-754-floating-point-numbers-o-n-t)** — *DSA* (`2026-12-04`)
 - **[How do you use DSPy signatures and optimizers to automatically tune prompts instead of manual trial-and-error?](https://forum.a1lab.tech/post/880/use-dspy-signatures-optimizers-automatically-tune-prompts-instead-manual-trial-e)** — *AI & LLM* (`2026-12-03`)
 - **[How do you store and replay full LLM conversation trees with branching edits like ChatGPT?](https://forum.a1lab.tech/post/879/store-replay-full-llm-conversation-trees-branching-edits-like-chatgpt)** — *AI & LLM* (`2026-12-03`)
@@ -39,19 +45,17 @@ An automatically synchronized technical index of actionable programming solution
 - **[How do you check if a subarray sum is a multiple of K using modulo remainder collisions in a hash map?](https://forum.a1lab.tech/post/865/check-if-subarray-sum-multiple-k-using-modulo-remainder-collisions-hash-map)** — *DSA* (`2026-12-01`)
 - **[How do you find a contiguous subarray with equal numbers of 0s and 1s by mapping 0 to -1?](https://forum.a1lab.tech/post/864/find-contiguous-subarray-equal-numbers-0s-1s-mapping-0-1)** — *DSA* (`2026-12-01`)
 - **[How do you merge two sorted arrays in-place from the back without overwriting unmerged elements?](https://forum.a1lab.tech/post/863/merge-two-sorted-arrays-place-back-without-overwriting-unmerged-elements)** — *DSA* (`2026-12-01`)
-- **[How does the Dutch National Flag three-way partitioning algorithm sort 0s, 1s, and 2s in a single pass?](https://forum.a1lab.tech/post/862/dutch-national-flag-three-way-partitioning-algorithm-sort-0s-1s-2s-single-pass)** — *DSA* (`2026-12-01`)
-- **[How do you find the next lexicographical permutation of an array in O(n) time and O(1) space?](https://forum.a1lab.tech/post/861/find-next-lexicographical-permutation-array-o-n-time-o-1-space)** — *DSA* (`2026-12-01`)
-- **[How do you mark zeroes in an m x n matrix in O(1) space using the first row and column as flag markers?](https://forum.a1lab.tech/post/860/mark-zeroes-m-x-n-matrix-o-1-space-using-first-row-column-flag-markers)** — *DSA* (`2026-12-01`)
-- **[How do you rotate an n x n matrix 90 degrees clockwise in-place using transpose and row reversal?](https://forum.a1lab.tech/post/859/rotate-n-x-n-matrix-90-degrees-clockwise-place-using-transpose-row-reversal)** — *DSA* (`2026-12-01`)
-- **[How do you use a difference array to apply thousands of range increment updates in O(1) per update?](https://forum.a1lab.tech/post/858/use-difference-array-apply-thousands-range-increment-updates-o-1-per-update)** — *DSA* (`2026-12-01`)
-- **[How do you implement a 2D prefix sum matrix to answer submatrix range sum queries in O(1) time?](https://forum.a1lab.tech/post/857/implement-2d-prefix-sum-matrix-answer-submatrix-range-sum-queries-o-1-time)** — *DSA* (`2026-12-01`)
 
 ---
 
 ## 📂 AI & LLM
 
-View all **85 guides** in **[docs/aillm.md](docs/aillm.md)** or live on **[AI & LLM Forum](https://forum.a1lab.tech/c/aillm)**:
+View all **87 guides** in **[docs/aillm.md](docs/aillm.md)** or live on **[AI & LLM Forum](https://forum.a1lab.tech/c/aillm)**:
 
+- **[What is constrained decoding with finite-state machines and how does it eliminate JSON syntax errors completely?](https://forum.a1lab.tech/post/887/constrained-decoding-finite-state-machines-eliminate-json-syntax-errors-complete)** *(2026-12-04)*
+  > Constrained decoding with a finite-state machine (FSM) forces an LLM to only pick valid next tokens that match a JSON schema.
+- **[How do you handle CORS, authentication, and token budgets when exposing an LLM proxy endpoint to mobile apps?](https://forum.a1lab.tech/post/886/handle-cors-authentication-token-budgets-exposing-llm-proxy-endpoint-mobile-apps)** *(2026-12-04)*
+  > Mobile apps should never store your real LLM API key inside the app, because anyone can decompile the app and steal it.
 - **[How do you use DSPy signatures and optimizers to automatically tune prompts instead of manual trial-and-error?](https://forum.a1lab.tech/post/880/use-dspy-signatures-optimizers-automatically-tune-prompts-instead-manual-trial-e)** *(2026-12-03)*
   > DSPy replaces manual prompt writing with clean Python code. You define what inputs and outputs you want using a Signature, and an Optimizer automatically tests and picks the best prompt instructions and...
 - **[How do you store and replay full LLM conversation trees with branching edits like ChatGPT?](https://forum.a1lab.tech/post/879/store-replay-full-llm-conversation-trees-branching-edits-like-chatgpt)** *(2026-12-03)*
@@ -88,15 +92,19 @@ View all **85 guides** in **[docs/aillm.md](docs/aillm.md)** or live on **[AI & 
   > Dynamic few-shot example selection picks the most relevant labeled examples for each new input using embedding similarity instead of sending a fixed prompt list.
 - **[How do you implement circuit breakers for third-party LLM providers in microservices architectures?](https://forum.a1lab.tech/post/600/implement-circuit-breakers-third-party-llm-providers-microservices-architectures)** *(2026-11-29)*
   > Third-party LLM providers can suffer sudden latency spikes, rate limits (429), or outages (5xx).
-- **[How do you extract data from scanned invoices using vision LLMs combined with bounding-box OCR verification?](https://forum.a1lab.tech/post/599/extract-data-scanned-invoices-using-vision-llms-combined-bounding-box-ocr-verifi)** *(2026-11-29)*
-  > Vision LLMs can read scanned invoices well, but they can still misread small numbers, tax rows, or totals.
-- **[Why do stop sequences sometimes get included or partially leaked in streaming responses and how do you trim them?](https://forum.a1lab.tech/post/598/stop-sequences-sometimes-get-included-partially-leaked-streaming-responses-trim)** *(2026-11-29)*
-  > 1. Keep explanations brief: Each section will explain the core idea in 1 or 2 short lines.
 
 ## 📂 DSA
 
-View all **30 guides** in **[docs/dsa.md](docs/dsa.md)** or live on **[DSA Forum](https://forum.a1lab.tech/c/dsa)**:
+View all **34 guides** in **[docs/dsa.md](docs/dsa.md)** or live on **[DSA Forum](https://forum.a1lab.tech/c/dsa)**:
 
+- **[How do you find all leaders in an array (elements greater than all elements to their right) in a single right-to-left scan](https://forum.a1lab.tech/post/885/find-all-leaders-array-elements-greater-than-all-elements-their-right-single-rig)** *(2026-12-04)*
+  > Question: How do you find all leaders in an array (elements greater than all elements to their right) in a single right-to-left scan?
+- **[How do you encode and decode a list of arbitrary strings containing delimiters without escaping ambiguities](https://forum.a1lab.tech/post/884/encode-decode-list-arbitrary-strings-containing-delimiters-without-escaping-ambi)** *(2026-12-04)*
+  > Question: How do you encode and decode a list of arbitrary strings containing delimiters without escaping ambiguities?
+- **[How do you compute the H-Index of a researcher in O(n) time using bucket counting sort instead of O(n log n) sorting?](https://forum.a1lab.tech/post/883/compute-h-index-researcher-o-n-time-using-bucket-counting-sort-instead-o-n-log-n)** *(2026-12-04)*
+  > Question: How do you compute the H-Index of a researcher in $O(n)$ time using bucket counting sort instead of $O(n \log n)$ sorting?
+- **[How do you find the minimum number of swaps required to group all 1s together in a circular binary array?](https://forum.a1lab.tech/post/882/find-minimum-number-swaps-required-group-all-1s-together-circular-binary-array)** *(2026-12-04)*
+  > Question: How do you find the minimum number of swaps required to group all 1s together in a circular binary array?
 - **[How does Radix Sort handle negative integers and 64-bit IEEE-754 floating-point numbers in O(n) time?](https://forum.a1lab.tech/post/881/radix-sort-handle-negative-integers-64-bit-ieee-754-floating-point-numbers-o-n-t)** *(2026-12-04)*
   > Question: How does Radix Sort handle negative integers and 64-bit IEEE-754 floating-point numbers in $O(n)$ time?
 - **[How do you detect if a 9x9 Sudoku board is valid in a single pass using bitmasks instead of hash sets?](https://forum.a1lab.tech/post/877/detect-if-9x9-sudoku-board-valid-single-pass-using-bitmasks-instead-hash-sets)** *(2026-12-01)*
@@ -129,14 +137,6 @@ View all **30 guides** in **[docs/dsa.md](docs/dsa.md)** or live on **[DSA Forum
   > Yeh tamam 15 advanced array, prefix sum, matrix, aur two-pointer problems ki complete, professional guide hai.
 - **[How do you merge two sorted arrays in-place from the back without overwriting unmerged elements?](https://forum.a1lab.tech/post/863/merge-two-sorted-arrays-place-back-without-overwriting-unmerged-elements)** *(2026-12-01)*
   > Given two sorted integer arrays nums1 of size $m + n$ (with $m$ active elements and $n$ trailing blank/zero slots) and nums2 of size $n$, the task is to merge nums2 into nums1 as a single sorted array.
-- **[How does the Dutch National Flag three-way partitioning algorithm sort 0s, 1s, and 2s in a single pass?](https://forum.a1lab.tech/post/862/dutch-national-flag-three-way-partitioning-algorithm-sort-0s-1s-2s-single-pass)** *(2026-12-01)*
-  > The Dutch National Flag (DNF) Algorithm, designed by Edsger Dijkstra, partitions an array containing only three distinct keys (typically 0, 1, and 2) into sorted order in a single pass ($O(n)$ time) and...
-- **[How do you find the next lexicographical permutation of an array in O(n) time and O(1) space?](https://forum.a1lab.tech/post/861/find-next-lexicographical-permutation-array-o-n-time-o-1-space)** *(2026-12-01)*
-  > The Next Permutation algorithm rearranges an array of numbers into the lexicographically next greater permutation.
-- **[How do you mark zeroes in an m x n matrix in O(1) space using the first row and column as flag markers?](https://forum.a1lab.tech/post/860/mark-zeroes-m-x-n-matrix-o-1-space-using-first-row-column-flag-markers)** *(2026-12-01)*
-  > The Set Matrix Zeroes problem requires setting an entire row and column to zero whenever a cell contains 0, operating on an $m \times n$ matrix.
-- **[How do you rotate an n x n matrix 90 degrees clockwise in-place using transpose and row reversal?](https://forum.a1lab.tech/post/859/rotate-n-x-n-matrix-90-degrees-clockwise-place-using-transpose-row-reversal)** *(2026-12-01)*
-  > Rotating an $n \times n$ 2D matrix clockwise by $90^\circ$ requires moving each element at coordinate $(r, c)$ to the new coordinate $(c, n - 1 - r)$.
 
 ## 📂 JavaScript
 
