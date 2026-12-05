@@ -6,7 +6,7 @@
     <atom:link href="https://raw.githubusercontent.com/mahmad786-cloud/a1lab-developer-knowledge-base/main/feed.xml" rel="self" type="application/rss+xml" />
     <description>Curated programming solutions, debugging guides, and system design discussions from A1Lab Developer Forum.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 19:59:14 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 04:56:43 +0000</lastBuildDate>
     <item>
       <title>What is constrained decoding with finite-state machines and how does it eliminate JSON syntax errors completely?</title>
       <link>https://forum.a1lab.tech/post/887/constrained-decoding-finite-state-machines-eliminate-json-syntax-errors-complete</link>
