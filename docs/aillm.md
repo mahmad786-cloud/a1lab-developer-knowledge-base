@@ -1,9 +1,11 @@
 # 📂 AI & LLM — A1Lab Developer Knowledge Base (Part 1/1)
 
-> Live Forum Category: **[AI & LLM on A1Lab Forum](https://forum.a1lab.tech/c/aillm)** | Guides in this part: **87** / **87** | Last Synced: `2026-12-05 14:48 UTC`
+> Live Forum Category: **[AI & LLM on A1Lab Forum](https://forum.a1lab.tech/c/aillm)** | Guides in this part: **88** / **88** | Last Synced: `2026-12-05 23:33 UTC`
 
 ---
 
+- **[How do you extract clean text and layout structure from complex multi-column PDFs before passing to an LLM?](https://forum.a1lab.tech/post/888/extract-clean-text-layout-structure-complex-multi-column-pdfs-before-passing-llm)** *(2026-12-05)*
+  > Plain PDF text extractors read text in the raw order it was saved inside the PDF file, which scrambles multi-column pages into mixed-up sentences.
 - **[What is constrained decoding with finite-state machines and how does it eliminate JSON syntax errors completely?](https://forum.a1lab.tech/post/887/constrained-decoding-finite-state-machines-eliminate-json-syntax-errors-complete)** *(2026-12-04)*
   > Constrained decoding with a finite-state machine (FSM) forces an LLM to only pick valid next tokens that match a JSON schema.
 - **[How do you handle CORS, authentication, and token budgets when exposing an LLM proxy endpoint to mobile apps?](https://forum.a1lab.tech/post/886/handle-cors-authentication-token-budgets-exposing-llm-proxy-endpoint-mobile-apps)** *(2026-12-04)*

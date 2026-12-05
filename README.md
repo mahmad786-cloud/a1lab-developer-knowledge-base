@@ -2,15 +2,15 @@
 
 An automatically synchronized technical index of actionable programming solutions, code examples, and developer discussions published on **[A1Lab Developer Forum](https://forum.a1lab.tech)** (part of the **[A1Lab Ecosystem](https://a1lab.tech)**).
 
-[![Explore Forum](https://img.shields.io/badge/A1Lab_Forum-forum.a1lab.tech-04AA6D?style=flat-square)](https://forum.a1lab.tech) [![Courses & Tools](https://img.shields.io/badge/Main_Platform-a1lab.tech-111827?style=flat-square)](https://a1lab.tech) [![Indexed Guides](https://img.shields.io/badge/Indexed_Guides-876-0A66C2?style=flat-square)](https://forum.a1lab.tech)
+[![Explore Forum](https://img.shields.io/badge/A1Lab_Forum-forum.a1lab.tech-04AA6D?style=flat-square)](https://forum.a1lab.tech) [![Courses & Tools](https://img.shields.io/badge/Main_Platform-a1lab.tech-111827?style=flat-square)](https://a1lab.tech) [![Indexed Guides](https://img.shields.io/badge/Indexed_Guides-877-0A66C2?style=flat-square)](https://forum.a1lab.tech)
 
-> **Auto-Synced Every 6 Hours** | Last Updated: `2026-12-05 14:48 UTC` | Full runnable code & discussions: [https://forum.a1lab.tech](https://forum.a1lab.tech)
+> **Auto-Synced Every 6 Hours** | Last Updated: `2026-12-05 23:33 UTC` | Full runnable code & discussions: [https://forum.a1lab.tech](https://forum.a1lab.tech)
 
 ---
 
 ## 📌 Complete Knowledge Base Archives
 
-- **AI & LLM (87 Guides):** [Part 1](docs/aillm.md) — [Live Forum](https://forum.a1lab.tech/c/aillm)
+- **AI & LLM (88 Guides):** [Part 1](docs/aillm.md) — [Live Forum](https://forum.a1lab.tech/c/aillm)
 - **DSA (34 Guides):** [Part 1](docs/dsa.md) — [Live Forum](https://forum.a1lab.tech/c/dsa)
 - **JavaScript (358 Guides):** [Part 1](docs/javascript.md) — [Live Forum](https://forum.a1lab.tech/c/javascript)
 - **Python (350 Guides):** [Part 1](docs/python.md) — [Live Forum](https://forum.a1lab.tech/c/python)
@@ -20,6 +20,7 @@ An automatically synchronized technical index of actionable programming solution
 
 ## 🆕 Latest 25 Published Technical Guides
 
+- **[How do you extract clean text and layout structure from complex multi-column PDFs before passing to an LLM?](https://forum.a1lab.tech/post/888/extract-clean-text-layout-structure-complex-multi-column-pdfs-before-passing-llm)** — *AI & LLM* (`2026-12-05`)
 - **[What is constrained decoding with finite-state machines and how does it eliminate JSON syntax errors completely?](https://forum.a1lab.tech/post/887/constrained-decoding-finite-state-machines-eliminate-json-syntax-errors-complete)** — *AI & LLM* (`2026-12-04`)
 - **[How do you handle CORS, authentication, and token budgets when exposing an LLM proxy endpoint to mobile apps?](https://forum.a1lab.tech/post/886/handle-cors-authentication-token-budgets-exposing-llm-proxy-endpoint-mobile-apps)** — *AI & LLM* (`2026-12-04`)
 - **[How do you find all leaders in an array (elements greater than all elements to their right) in a single right-to-left scan](https://forum.a1lab.tech/post/885/find-all-leaders-array-elements-greater-than-all-elements-their-right-single-rig)** — *DSA* (`2026-12-04`)
@@ -44,14 +45,15 @@ An automatically synchronized technical index of actionable programming solution
 - **[How do you find the maximum circular subarray sum by comparing normal Kadane with total sum minus minimum subarray?](https://forum.a1lab.tech/post/866/find-maximum-circular-subarray-sum-comparing-normal-kadane-total-sum-minus-minim)** — *DSA* (`2026-12-01`)
 - **[How do you check if a subarray sum is a multiple of K using modulo remainder collisions in a hash map?](https://forum.a1lab.tech/post/865/check-if-subarray-sum-multiple-k-using-modulo-remainder-collisions-hash-map)** — *DSA* (`2026-12-01`)
 - **[How do you find a contiguous subarray with equal numbers of 0s and 1s by mapping 0 to -1?](https://forum.a1lab.tech/post/864/find-contiguous-subarray-equal-numbers-0s-1s-mapping-0-1)** — *DSA* (`2026-12-01`)
-- **[How do you merge two sorted arrays in-place from the back without overwriting unmerged elements?](https://forum.a1lab.tech/post/863/merge-two-sorted-arrays-place-back-without-overwriting-unmerged-elements)** — *DSA* (`2026-12-01`)
 
 ---
 
 ## 📂 AI & LLM
 
-View all **87 guides** in **[docs/aillm.md](docs/aillm.md)** or live on **[AI & LLM Forum](https://forum.a1lab.tech/c/aillm)**:
+View all **88 guides** in **[docs/aillm.md](docs/aillm.md)** or live on **[AI & LLM Forum](https://forum.a1lab.tech/c/aillm)**:
 
+- **[How do you extract clean text and layout structure from complex multi-column PDFs before passing to an LLM?](https://forum.a1lab.tech/post/888/extract-clean-text-layout-structure-complex-multi-column-pdfs-before-passing-llm)** *(2026-12-05)*
+  > Plain PDF text extractors read text in the raw order it was saved inside the PDF file, which scrambles multi-column pages into mixed-up sentences.
 - **[What is constrained decoding with finite-state machines and how does it eliminate JSON syntax errors completely?](https://forum.a1lab.tech/post/887/constrained-decoding-finite-state-machines-eliminate-json-syntax-errors-complete)** *(2026-12-04)*
   > Constrained decoding with a finite-state machine (FSM) forces an LLM to only pick valid next tokens that match a JSON schema.
 - **[How do you handle CORS, authentication, and token budgets when exposing an LLM proxy endpoint to mobile apps?](https://forum.a1lab.tech/post/886/handle-cors-authentication-token-budgets-exposing-llm-proxy-endpoint-mobile-apps)** *(2026-12-04)*
@@ -90,8 +92,6 @@ View all **87 guides** in **[docs/aillm.md](docs/aillm.md)** or live on **[AI & 
   > In open-source LLM runtimes (like vLLM, llama.cpp, or SGLang), top_k, top_p, and min_p filter which candidate tokens survive before sampling the next token.
 - **[How do you use few-shot dynamic example selection based on input similarity to boost classification accuracy?](https://forum.a1lab.tech/post/601/use-few-shot-dynamic-example-selection-based-input-similarity-boost-classificati)** *(2026-11-29)*
   > Dynamic few-shot example selection picks the most relevant labeled examples for each new input using embedding similarity instead of sending a fixed prompt list.
-- **[How do you implement circuit breakers for third-party LLM providers in microservices architectures?](https://forum.a1lab.tech/post/600/implement-circuit-breakers-third-party-llm-providers-microservices-architectures)** *(2026-11-29)*
-  > Third-party LLM providers can suffer sudden latency spikes, rate limits (429), or outages (5xx).
 
 ## 📂 DSA
 

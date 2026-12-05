@@ -4,6 +4,7 @@
 
 ## Canonical Q&A Threads
 
+- [How do you extract clean text and layout structure from complex multi-column PDFs before passing to an LLM?](https://forum.a1lab.tech/post/888/extract-clean-text-layout-structure-complex-multi-column-pdfs-before-passing-llm): Plain PDF text extractors read text in the raw order it was saved inside the PDF file, which scrambles multi-column pages into mixed-up sentences.
 - [What is constrained decoding with finite-state machines and how does it eliminate JSON syntax errors completely?](https://forum.a1lab.tech/post/887/constrained-decoding-finite-state-machines-eliminate-json-syntax-errors-complete): Constrained decoding with a finite-state machine (FSM) forces an LLM to only pick valid next tokens that match a JSON schema.
 - [How do you handle CORS, authentication, and token budgets when exposing an LLM proxy endpoint to mobile apps?](https://forum.a1lab.tech/post/886/handle-cors-authentication-token-budgets-exposing-llm-proxy-endpoint-mobile-apps): Mobile apps should never store your real LLM API key inside the app, because anyone can decompile the app and steal it.
 - [How do you find all leaders in an array (elements greater than all elements to their right) in a single right-to-left scan](https://forum.a1lab.tech/post/885/find-all-leaders-array-elements-greater-than-all-elements-their-right-single-rig): Question: How do you find all leaders in an array (elements greater than all elements to their right) in a single right-to-left scan?

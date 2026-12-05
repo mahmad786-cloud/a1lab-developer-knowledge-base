@@ -6,7 +6,15 @@
     <atom:link href="https://raw.githubusercontent.com/mahmad786-cloud/a1lab-developer-knowledge-base/main/feed.xml" rel="self" type="application/rss+xml" />
     <description>Curated programming solutions, debugging guides, and system design discussions from A1Lab Developer Forum.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 14:48:59 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 23:33:20 +0000</lastBuildDate>
+    <item>
+      <title>How do you extract clean text and layout structure from complex multi-column PDFs before passing to an LLM?</title>
+      <link>https://forum.a1lab.tech/post/888/extract-clean-text-layout-structure-complex-multi-column-pdfs-before-passing-llm</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/888/extract-clean-text-layout-structure-complex-multi-column-pdfs-before-passing-llm</guid>
+      <category>AI &amp; LLM</category>
+      <pubDate>Sat, 05 Dec 2026 15:00:30 +0000</pubDate>
+      <description><![CDATA[<p>Plain PDF text extractors read text in the raw order it was saved inside the PDF file, which scrambles multi-column pages into mixed-up sentences.</p><p><strong>Category:</strong> AI &amp; LLM</p><p><a href="https://forum.a1lab.tech/post/888/extract-clean-text-layout-structure-complex-multi-column-pdfs-before-passing-llm">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
     <item>
       <title>What is constrained decoding with finite-state machines and how does it eliminate JSON syntax errors completely?</title>
       <link>https://forum.a1lab.tech/post/887/constrained-decoding-finite-state-machines-eliminate-json-syntax-errors-complete</link>
@@ -238,14 +246,6 @@
       <category>DSA</category>
       <pubDate>Tue, 01 Dec 2026 13:50:47 +0000</pubDate>
       <description><![CDATA[<p>Rotating an $n \times n$ 2D matrix clockwise by $90^\circ$ requires moving each element at coordinate $(r, c)$ to the new coordinate $(c, n - 1 - r)$.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/859/rotate-n-x-n-matrix-90-degrees-clockwise-place-using-transpose-row-reversal">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you use a difference array to apply thousands of range increment updates in O(1) per update?</title>
-      <link>https://forum.a1lab.tech/post/858/use-difference-array-apply-thousands-range-increment-updates-o-1-per-update</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/858/use-difference-array-apply-thousands-range-increment-updates-o-1-per-update</guid>
-      <category>DSA</category>
-      <pubDate>Tue, 01 Dec 2026 13:50:07 +0000</pubDate>
-      <description><![CDATA[<p>Applying $Q$ range additions of the form $\text{add}(L, R, V)$ directly across an array of size $N$ takes $O(Q \cdot N)$ time, which becomes prohibitively slow when $Q$ and $N$ reach $10^5$.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/858/use-difference-array-apply-thousands-range-increment-updates-o-1-per-update">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
   </channel>
 </rss>
