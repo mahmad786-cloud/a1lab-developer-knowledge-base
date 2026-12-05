@@ -193,9 +193,19 @@
     173,
     174,
     175,
-    176
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186
   ],
-  "telegraph_issue": 17,
+  "telegraph_issue": 18,
   "telegraph_pages": [
     "https://telegra.ph/A1Lab-Engineering-Digest-1-10-New-Developer-Solutions-Nov-29-2026-11-29",
     "https://telegra.ph/A1Lab-Engineering-Digest-2-10-New-Developer-Solutions-Nov-29-2026-11-29",
@@ -213,6 +223,7 @@
     "https://telegra.ph/A1Lab-Engineering-Digest-14-10-New-Developer-Solutions-Dec-03-2026-12-03",
     "https://telegra.ph/A1Lab-Engineering-Digest-15-10-New-Developer-Solutions-Dec-04-2026-12-04",
     "https://telegra.ph/A1Lab-Engineering-Digest-16-10-New-Developer-Solutions-Dec-04-2026-12-04",
-    "https://telegra.ph/A1Lab-Engineering-Digest-17-10-New-Developer-Solutions-Dec-05-2026-12-05"
+    "https://telegra.ph/A1Lab-Engineering-Digest-17-10-New-Developer-Solutions-Dec-05-2026-12-05",
+    "https://telegra.ph/A1Lab-Engineering-Digest-18-10-New-Developer-Solutions-Dec-05-2026-12-05"
   ]
 }
