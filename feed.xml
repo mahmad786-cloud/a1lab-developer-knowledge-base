@@ -6,7 +6,7 @@
     <atom:link href="https://raw.githubusercontent.com/mahmad786-cloud/a1lab-developer-knowledge-base/main/feed.xml" rel="self" type="application/rss+xml" />
     <description>Curated programming solutions, debugging guides, and system design discussions from A1Lab Developer Forum.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 04:35:36 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 14:48:39 +0000</lastBuildDate>
     <item>
       <title>How do you extract clean text and layout structure from complex multi-column PDFs before passing to an LLM?</title>
       <link>https://forum.a1lab.tech/post/888/extract-clean-text-layout-structure-complex-multi-column-pdfs-before-passing-llm</link>
