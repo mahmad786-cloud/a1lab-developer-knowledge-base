@@ -2,16 +2,16 @@
 
 An automatically synchronized technical index of actionable programming solutions, code examples, and developer discussions published on **[A1Lab Developer Forum](https://forum.a1lab.tech)** (part of the **[A1Lab Ecosystem](https://a1lab.tech)**).
 
-[![Explore Forum](https://img.shields.io/badge/A1Lab_Forum-forum.a1lab.tech-04AA6D?style=flat-square)](https://forum.a1lab.tech) [![Courses & Tools](https://img.shields.io/badge/Main_Platform-a1lab.tech-111827?style=flat-square)](https://a1lab.tech) [![Indexed Guides](https://img.shields.io/badge/Indexed_Guides-877-0A66C2?style=flat-square)](https://forum.a1lab.tech)
+[![Explore Forum](https://img.shields.io/badge/A1Lab_Forum-forum.a1lab.tech-04AA6D?style=flat-square)](https://forum.a1lab.tech) [![Courses & Tools](https://img.shields.io/badge/Main_Platform-a1lab.tech-111827?style=flat-square)](https://a1lab.tech) [![Indexed Guides](https://img.shields.io/badge/Indexed_Guides-886-0A66C2?style=flat-square)](https://forum.a1lab.tech)
 
-> **Auto-Synced Every 6 Hours** | Last Updated: `2026-12-07 04:55 UTC` | Full runnable code & discussions: [https://forum.a1lab.tech](https://forum.a1lab.tech)
+> **Auto-Synced Every 6 Hours** | Last Updated: `2026-12-07 17:44 UTC` | Full runnable code & discussions: [https://forum.a1lab.tech](https://forum.a1lab.tech)
 
 ---
 
 ## 📌 Complete Knowledge Base Archives
 
 - **AI & LLM (88 Guides):** [Part 1](docs/aillm.md) — [Live Forum](https://forum.a1lab.tech/c/aillm)
-- **DSA (34 Guides):** [Part 1](docs/dsa.md) — [Live Forum](https://forum.a1lab.tech/c/dsa)
+- **DSA (43 Guides):** [Part 1](docs/dsa.md) — [Live Forum](https://forum.a1lab.tech/c/dsa)
 - **JavaScript (358 Guides):** [Part 1](docs/javascript.md) — [Live Forum](https://forum.a1lab.tech/c/javascript)
 - **Python (350 Guides):** [Part 1](docs/python.md) — [Live Forum](https://forum.a1lab.tech/c/python)
 - **SQL (47 Guides):** [Part 1](docs/sql.md) — [Live Forum](https://forum.a1lab.tech/c/sql)
@@ -20,6 +20,15 @@ An automatically synchronized technical index of actionable programming solution
 
 ## 🆕 Latest 25 Published Technical Guides
 
+- **[How do you compute Corporate Flight Bookings seat totals in O(n + k) time using a difference array?](https://forum.a1lab.tech/post/897/compute-corporate-flight-bookings-seat-totals-o-n-k-time-using-difference-array)** — *DSA* (`2026-12-07`)
+- **[How do you find the maximum length of a subarray with positive product without overflowing 64-bit integers?](https://forum.a1lab.tech/post/896/find-maximum-length-subarray-positive-product-without-overflowing-64-bit-integer)** — *DSA* (`2026-12-07`)
+- **[How do you implement a Brick Wall minimum-cuts solver by hashing prefix edge positions?](https://forum.a1lab.tech/post/895/implement-brick-wall-minimum-cuts-solver-hashing-prefix-edge-positions)** — *DSA* (`2026-12-07`)
+- **[How do you traverse a matrix diagonally (zigzag anti-diagonals) by grouping cells with identical i + j indices?](https://forum.a1lab.tech/post/894/traverse-matrix-diagonally-zigzag-anti-diagonals-grouping-cells-identical-j-indi)** — *DSA* (`2026-12-07`)
+- **[How do you check if two strings are isomorphic using bidirectional character-to character mapping?](https://forum.a1lab.tech/post/893/check-if-two-strings-isomorphic-using-bidirectional-character-character-mapping)** — *DSA* (`2026-12-07`)
+- **[How do you find the shortest unsorted continuous subarray that makes the entire array sorted when sorted?](https://forum.a1lab.tech/post/892/find-shortest-unsorted-continuous-subarray-makes-entire-array-sorted-sorted)** — *DSA* (`2026-12-07`)
+- **[How do you count 4Sum II tuples across four separate arrays in O(n^2) time using pair sum frequencies?](https://forum.a1lab.tech/post/891/count-4sum-ii-tuples-across-four-separate-arrays-o-n-2-time-using-pair-sum-frequ)** — *DSA* (`2026-12-07`)
+- **[How do you solve 4Sum in O(n^3) time while skipping duplicate quadruplets cleanly?](https://forum.a1lab.tech/post/890/solve-4sum-o-n-3-time-while-skipping-duplicate-quadruplets-cleanly)** — *DSA* (`2026-12-07`)
+- **[How do you find the maximum distance between two occurrences of the same element in an array in one pass?](https://forum.a1lab.tech/post/889/find-maximum-distance-between-two-occurrences-same-element-array-one-pass)** — *DSA* (`2026-12-07`)
 - **[How do you extract clean text and layout structure from complex multi-column PDFs before passing to an LLM?](https://forum.a1lab.tech/post/888/extract-clean-text-layout-structure-complex-multi-column-pdfs-before-passing-llm)** — *AI & LLM* (`2026-12-05`)
 - **[What is constrained decoding with finite-state machines and how does it eliminate JSON syntax errors completely?](https://forum.a1lab.tech/post/887/constrained-decoding-finite-state-machines-eliminate-json-syntax-errors-complete)** — *AI & LLM* (`2026-12-04`)
 - **[How do you handle CORS, authentication, and token budgets when exposing an LLM proxy endpoint to mobile apps?](https://forum.a1lab.tech/post/886/handle-cors-authentication-token-budgets-exposing-llm-proxy-endpoint-mobile-apps)** — *AI & LLM* (`2026-12-04`)
@@ -36,15 +45,6 @@ An automatically synchronized technical index of actionable programming solution
 - **[How do you rearrange positive and negative integers alternately while preserving relative order?](https://forum.a1lab.tech/post/875/rearrange-positive-negative-integers-alternately-while-preserving-relative-order)** — *DSA* (`2026-12-01`)
 - **[How do you find the equilibrium pivot index where left prefix sum equals right suffix sum in O(1) space?](https://forum.a1lab.tech/post/874/find-equilibrium-pivot-index-left-prefix-sum-equals-right-suffix-sum-o-1-space)** — *DSA* (`2026-12-01`)
 - **[How do you find the equilibrium pivot index where left prefix sum equals right suffix sum in O(1) space?](https://forum.a1lab.tech/post/873/find-equilibrium-pivot-index-left-prefix-sum-equals-right-suffix-sum-o-1-space)** — *DSA* (`2026-12-01`)
-- **[How do you count pairs with absolute difference K in O(n) time while handling duplicate values accurately?](https://forum.a1lab.tech/post/872/count-pairs-absolute-difference-k-o-n-time-while-handling-duplicate-values-accur)** — *DSA* (`2026-12-01`)
-- **[How do you find the maximum product subarray when negative numbers flip minimum products into maximums?](https://forum.a1lab.tech/post/871/find-maximum-product-subarray-negative-numbers-flip-minimum-products-maximums)** — *DSA* (`2026-12-01`)
-- **[How do you implement RandomizedSet with O(1) insert, delete, and getRandom using an array and index hash map?](https://forum.a1lab.tech/post/870/implement-randomizedset-o-1-insert-delete-getrandom-using-array-index-hash-map)** — *DSA* (`2026-12-01`)
-- **[How do you find the duplicate number in an array of n+1 integers in O(1) space without modifying the input array?](https://forum.a1lab.tech/post/869/find-duplicate-number-array-n-1-integers-o-1-space-without-modifying-input-array)** — *DSA* (`2026-12-01`)
-- **[How do you design a custom hash function for custom objects in C++ unordered_map and Java HashMap?](https://forum.a1lab.tech/post/868/design-custom-hash-function-custom-objects-c-unordered-map-java-hashmap)** — *DSA* (`2026-12-01`)
-- **[How do you traverse a matrix in spiral order without getting off-by-one boundary bugs on rectangular grids?](https://forum.a1lab.tech/post/867/traverse-matrix-spiral-order-without-getting-off-one-boundary-bugs-rectangular-g)** — *DSA* (`2026-12-01`)
-- **[How do you find the maximum circular subarray sum by comparing normal Kadane with total sum minus minimum subarray?](https://forum.a1lab.tech/post/866/find-maximum-circular-subarray-sum-comparing-normal-kadane-total-sum-minus-minim)** — *DSA* (`2026-12-01`)
-- **[How do you check if a subarray sum is a multiple of K using modulo remainder collisions in a hash map?](https://forum.a1lab.tech/post/865/check-if-subarray-sum-multiple-k-using-modulo-remainder-collisions-hash-map)** — *DSA* (`2026-12-01`)
-- **[How do you find a contiguous subarray with equal numbers of 0s and 1s by mapping 0 to -1?](https://forum.a1lab.tech/post/864/find-contiguous-subarray-equal-numbers-0s-1s-mapping-0-1)** — *DSA* (`2026-12-01`)
 
 ---
 
@@ -95,12 +95,30 @@ View all **88 guides** in **[docs/aillm.md](docs/aillm.md)** or live on **[AI & 
 
 ## 📂 DSA
 
-View all **34 guides** in **[docs/dsa.md](docs/dsa.md)** or live on **[DSA Forum](https://forum.a1lab.tech/c/dsa)**:
+View all **43 guides** in **[docs/dsa.md](docs/dsa.md)** or live on **[DSA Forum](https://forum.a1lab.tech/c/dsa)**:
 
+- **[How do you compute Corporate Flight Bookings seat totals in O(n + k) time using a difference array?](https://forum.a1lab.tech/post/897/compute-corporate-flight-bookings-seat-totals-o-n-k-time-using-difference-array)** *(2026-12-07)*
+  > To find the total seats for each flight from 1 to n across k bookings [first, last, seats] in $O(n + k)$ time, use a difference array.
+- **[How do you find the maximum length of a subarray with positive product without overflowing 64-bit integers?](https://forum.a1lab.tech/post/896/find-maximum-length-subarray-positive-product-without-overflowing-64-bit-integer)** *(2026-12-07)*
+  > Multiplying actual numbers in a subarray quickly overflows a 64-bit integer even twenty numbers around 10^4 can exceed 9.22 × 10^18.
+- **[How do you implement a Brick Wall minimum-cuts solver by hashing prefix edge positions?](https://forum.a1lab.tech/post/895/implement-brick-wall-minimum-cuts-solver-hashing-prefix-edge-positions)** *(2026-12-07)*
+  > To find the minimum number of vertical cuts needed to cross a brick wall while cutting through the fewest bricks, use a hash map to count where brick edges line up across the rows.
+- **[How do you traverse a matrix diagonally (zigzag anti-diagonals) by grouping cells with identical i + j indices?](https://forum.a1lab.tech/post/894/traverse-matrix-diagonally-zigzag-anti-diagonals-grouping-cells-identical-j-indi)** *(2026-12-07)*
+  > Radix Sort usually works on positive whole numbers because their binary representations automatically line up in numerical order.
+- **[How do you check if two strings are isomorphic using bidirectional character-to character mapping?](https://forum.a1lab.tech/post/893/check-if-two-strings-isomorphic-using-bidirectional-character-character-mapping)** *(2026-12-07)*
+  > Two strings s and t are isomorphic if characters in s can be replaced one-to-one to form t, preserving character order.
+- **[How do you find the shortest unsorted continuous subarray that makes the entire array sorted when sorted?](https://forum.a1lab.tech/post/892/find-shortest-unsorted-continuous-subarray-makes-entire-array-sorted-sorted)** *(2026-12-07)*
+  > To find the length of the shortest unsorted continuous subarray that, once sorted, makes the entire array sorted, you can solve it in $O(n)$ time and $O(1)$ auxiliary space using a single linear scan or two...
+- **[How do you count 4Sum II tuples across four separate arrays in O(n^2) time using pair sum frequencies?](https://forum.a1lab.tech/post/891/count-4sum-ii-tuples-across-four-separate-arrays-o-n-2-time-using-pair-sum-frequ)** *(2026-12-07)*
+  > To count 4Sum II tuples across four separate arrays (A, B, C, and D) in $O(n^2)$ time, split the four arrays into two pairs: (A, B) and (C, D).
+- **[How do you solve 4Sum in O(n^3) time while skipping duplicate quadruplets cleanly?](https://forum.a1lab.tech/post/890/solve-4sum-o-n-3-time-while-skipping-duplicate-quadruplets-cleanly)** *(2026-12-07)*
+  > To solve 4Sum in $O(n^3)$ time without duplicate quadruplets, start by sorting the array.
+- **[How do you find the maximum distance between two occurrences of the same element in an array in one pass?](https://forum.a1lab.tech/post/889/find-maximum-distance-between-two-occurrences-same-element-array-one-pass)** *(2026-12-07)*
+  > To find the maximum distance between two occurrences of the same element (j - i for matching elements at indices i and j) in a single pass, keep a hash map (or dictionary) that stores the first index where...
 - **[How do you find all leaders in an array (elements greater than all elements to their right) in a single right-to-left scan](https://forum.a1lab.tech/post/885/find-all-leaders-array-elements-greater-than-all-elements-their-right-single-rig)** *(2026-12-04)*
-  > Question: How do you find all leaders in an array (elements greater than all elements to their right) in a single right-to-left scan?
+  > A leader in an array is an element that is strictly greater than every element to its right.
 - **[How do you encode and decode a list of arbitrary strings containing delimiters without escaping ambiguities](https://forum.a1lab.tech/post/884/encode-decode-list-arbitrary-strings-containing-delimiters-without-escaping-ambi)** *(2026-12-04)*
-  > Question: How do you encode and decode a list of arbitrary strings containing delimiters without escaping ambiguities?
+  > Escaping delimiters (like turning , into \,) can quickly get messy when your text already contains backslashes or commas.
 - **[How do you compute the H-Index of a researcher in O(n) time using bucket counting sort instead of O(n log n) sorting?](https://forum.a1lab.tech/post/883/compute-h-index-researcher-o-n-time-using-bucket-counting-sort-instead-o-n-log-n)** *(2026-12-04)*
   > Question: How do you compute the H-Index of a researcher in $O(n)$ time using bucket counting sort instead of $O(n \log n)$ sorting?
 - **[How do you find the minimum number of swaps required to group all 1s together in a circular binary array?](https://forum.a1lab.tech/post/882/find-minimum-number-swaps-required-group-all-1s-together-circular-binary-array)** *(2026-12-04)*
@@ -119,24 +137,6 @@ View all **34 guides** in **[docs/dsa.md](docs/dsa.md)** or live on **[DSA Forum
   > An equilibrium pivot index is an index i where the sum of all elements strictly to the left of i equals the sum of all elements strictly to the right of i:
 - **[How do you count pairs with absolute difference K in O(n) time while handling duplicate values accurately?](https://forum.a1lab.tech/post/872/count-pairs-absolute-difference-k-o-n-time-while-handling-duplicate-values-accur)** *(2026-12-01)*
   > To count pairs $(i, j)$ with $i < j$ (or unordered value pairs, depending on problem convention) such that $\vert{}a - b\vert{} = K$ in $O(n)$ time:
-- **[How do you find the maximum product subarray when negative numbers flip minimum products into maximums?](https://forum.a1lab.tech/post/871/find-maximum-product-subarray-negative-numbers-flip-minimum-products-maximums)** *(2026-12-01)*
-  > Unlike maximum subarray sum (where Kadane's algorithm only tracks a single running sum), multiplication with negative numbers flips signs:
-- **[How do you implement RandomizedSet with O(1) insert, delete, and getRandom using an array and index hash map?](https://forum.a1lab.tech/post/870/implement-randomizedset-o-1-insert-delete-getrandom-using-array-index-hash-map)** *(2026-12-01)*
-  > A standard array gives $O(1)$ random access (getRandom) and $O(1)$ amortized push/pop at the back, but deleting an arbitrary element takes $O(n)$ because later elements must shift.
-- **[How do you find the duplicate number in an array of n+1 integers in O(1) space without modifying the input array?](https://forum.a1lab.tech/post/869/find-duplicate-number-array-n-1-integers-o-1-space-without-modifying-input-array)** *(2026-12-01)*
-  > Jab aap ke paas $n + 1$ integers ka array ho jahan har number $1$ se $n$ ke darmiyan ho (Pigeonhole Principle ki wajah se kam az kam aik number duplicate hoga), aur aap input array ko modify nahi kar sakte aur...
-- **[How do you design a custom hash function for custom objects in C++ unordered_map and Java HashMap?](https://forum.a1lab.tech/post/868/design-custom-hash-function-custom-objects-c-unordered-map-java-hashmap)** *(2026-12-01)*
-  > Jab kisi custom class ya struct ko hash table ki key banana ho, to hash function aur equality comparison dono ka synchronized hona zaroori hai.
-- **[How do you traverse a matrix in spiral order without getting off-by-one boundary bugs on rectangular grids?](https://forum.a1lab.tech/post/867/traverse-matrix-spiral-order-without-getting-off-one-boundary-bugs-rectangular-g)** *(2026-12-01)*
-  > Rectangular ($m \times n$) matrix ko spiral order mein traverse karne mein sab se common bug top-to-bottom aur right-to-left loops chalate waqt aata hai.
-- **[How do you find the maximum circular subarray sum by comparing normal Kadane with total sum minus minimum subarray?](https://forum.a1lab.tech/post/866/find-maximum-circular-subarray-sum-comparing-normal-kadane-total-sum-minus-minim)** *(2026-12-01)*
-  > Circular array mein subarray end se wrap ho kar start mein aa sakta hai. Is ko solve karne ke liye hum do cases dekhte hain aur un mein se jo maximum ho woh lete hain:
-- **[How do you check if a subarray sum is a multiple of K using modulo remainder collisions in a hash map?](https://forum.a1lab.tech/post/865/check-if-subarray-sum-multiple-k-using-modulo-remainder-collisions-hash-map)** *(2026-12-01)*
-  > Jab aapko check karna ho ke kisi array mein koi contiguous subarray aisa hai ya nahi jis ka sum $K$ ka multiple ho (yani sum % K == 0), to hum running prefix sum ke saath modulo remainder ka trick use karte...
-- **[How do you find a contiguous subarray with equal numbers of 0s and 1s by mapping 0 to -1?](https://forum.a1lab.tech/post/864/find-contiguous-subarray-equal-numbers-0s-1s-mapping-0-1)** *(2026-12-01)*
-  > Yeh tamam 15 advanced array, prefix sum, matrix, aur two-pointer problems ki complete, professional guide hai.
-- **[How do you merge two sorted arrays in-place from the back without overwriting unmerged elements?](https://forum.a1lab.tech/post/863/merge-two-sorted-arrays-place-back-without-overwriting-unmerged-elements)** *(2026-12-01)*
-  > Given two sorted integer arrays nums1 of size $m + n$ (with $m$ active elements and $n$ trailing blank/zero slots) and nums2 of size $n$, the task is to merge nums2 into nums1 as a single sorted array.
 
 ## 📂 JavaScript
 

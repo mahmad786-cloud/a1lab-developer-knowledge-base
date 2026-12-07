@@ -1,13 +1,31 @@
 # 📂 DSA — A1Lab Developer Knowledge Base (Part 1/1)
 
-> Live Forum Category: **[DSA on A1Lab Forum](https://forum.a1lab.tech/c/dsa)** | Guides in this part: **34** / **34** | Last Synced: `2026-12-07 04:55 UTC`
+> Live Forum Category: **[DSA on A1Lab Forum](https://forum.a1lab.tech/c/dsa)** | Guides in this part: **43** / **43** | Last Synced: `2026-12-07 17:44 UTC`
 
 ---
 
+- **[How do you compute Corporate Flight Bookings seat totals in O(n + k) time using a difference array?](https://forum.a1lab.tech/post/897/compute-corporate-flight-bookings-seat-totals-o-n-k-time-using-difference-array)** *(2026-12-07)*
+  > To find the total seats for each flight from 1 to n across k bookings [first, last, seats] in $O(n + k)$ time, use a difference array.
+- **[How do you find the maximum length of a subarray with positive product without overflowing 64-bit integers?](https://forum.a1lab.tech/post/896/find-maximum-length-subarray-positive-product-without-overflowing-64-bit-integer)** *(2026-12-07)*
+  > Multiplying actual numbers in a subarray quickly overflows a 64-bit integer even twenty numbers around 10^4 can exceed 9.22 × 10^18.
+- **[How do you implement a Brick Wall minimum-cuts solver by hashing prefix edge positions?](https://forum.a1lab.tech/post/895/implement-brick-wall-minimum-cuts-solver-hashing-prefix-edge-positions)** *(2026-12-07)*
+  > To find the minimum number of vertical cuts needed to cross a brick wall while cutting through the fewest bricks, use a hash map to count where brick edges line up across the rows.
+- **[How do you traverse a matrix diagonally (zigzag anti-diagonals) by grouping cells with identical i + j indices?](https://forum.a1lab.tech/post/894/traverse-matrix-diagonally-zigzag-anti-diagonals-grouping-cells-identical-j-indi)** *(2026-12-07)*
+  > Radix Sort usually works on positive whole numbers because their binary representations automatically line up in numerical order.
+- **[How do you check if two strings are isomorphic using bidirectional character-to character mapping?](https://forum.a1lab.tech/post/893/check-if-two-strings-isomorphic-using-bidirectional-character-character-mapping)** *(2026-12-07)*
+  > Two strings s and t are isomorphic if characters in s can be replaced one-to-one to form t, preserving character order.
+- **[How do you find the shortest unsorted continuous subarray that makes the entire array sorted when sorted?](https://forum.a1lab.tech/post/892/find-shortest-unsorted-continuous-subarray-makes-entire-array-sorted-sorted)** *(2026-12-07)*
+  > To find the length of the shortest unsorted continuous subarray that, once sorted, makes the entire array sorted, you can solve it in $O(n)$ time and $O(1)$ auxiliary space using a single linear scan or two...
+- **[How do you count 4Sum II tuples across four separate arrays in O(n^2) time using pair sum frequencies?](https://forum.a1lab.tech/post/891/count-4sum-ii-tuples-across-four-separate-arrays-o-n-2-time-using-pair-sum-frequ)** *(2026-12-07)*
+  > To count 4Sum II tuples across four separate arrays (A, B, C, and D) in $O(n^2)$ time, split the four arrays into two pairs: (A, B) and (C, D).
+- **[How do you solve 4Sum in O(n^3) time while skipping duplicate quadruplets cleanly?](https://forum.a1lab.tech/post/890/solve-4sum-o-n-3-time-while-skipping-duplicate-quadruplets-cleanly)** *(2026-12-07)*
+  > To solve 4Sum in $O(n^3)$ time without duplicate quadruplets, start by sorting the array.
+- **[How do you find the maximum distance between two occurrences of the same element in an array in one pass?](https://forum.a1lab.tech/post/889/find-maximum-distance-between-two-occurrences-same-element-array-one-pass)** *(2026-12-07)*
+  > To find the maximum distance between two occurrences of the same element (j - i for matching elements at indices i and j) in a single pass, keep a hash map (or dictionary) that stores the first index where...
 - **[How do you find all leaders in an array (elements greater than all elements to their right) in a single right-to-left scan](https://forum.a1lab.tech/post/885/find-all-leaders-array-elements-greater-than-all-elements-their-right-single-rig)** *(2026-12-04)*
-  > Question: How do you find all leaders in an array (elements greater than all elements to their right) in a single right-to-left scan?
+  > A leader in an array is an element that is strictly greater than every element to its right.
 - **[How do you encode and decode a list of arbitrary strings containing delimiters without escaping ambiguities](https://forum.a1lab.tech/post/884/encode-decode-list-arbitrary-strings-containing-delimiters-without-escaping-ambi)** *(2026-12-04)*
-  > Question: How do you encode and decode a list of arbitrary strings containing delimiters without escaping ambiguities?
+  > Escaping delimiters (like turning , into \,) can quickly get messy when your text already contains backslashes or commas.
 - **[How do you compute the H-Index of a researcher in O(n) time using bucket counting sort instead of O(n log n) sorting?](https://forum.a1lab.tech/post/883/compute-h-index-researcher-o-n-time-using-bucket-counting-sort-instead-o-n-log-n)** *(2026-12-04)*
   > Question: How do you compute the H-Index of a researcher in $O(n)$ time using bucket counting sort instead of $O(n \log n)$ sorting?
 - **[How do you find the minimum number of swaps required to group all 1s together in a circular binary array?](https://forum.a1lab.tech/post/882/find-minimum-number-swaps-required-group-all-1s-together-circular-binary-array)** *(2026-12-04)*

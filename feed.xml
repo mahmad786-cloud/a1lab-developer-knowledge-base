@@ -6,7 +6,79 @@
     <atom:link href="https://raw.githubusercontent.com/mahmad786-cloud/a1lab-developer-knowledge-base/main/feed.xml" rel="self" type="application/rss+xml" />
     <description>Curated programming solutions, debugging guides, and system design discussions from A1Lab Developer Forum.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 04:55:02 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 17:44:32 +0000</lastBuildDate>
+    <item>
+      <title>How do you compute Corporate Flight Bookings seat totals in O(n + k) time using a difference array?</title>
+      <link>https://forum.a1lab.tech/post/897/compute-corporate-flight-bookings-seat-totals-o-n-k-time-using-difference-array</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/897/compute-corporate-flight-bookings-seat-totals-o-n-k-time-using-difference-array</guid>
+      <category>DSA</category>
+      <pubDate>Mon, 07 Dec 2026 15:44:07 +0000</pubDate>
+      <description><![CDATA[<p>To find the total seats for each flight from 1 to n across k bookings [first, last, seats] in $O(n + k)$ time, use a difference array.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/897/compute-corporate-flight-bookings-seat-totals-o-n-k-time-using-difference-array">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>How do you find the maximum length of a subarray with positive product without overflowing 64-bit integers?</title>
+      <link>https://forum.a1lab.tech/post/896/find-maximum-length-subarray-positive-product-without-overflowing-64-bit-integer</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/896/find-maximum-length-subarray-positive-product-without-overflowing-64-bit-integer</guid>
+      <category>DSA</category>
+      <pubDate>Mon, 07 Dec 2026 15:35:35 +0000</pubDate>
+      <description><![CDATA[<p>Multiplying actual numbers in a subarray quickly overflows a 64-bit integer even twenty numbers around 10^4 can exceed 9.22 × 10^18.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/896/find-maximum-length-subarray-positive-product-without-overflowing-64-bit-integer">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>How do you implement a Brick Wall minimum-cuts solver by hashing prefix edge positions?</title>
+      <link>https://forum.a1lab.tech/post/895/implement-brick-wall-minimum-cuts-solver-hashing-prefix-edge-positions</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/895/implement-brick-wall-minimum-cuts-solver-hashing-prefix-edge-positions</guid>
+      <category>DSA</category>
+      <pubDate>Mon, 07 Dec 2026 15:32:10 +0000</pubDate>
+      <description><![CDATA[<p>To find the minimum number of vertical cuts needed to cross a brick wall while cutting through the fewest bricks, use a hash map to count where brick edges line up across the rows.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/895/implement-brick-wall-minimum-cuts-solver-hashing-prefix-edge-positions">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>How do you traverse a matrix diagonally (zigzag anti-diagonals) by grouping cells with identical i + j indices?</title>
+      <link>https://forum.a1lab.tech/post/894/traverse-matrix-diagonally-zigzag-anti-diagonals-grouping-cells-identical-j-indi</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/894/traverse-matrix-diagonally-zigzag-anti-diagonals-grouping-cells-identical-j-indi</guid>
+      <category>DSA</category>
+      <pubDate>Mon, 07 Dec 2026 15:29:34 +0000</pubDate>
+      <description><![CDATA[<p>Radix Sort usually works on positive whole numbers because their binary representations automatically line up in numerical order.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/894/traverse-matrix-diagonally-zigzag-anti-diagonals-grouping-cells-identical-j-indi">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>How do you check if two strings are isomorphic using bidirectional character-to character mapping?</title>
+      <link>https://forum.a1lab.tech/post/893/check-if-two-strings-isomorphic-using-bidirectional-character-character-mapping</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/893/check-if-two-strings-isomorphic-using-bidirectional-character-character-mapping</guid>
+      <category>DSA</category>
+      <pubDate>Mon, 07 Dec 2026 15:21:50 +0000</pubDate>
+      <description><![CDATA[<p>Two strings s and t are isomorphic if characters in s can be replaced one-to-one to form t, preserving character order.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/893/check-if-two-strings-isomorphic-using-bidirectional-character-character-mapping">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>How do you find the shortest unsorted continuous subarray that makes the entire array sorted when sorted?</title>
+      <link>https://forum.a1lab.tech/post/892/find-shortest-unsorted-continuous-subarray-makes-entire-array-sorted-sorted</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/892/find-shortest-unsorted-continuous-subarray-makes-entire-array-sorted-sorted</guid>
+      <category>DSA</category>
+      <pubDate>Mon, 07 Dec 2026 15:18:11 +0000</pubDate>
+      <description><![CDATA[<p>To find the length of the shortest unsorted continuous subarray that, once sorted, makes the entire array sorted, you can solve it in $O(n)$ time and $O(1)$ auxiliary space using a single linear scan or two...</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/892/find-shortest-unsorted-continuous-subarray-makes-entire-array-sorted-sorted">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>How do you count 4Sum II tuples across four separate arrays in O(n^2) time using pair sum frequencies?</title>
+      <link>https://forum.a1lab.tech/post/891/count-4sum-ii-tuples-across-four-separate-arrays-o-n-2-time-using-pair-sum-frequ</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/891/count-4sum-ii-tuples-across-four-separate-arrays-o-n-2-time-using-pair-sum-frequ</guid>
+      <category>DSA</category>
+      <pubDate>Mon, 07 Dec 2026 15:16:24 +0000</pubDate>
+      <description><![CDATA[<p>To count 4Sum II tuples across four separate arrays (A, B, C, and D) in $O(n^2)$ time, split the four arrays into two pairs: (A, B) and (C, D).</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/891/count-4sum-ii-tuples-across-four-separate-arrays-o-n-2-time-using-pair-sum-frequ">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>How do you solve 4Sum in O(n^3) time while skipping duplicate quadruplets cleanly?</title>
+      <link>https://forum.a1lab.tech/post/890/solve-4sum-o-n-3-time-while-skipping-duplicate-quadruplets-cleanly</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/890/solve-4sum-o-n-3-time-while-skipping-duplicate-quadruplets-cleanly</guid>
+      <category>DSA</category>
+      <pubDate>Mon, 07 Dec 2026 15:06:56 +0000</pubDate>
+      <description><![CDATA[<p>To solve 4Sum in $O(n^3)$ time without duplicate quadruplets, start by sorting the array.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/890/solve-4sum-o-n-3-time-while-skipping-duplicate-quadruplets-cleanly">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>How do you find the maximum distance between two occurrences of the same element in an array in one pass?</title>
+      <link>https://forum.a1lab.tech/post/889/find-maximum-distance-between-two-occurrences-same-element-array-one-pass</link>
+      <guid isPermaLink="true">https://forum.a1lab.tech/post/889/find-maximum-distance-between-two-occurrences-same-element-array-one-pass</guid>
+      <category>DSA</category>
+      <pubDate>Mon, 07 Dec 2026 15:01:59 +0000</pubDate>
+      <description><![CDATA[<p>To find the maximum distance between two occurrences of the same element (j - i for matching elements at indices i and j) in a single pass, keep a hash map (or dictionary) that stores the first index where...</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/889/find-maximum-distance-between-two-occurrences-same-element-array-one-pass">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+    </item>
     <item>
       <title>How do you extract clean text and layout structure from complex multi-column PDFs before passing to an LLM?</title>
       <link>https://forum.a1lab.tech/post/888/extract-clean-text-layout-structure-complex-multi-column-pdfs-before-passing-llm</link>
@@ -37,7 +109,7 @@
       <guid isPermaLink="true">https://forum.a1lab.tech/post/885/find-all-leaders-array-elements-greater-than-all-elements-their-right-single-rig</guid>
       <category>DSA</category>
       <pubDate>Fri, 04 Dec 2026 13:31:42 +0000</pubDate>
-      <description><![CDATA[<p>Question: How do you find all leaders in an array (elements greater than all elements to their right) in a single right-to-left scan?</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/885/find-all-leaders-array-elements-greater-than-all-elements-their-right-single-rig">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <description><![CDATA[<p>A leader in an array is an element that is strictly greater than every element to its right.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/885/find-all-leaders-array-elements-greater-than-all-elements-their-right-single-rig">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
       <title>How do you encode and decode a list of arbitrary strings containing delimiters without escaping ambiguities</title>
@@ -45,7 +117,7 @@
       <guid isPermaLink="true">https://forum.a1lab.tech/post/884/encode-decode-list-arbitrary-strings-containing-delimiters-without-escaping-ambi</guid>
       <category>DSA</category>
       <pubDate>Fri, 04 Dec 2026 13:28:40 +0000</pubDate>
-      <description><![CDATA[<p>Question: How do you encode and decode a list of arbitrary strings containing delimiters without escaping ambiguities?</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/884/encode-decode-list-arbitrary-strings-containing-delimiters-without-escaping-ambi">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <description><![CDATA[<p>Escaping delimiters (like turning , into \,) can quickly get messy when your text already contains backslashes or commas.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/884/encode-decode-list-arbitrary-strings-containing-delimiters-without-escaping-ambi">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
     <item>
       <title>How do you compute the H-Index of a researcher in O(n) time using bucket counting sort instead of O(n log n) sorting?</title>
@@ -174,78 +246,6 @@
       <category>DSA</category>
       <pubDate>Tue, 01 Dec 2026 14:14:11 +0000</pubDate>
       <description><![CDATA[<p>Jab kisi custom class ya struct ko hash table ki key banana ho, to hash function aur equality comparison dono ka synchronized hona zaroori hai.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/868/design-custom-hash-function-custom-objects-c-unordered-map-java-hashmap">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you traverse a matrix in spiral order without getting off-by-one boundary bugs on rectangular grids?</title>
-      <link>https://forum.a1lab.tech/post/867/traverse-matrix-spiral-order-without-getting-off-one-boundary-bugs-rectangular-g</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/867/traverse-matrix-spiral-order-without-getting-off-one-boundary-bugs-rectangular-g</guid>
-      <category>DSA</category>
-      <pubDate>Tue, 01 Dec 2026 14:12:14 +0000</pubDate>
-      <description><![CDATA[<p>Rectangular ($m \times n$) matrix ko spiral order mein traverse karne mein sab se common bug top-to-bottom aur right-to-left loops chalate waqt aata hai.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/867/traverse-matrix-spiral-order-without-getting-off-one-boundary-bugs-rectangular-g">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you find the maximum circular subarray sum by comparing normal Kadane with total sum minus minimum subarray?</title>
-      <link>https://forum.a1lab.tech/post/866/find-maximum-circular-subarray-sum-comparing-normal-kadane-total-sum-minus-minim</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/866/find-maximum-circular-subarray-sum-comparing-normal-kadane-total-sum-minus-minim</guid>
-      <category>DSA</category>
-      <pubDate>Tue, 01 Dec 2026 14:09:23 +0000</pubDate>
-      <description><![CDATA[<p>Circular array mein subarray end se wrap ho kar start mein aa sakta hai. Is ko solve karne ke liye hum do cases dekhte hain aur un mein se jo maximum ho woh lete hain:</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/866/find-maximum-circular-subarray-sum-comparing-normal-kadane-total-sum-minus-minim">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you check if a subarray sum is a multiple of K using modulo remainder collisions in a hash map?</title>
-      <link>https://forum.a1lab.tech/post/865/check-if-subarray-sum-multiple-k-using-modulo-remainder-collisions-hash-map</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/865/check-if-subarray-sum-multiple-k-using-modulo-remainder-collisions-hash-map</guid>
-      <category>DSA</category>
-      <pubDate>Tue, 01 Dec 2026 14:05:46 +0000</pubDate>
-      <description><![CDATA[<p>Jab aapko check karna ho ke kisi array mein koi contiguous subarray aisa hai ya nahi jis ka sum $K$ ka multiple ho (yani sum % K == 0), to hum running prefix sum ke saath modulo remainder ka trick use karte...</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/865/check-if-subarray-sum-multiple-k-using-modulo-remainder-collisions-hash-map">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you find a contiguous subarray with equal numbers of 0s and 1s by mapping 0 to -1?</title>
-      <link>https://forum.a1lab.tech/post/864/find-contiguous-subarray-equal-numbers-0s-1s-mapping-0-1</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/864/find-contiguous-subarray-equal-numbers-0s-1s-mapping-0-1</guid>
-      <category>DSA</category>
-      <pubDate>Tue, 01 Dec 2026 14:00:57 +0000</pubDate>
-      <description><![CDATA[<p>Yeh tamam 15 advanced array, prefix sum, matrix, aur two-pointer problems ki complete, professional guide hai.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/864/find-contiguous-subarray-equal-numbers-0s-1s-mapping-0-1">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you merge two sorted arrays in-place from the back without overwriting unmerged elements?</title>
-      <link>https://forum.a1lab.tech/post/863/merge-two-sorted-arrays-place-back-without-overwriting-unmerged-elements</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/863/merge-two-sorted-arrays-place-back-without-overwriting-unmerged-elements</guid>
-      <category>DSA</category>
-      <pubDate>Tue, 01 Dec 2026 13:54:38 +0000</pubDate>
-      <description><![CDATA[<p>Given two sorted integer arrays nums1 of size $m + n$ (with $m$ active elements and $n$ trailing blank/zero slots) and nums2 of size $n$, the task is to merge nums2 into nums1 as a single sorted array.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/863/merge-two-sorted-arrays-place-back-without-overwriting-unmerged-elements">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How does the Dutch National Flag three-way partitioning algorithm sort 0s, 1s, and 2s in a single pass?</title>
-      <link>https://forum.a1lab.tech/post/862/dutch-national-flag-three-way-partitioning-algorithm-sort-0s-1s-2s-single-pass</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/862/dutch-national-flag-three-way-partitioning-algorithm-sort-0s-1s-2s-single-pass</guid>
-      <category>DSA</category>
-      <pubDate>Tue, 01 Dec 2026 13:53:21 +0000</pubDate>
-      <description><![CDATA[<p>The Dutch National Flag (DNF) Algorithm, designed by Edsger Dijkstra, partitions an array containing only three distinct keys (typically 0, 1, and 2) into sorted order in a single pass ($O(n)$ time) and...</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/862/dutch-national-flag-three-way-partitioning-algorithm-sort-0s-1s-2s-single-pass">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you find the next lexicographical permutation of an array in O(n) time and O(1) space?</title>
-      <link>https://forum.a1lab.tech/post/861/find-next-lexicographical-permutation-array-o-n-time-o-1-space</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/861/find-next-lexicographical-permutation-array-o-n-time-o-1-space</guid>
-      <category>DSA</category>
-      <pubDate>Tue, 01 Dec 2026 13:52:05 +0000</pubDate>
-      <description><![CDATA[<p>The Next Permutation algorithm rearranges an array of numbers into the lexicographically next greater permutation.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/861/find-next-lexicographical-permutation-array-o-n-time-o-1-space">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you mark zeroes in an m x n matrix in O(1) space using the first row and column as flag markers?</title>
-      <link>https://forum.a1lab.tech/post/860/mark-zeroes-m-x-n-matrix-o-1-space-using-first-row-column-flag-markers</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/860/mark-zeroes-m-x-n-matrix-o-1-space-using-first-row-column-flag-markers</guid>
-      <category>DSA</category>
-      <pubDate>Tue, 01 Dec 2026 13:51:20 +0000</pubDate>
-      <description><![CDATA[<p>The Set Matrix Zeroes problem requires setting an entire row and column to zero whenever a cell contains 0, operating on an $m \times n$ matrix.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/860/mark-zeroes-m-x-n-matrix-o-1-space-using-first-row-column-flag-markers">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you rotate an n x n matrix 90 degrees clockwise in-place using transpose and row reversal?</title>
-      <link>https://forum.a1lab.tech/post/859/rotate-n-x-n-matrix-90-degrees-clockwise-place-using-transpose-row-reversal</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/859/rotate-n-x-n-matrix-90-degrees-clockwise-place-using-transpose-row-reversal</guid>
-      <category>DSA</category>
-      <pubDate>Tue, 01 Dec 2026 13:50:47 +0000</pubDate>
-      <description><![CDATA[<p>Rotating an $n \times n$ 2D matrix clockwise by $90^\circ$ requires moving each element at coordinate $(r, c)$ to the new coordinate $(c, n - 1 - r)$.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/859/rotate-n-x-n-matrix-90-degrees-clockwise-place-using-transpose-row-reversal">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
     </item>
   </channel>
 </rss>
