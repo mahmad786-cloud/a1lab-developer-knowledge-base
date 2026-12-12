@@ -333,9 +333,19 @@
     313,
     314,
     315,
-    316
+    316,
+    317,
+    318,
+    319,
+    320,
+    321,
+    322,
+    323,
+    324,
+    325,
+    326
   ],
-  "telegraph_issue": 31,
+  "telegraph_issue": 32,
   "telegraph_pages": [
     "https://telegra.ph/A1Lab-Engineering-Digest-1-10-New-Developer-Solutions-Nov-29-2026-11-29",
     "https://telegra.ph/A1Lab-Engineering-Digest-2-10-New-Developer-Solutions-Nov-29-2026-11-29",
@@ -367,6 +377,7 @@
     "https://telegra.ph/A1Lab-Engineering-Digest-28-10-New-Developer-Solutions-Dec-09-2026-12-09",
     "https://telegra.ph/A1Lab-Engineering-Digest-29-10-New-Developer-Solutions-Dec-10-2026-12-10",
     "https://telegra.ph/A1Lab-Engineering-Digest-30-10-New-Developer-Solutions-Dec-11-2026-12-11",
-    "https://telegra.ph/A1Lab-Engineering-Digest-31-10-New-Developer-Solutions-Dec-11-2026-12-11"
+    "https://telegra.ph/A1Lab-Engineering-Digest-31-10-New-Developer-Solutions-Dec-11-2026-12-11",
+    "https://telegra.ph/A1Lab-Engineering-Digest-32-10-New-Developer-Solutions-Dec-12-2026-12-12"
   ]
 }
