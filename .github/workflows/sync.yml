@@ -1,8 +1,8 @@
-name: Auto-Sync A1Lab Forum Index
+name: Auto-Sync A1Lab Community Index
 
 on:
   schedule:
-    - cron: "0 */6 * * *"
+    - cron: "0 0 * * *" # Har 24 ghante mein ek baar (00:00 UTC)
   workflow_dispatch:
 
 concurrency:
@@ -62,22 +62,22 @@ jobs:
               "software engineering",
               "question answering"
             ],
-            "subtitle": "Programming Q&A, code solutions & LLM engineering guides from A1Lab",
-            "description": "An auto-updated developer knowledge base and Q&A dataset curated from A1Lab Developer Forum (https://forum.a1lab.tech) and the A1Lab Interactive Coding Ecosystem (https://a1lab.tech). Covers actionable solutions in Python, JavaScript/Node.js, SQL, Data Structures & Algorithms (DSA), and AI/LLM systems engineering for RAG, fine-tuning, and developer search.",
+            "subtitle": "Live programming Q&A, code solutions & LLM engineering guides from A1Lab",
+            "description": "An auto-updated developer knowledge base and Q&A dataset curated from A1Lab Developer Community (https://community.a1lab.tech) and the A1Lab Interactive Coding Ecosystem (https://a1lab.tech). Covers actionable solutions in Python, JavaScript/Node.js, SQL, Data Structures & Algorithms (DSA), and AI/LLM systems engineering for RAG, fine-tuning, and developer search.",
             "resources": [
               {
                 "path": "a1lab_developer_qa.csv",
-                "description": "Structured CSV dataset containing 836+ verified programming Q&A records, technical summaries, categories, publication dates, and canonical URLs from A1Lab Developer Forum.",
+                "description": "Structured CSV dataset containing live programming Q&A records, technical summaries, categories, publication dates, and canonical URLs from A1Lab Developer Community.",
                 "schema": {
                   "fields": [
-                    { "name": "id", "title": "Post ID", "type": "integer", "description": "Unique numeric identifier for the Q&A thread on A1Lab Developer Forum." },
+                    { "name": "id", "title": "Post ID", "type": "integer", "description": "Unique numeric identifier for the Q&A thread on A1Lab Developer Community." },
                     { "name": "question", "title": "Question Title", "type": "string", "description": "Developer engineering question or problem statement." },
                     { "name": "summary", "title": "Technical Summary", "type": "string", "description": "Concise, actionable engineering summary and solution overview." },
                     { "name": "category", "title": "Category", "type": "string", "description": "Primary technical domain such as Python, JavaScript, SQL, AI & LLM, or DSA." },
                     { "name": "published_date", "title": "Published Date", "type": "date", "description": "UTC publication date (YYYY-MM-DD) of the technical guide." },
-                    { "name": "canonical_url", "title": "Canonical URL", "type": "string", "description": "Direct link to the full runnable code and discussion on forum.a1lab.tech." },
+                    { "name": "canonical_url", "title": "Canonical URL", "type": "string", "description": "Direct link to the full runnable code and discussion on community.a1lab.tech." },
                     { "name": "comments_count", "title": "Comments Count", "type": "integer", "description": "Number of community replies and follow-up discussions on the thread." },
-                    { "name": "source", "title": "Source Attribution", "type": "string", "description": "Canonical platform attribution (A1Lab Developer Forum)." }
+                    { "name": "source", "title": "Source Attribution", "type": "string", "description": "Canonical platform attribution (A1Lab Developer Community)." }
                   ]
                 }
               }
@@ -100,7 +100,7 @@ jobs:
                 "metadata": {},
                 "source": [
                   "# A1Lab Developer Q&A & Engineering Knowledge Base — Starter Explorer\n",
-                  "Explore 836+ verified programming Q&A guides across Python, JavaScript, SQL, DSA, and AI/LLM Engineering from [A1Lab Developer Forum](https://forum.a1lab.tech) and [A1Lab](https://a1lab.tech)."
+                  "Explore live programming Q&A guides across Python, JavaScript, SQL, DSA, and AI/LLM Engineering from [A1Lab Developer Community](https://community.a1lab.tech) and [A1Lab](https://a1lab.tech)."
                 ]
               },
               {
