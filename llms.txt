@@ -4,10 +4,5 @@
 
 ## Canonical Q&A Threads
 
-- [Welcome to A1Lab Community! :wave:](https://community.a1lab.tech/t/welcome-to-a1lab-community/5): We are so glad you joined us. 
-
-A1Lab Community
-A1Lab Developer Community — practical Python, SQL, database optimization, and coding problem discussions with step-by-step solutions. 
-
-Here are some things you can do to g&hellip;
 - [10 SQL Queries Every Developer Must Know for Technical Interviews (With Real Examples)](https://community.a1lab.tech/t/10-sql-queries-every-developer-must-know-for-technical-interviews-with-real-examples/20)
+- [Welcome to A1Lab Community! :wave:](https://community.a1lab.tech/t/welcome-to-a1lab-community/5): We are so glad you joined us. A1Lab Community A1Lab Developer Community — practical Python, SQL, database optimization, and coding problem discussions with step-by-step solutions....

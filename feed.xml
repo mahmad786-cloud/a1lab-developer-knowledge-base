@@ -6,20 +6,7 @@
     <atom:link href="https://raw.githubusercontent.com/mahmad786-cloud/a1lab-developer-knowledge-base/main/feed.xml" rel="self" type="application/rss+xml" />
     <description>Curated programming solutions, debugging guides, and system design discussions from A1Lab Developer Community.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 07:51:36 +0000</lastBuildDate>
-    <item>
-      <title>Welcome to A1Lab Community! :wave:</title>
-      <link>https://community.a1lab.tech/t/welcome-to-a1lab-community/5</link>
-      <guid isPermaLink="true">https://community.a1lab.tech/t/welcome-to-a1lab-community/5</guid>
-      <category>General</category>
-      <pubDate>Tue, 15 Dec 2026 17:42:21 +0000</pubDate>
-      <description><![CDATA[<p>We are so glad you joined us. 
-
-A1Lab Community
-A1Lab Developer Community — practical Python, SQL, database optimization, and coding problem discussions with step-by-step solutions. 
-
-Here are some things you can do to g&amp;hellip;</p><p><strong>Category:</strong> General</p><p><a href="https://community.a1lab.tech/t/welcome-to-a1lab-community/5">Read Full Runnable Code &amp; Solution on A1Lab Community &rarr;</a></p>]]></description>
-    </item>
+    <lastBuildDate>Thu, 17 Dec 2026 07:56:41 +0000</lastBuildDate>
     <item>
       <title>10 SQL Queries Every Developer Must Know for Technical Interviews (With Real Examples)</title>
       <link>https://community.a1lab.tech/t/10-sql-queries-every-developer-must-know-for-technical-interviews-with-real-examples/20</link>
@@ -27,6 +14,14 @@ Here are some things you can do to g&amp;hellip;</p><p><strong>Category:</strong
       <category>SQL &amp; Databases</category>
       <pubDate>Wed, 16 Dec 2026 12:29:59 +0000</pubDate>
       <description><![CDATA[<p>10 SQL Queries Every Developer Must Know for Technical Interviews (With Real Examples)</p><p><strong>Category:</strong> SQL &amp; Databases</p><p><a href="https://community.a1lab.tech/t/10-sql-queries-every-developer-must-know-for-technical-interviews-with-real-examples/20">Read Full Runnable Code &amp; Solution on A1Lab Community &rarr;</a></p>]]></description>
+    </item>
+    <item>
+      <title>Welcome to A1Lab Community! :wave:</title>
+      <link>https://community.a1lab.tech/t/welcome-to-a1lab-community/5</link>
+      <guid isPermaLink="true">https://community.a1lab.tech/t/welcome-to-a1lab-community/5</guid>
+      <category>General</category>
+      <pubDate>Tue, 15 Dec 2026 17:42:21 +0000</pubDate>
+      <description><![CDATA[<p>We are so glad you joined us. A1Lab Community A1Lab Developer Community — practical Python, SQL, database optimization, and coding problem discussions with step-by-step solutions....</p><p><strong>Category:</strong> General</p><p><a href="https://community.a1lab.tech/t/welcome-to-a1lab-community/5">Read Full Runnable Code &amp; Solution on A1Lab Community &rarr;</a></p>]]></description>
     </item>
   </channel>
 </rss>
