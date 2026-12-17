@@ -1,251 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="[http://www.w3.org/2005/Atom](http://www.w3.org/2005/Atom)">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>A1Lab Engineering Digest — Developer Q&amp;A</title>
-    <link>https://forum.a1lab.tech</link>
+    <link>https://community.a1lab.tech</link>
     <atom:link href="https://raw.githubusercontent.com/mahmad786-cloud/a1lab-developer-knowledge-base/main/feed.xml" rel="self" type="application/rss+xml" />
-    <description>Curated programming solutions, debugging guides, and system design discussions from A1Lab Developer Forum.</description>
+    <description>Curated programming solutions, debugging guides, and system design discussions from A1Lab Developer Community.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 23:43:47 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:51:36 +0000</lastBuildDate>
     <item>
-      <title>How do you compute Corporate Flight Bookings seat totals in O(n + k) time using a difference array?</title>
-      <link>https://forum.a1lab.tech/post/897/compute-corporate-flight-bookings-seat-totals-o-n-k-time-using-difference-array</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/897/compute-corporate-flight-bookings-seat-totals-o-n-k-time-using-difference-array</guid>
-      <category>DSA</category>
-      <pubDate>Mon, 07 Dec 2026 15:44:07 +0000</pubDate>
-      <description><![CDATA[<p>To find the total seats for each flight from 1 to n across k bookings [first, last, seats] in $O(n + k)$ time, use a difference array.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/897/compute-corporate-flight-bookings-seat-totals-o-n-k-time-using-difference-array">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>Welcome to A1Lab Community! :wave:</title>
+      <link>https://community.a1lab.tech/t/welcome-to-a1lab-community/5</link>
+      <guid isPermaLink="true">https://community.a1lab.tech/t/welcome-to-a1lab-community/5</guid>
+      <category>General</category>
+      <pubDate>Tue, 15 Dec 2026 17:42:21 +0000</pubDate>
+      <description><![CDATA[<p>We are so glad you joined us. 
+
+A1Lab Community
+A1Lab Developer Community — practical Python, SQL, database optimization, and coding problem discussions with step-by-step solutions. 
+
+Here are some things you can do to g&amp;hellip;</p><p><strong>Category:</strong> General</p><p><a href="https://community.a1lab.tech/t/welcome-to-a1lab-community/5">Read Full Runnable Code &amp; Solution on A1Lab Community &rarr;</a></p>]]></description>
     </item>
     <item>
-      <title>How do you find the maximum length of a subarray with positive product without overflowing 64-bit integers?</title>
-      <link>https://forum.a1lab.tech/post/896/find-maximum-length-subarray-positive-product-without-overflowing-64-bit-integer</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/896/find-maximum-length-subarray-positive-product-without-overflowing-64-bit-integer</guid>
-      <category>DSA</category>
-      <pubDate>Mon, 07 Dec 2026 15:35:35 +0000</pubDate>
-      <description><![CDATA[<p>Multiplying actual numbers in a subarray quickly overflows a 64-bit integer even twenty numbers around 10^4 can exceed 9.22 × 10^18.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/896/find-maximum-length-subarray-positive-product-without-overflowing-64-bit-integer">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you implement a Brick Wall minimum-cuts solver by hashing prefix edge positions?</title>
-      <link>https://forum.a1lab.tech/post/895/implement-brick-wall-minimum-cuts-solver-hashing-prefix-edge-positions</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/895/implement-brick-wall-minimum-cuts-solver-hashing-prefix-edge-positions</guid>
-      <category>DSA</category>
-      <pubDate>Mon, 07 Dec 2026 15:32:10 +0000</pubDate>
-      <description><![CDATA[<p>To find the minimum number of vertical cuts needed to cross a brick wall while cutting through the fewest bricks, use a hash map to count where brick edges line up across the rows.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/895/implement-brick-wall-minimum-cuts-solver-hashing-prefix-edge-positions">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you traverse a matrix diagonally (zigzag anti-diagonals) by grouping cells with identical i + j indices?</title>
-      <link>https://forum.a1lab.tech/post/894/traverse-matrix-diagonally-zigzag-anti-diagonals-grouping-cells-identical-j-indi</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/894/traverse-matrix-diagonally-zigzag-anti-diagonals-grouping-cells-identical-j-indi</guid>
-      <category>DSA</category>
-      <pubDate>Mon, 07 Dec 2026 15:29:34 +0000</pubDate>
-      <description><![CDATA[<p>Radix Sort usually works on positive whole numbers because their binary representations automatically line up in numerical order.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/894/traverse-matrix-diagonally-zigzag-anti-diagonals-grouping-cells-identical-j-indi">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you check if two strings are isomorphic using bidirectional character-to character mapping?</title>
-      <link>https://forum.a1lab.tech/post/893/check-if-two-strings-isomorphic-using-bidirectional-character-character-mapping</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/893/check-if-two-strings-isomorphic-using-bidirectional-character-character-mapping</guid>
-      <category>DSA</category>
-      <pubDate>Mon, 07 Dec 2026 15:21:50 +0000</pubDate>
-      <description><![CDATA[<p>Two strings s and t are isomorphic if characters in s can be replaced one-to-one to form t, preserving character order.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/893/check-if-two-strings-isomorphic-using-bidirectional-character-character-mapping">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you find the shortest unsorted continuous subarray that makes the entire array sorted when sorted?</title>
-      <link>https://forum.a1lab.tech/post/892/find-shortest-unsorted-continuous-subarray-makes-entire-array-sorted-sorted</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/892/find-shortest-unsorted-continuous-subarray-makes-entire-array-sorted-sorted</guid>
-      <category>DSA</category>
-      <pubDate>Mon, 07 Dec 2026 15:18:11 +0000</pubDate>
-      <description><![CDATA[<p>To find the length of the shortest unsorted continuous subarray that, once sorted, makes the entire array sorted, you can solve it in $O(n)$ time and $O(1)$ auxiliary space using a single linear scan or two...</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/892/find-shortest-unsorted-continuous-subarray-makes-entire-array-sorted-sorted">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you count 4Sum II tuples across four separate arrays in O(n^2) time using pair sum frequencies?</title>
-      <link>https://forum.a1lab.tech/post/891/count-4sum-ii-tuples-across-four-separate-arrays-o-n-2-time-using-pair-sum-frequ</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/891/count-4sum-ii-tuples-across-four-separate-arrays-o-n-2-time-using-pair-sum-frequ</guid>
-      <category>DSA</category>
-      <pubDate>Mon, 07 Dec 2026 15:16:24 +0000</pubDate>
-      <description><![CDATA[<p>To count 4Sum II tuples across four separate arrays (A, B, C, and D) in $O(n^2)$ time, split the four arrays into two pairs: (A, B) and (C, D).</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/891/count-4sum-ii-tuples-across-four-separate-arrays-o-n-2-time-using-pair-sum-frequ">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you solve 4Sum in O(n^3) time while skipping duplicate quadruplets cleanly?</title>
-      <link>https://forum.a1lab.tech/post/890/solve-4sum-o-n-3-time-while-skipping-duplicate-quadruplets-cleanly</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/890/solve-4sum-o-n-3-time-while-skipping-duplicate-quadruplets-cleanly</guid>
-      <category>DSA</category>
-      <pubDate>Mon, 07 Dec 2026 15:06:56 +0000</pubDate>
-      <description><![CDATA[<p>To solve 4Sum in $O(n^3)$ time without duplicate quadruplets, start by sorting the array.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/890/solve-4sum-o-n-3-time-while-skipping-duplicate-quadruplets-cleanly">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you find the maximum distance between two occurrences of the same element in an array in one pass?</title>
-      <link>https://forum.a1lab.tech/post/889/find-maximum-distance-between-two-occurrences-same-element-array-one-pass</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/889/find-maximum-distance-between-two-occurrences-same-element-array-one-pass</guid>
-      <category>DSA</category>
-      <pubDate>Mon, 07 Dec 2026 15:01:59 +0000</pubDate>
-      <description><![CDATA[<p>To find the maximum distance between two occurrences of the same element (j - i for matching elements at indices i and j) in a single pass, keep a hash map (or dictionary) that stores the first index where...</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/889/find-maximum-distance-between-two-occurrences-same-element-array-one-pass">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you extract clean text and layout structure from complex multi-column PDFs before passing to an LLM?</title>
-      <link>https://forum.a1lab.tech/post/888/extract-clean-text-layout-structure-complex-multi-column-pdfs-before-passing-llm</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/888/extract-clean-text-layout-structure-complex-multi-column-pdfs-before-passing-llm</guid>
-      <category>AI &amp; LLM</category>
-      <pubDate>Sat, 05 Dec 2026 15:00:30 +0000</pubDate>
-      <description><![CDATA[<p>Plain PDF text extractors read text in the raw order it was saved inside the PDF file, which scrambles multi-column pages into mixed-up sentences.</p><p><strong>Category:</strong> AI &amp; LLM</p><p><a href="https://forum.a1lab.tech/post/888/extract-clean-text-layout-structure-complex-multi-column-pdfs-before-passing-llm">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>What is constrained decoding with finite-state machines and how does it eliminate JSON syntax errors completely?</title>
-      <link>https://forum.a1lab.tech/post/887/constrained-decoding-finite-state-machines-eliminate-json-syntax-errors-complete</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/887/constrained-decoding-finite-state-machines-eliminate-json-syntax-errors-complete</guid>
-      <category>AI &amp; LLM</category>
-      <pubDate>Fri, 04 Dec 2026 17:47:40 +0000</pubDate>
-      <description><![CDATA[<p>Constrained decoding with a finite-state machine (FSM) forces an LLM to only pick valid next tokens that match a JSON schema.</p><p><strong>Category:</strong> AI &amp; LLM</p><p><a href="https://forum.a1lab.tech/post/887/constrained-decoding-finite-state-machines-eliminate-json-syntax-errors-complete">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you handle CORS, authentication, and token budgets when exposing an LLM proxy endpoint to mobile apps?</title>
-      <link>https://forum.a1lab.tech/post/886/handle-cors-authentication-token-budgets-exposing-llm-proxy-endpoint-mobile-apps</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/886/handle-cors-authentication-token-budgets-exposing-llm-proxy-endpoint-mobile-apps</guid>
-      <category>AI &amp; LLM</category>
-      <pubDate>Fri, 04 Dec 2026 15:54:23 +0000</pubDate>
-      <description><![CDATA[<p>Mobile apps should never store your real LLM API key inside the app, because anyone can decompile the app and steal it.</p><p><strong>Category:</strong> AI &amp; LLM</p><p><a href="https://forum.a1lab.tech/post/886/handle-cors-authentication-token-budgets-exposing-llm-proxy-endpoint-mobile-apps">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you find all leaders in an array (elements greater than all elements to their right) in a single right-to-left scan</title>
-      <link>https://forum.a1lab.tech/post/885/find-all-leaders-array-elements-greater-than-all-elements-their-right-single-rig</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/885/find-all-leaders-array-elements-greater-than-all-elements-their-right-single-rig</guid>
-      <category>DSA</category>
-      <pubDate>Fri, 04 Dec 2026 13:31:42 +0000</pubDate>
-      <description><![CDATA[<p>A leader in an array is an element that is strictly greater than every element to its right.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/885/find-all-leaders-array-elements-greater-than-all-elements-their-right-single-rig">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you encode and decode a list of arbitrary strings containing delimiters without escaping ambiguities</title>
-      <link>https://forum.a1lab.tech/post/884/encode-decode-list-arbitrary-strings-containing-delimiters-without-escaping-ambi</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/884/encode-decode-list-arbitrary-strings-containing-delimiters-without-escaping-ambi</guid>
-      <category>DSA</category>
-      <pubDate>Fri, 04 Dec 2026 13:28:40 +0000</pubDate>
-      <description><![CDATA[<p>Escaping delimiters (like turning , into \,) can quickly get messy when your text already contains backslashes or commas.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/884/encode-decode-list-arbitrary-strings-containing-delimiters-without-escaping-ambi">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you compute the H-Index of a researcher in O(n) time using bucket counting sort instead of O(n log n) sorting?</title>
-      <link>https://forum.a1lab.tech/post/883/compute-h-index-researcher-o-n-time-using-bucket-counting-sort-instead-o-n-log-n</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/883/compute-h-index-researcher-o-n-time-using-bucket-counting-sort-instead-o-n-log-n</guid>
-      <category>DSA</category>
-      <pubDate>Fri, 04 Dec 2026 13:25:25 +0000</pubDate>
-      <description><![CDATA[<p>Question: How do you compute the H-Index of a researcher in $O(n)$ time using bucket counting sort instead of $O(n \log n)$ sorting?</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/883/compute-h-index-researcher-o-n-time-using-bucket-counting-sort-instead-o-n-log-n">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you find the minimum number of swaps required to group all 1s together in a circular binary array?</title>
-      <link>https://forum.a1lab.tech/post/882/find-minimum-number-swaps-required-group-all-1s-together-circular-binary-array</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/882/find-minimum-number-swaps-required-group-all-1s-together-circular-binary-array</guid>
-      <category>DSA</category>
-      <pubDate>Fri, 04 Dec 2026 13:19:35 +0000</pubDate>
-      <description><![CDATA[<p>Question: How do you find the minimum number of swaps required to group all 1s together in a circular binary array?</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/882/find-minimum-number-swaps-required-group-all-1s-together-circular-binary-array">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How does Radix Sort handle negative integers and 64-bit IEEE-754 floating-point numbers in O(n) time?</title>
-      <link>https://forum.a1lab.tech/post/881/radix-sort-handle-negative-integers-64-bit-ieee-754-floating-point-numbers-o-n-t</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/881/radix-sort-handle-negative-integers-64-bit-ieee-754-floating-point-numbers-o-n-t</guid>
-      <category>DSA</category>
-      <pubDate>Fri, 04 Dec 2026 07:51:59 +0000</pubDate>
-      <description><![CDATA[<p>Question: How does Radix Sort handle negative integers and 64-bit IEEE-754 floating-point numbers in $O(n)$ time?</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/881/radix-sort-handle-negative-integers-64-bit-ieee-754-floating-point-numbers-o-n-t">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you use DSPy signatures and optimizers to automatically tune prompts instead of manual trial-and-error?</title>
-      <link>https://forum.a1lab.tech/post/880/use-dspy-signatures-optimizers-automatically-tune-prompts-instead-manual-trial-e</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/880/use-dspy-signatures-optimizers-automatically-tune-prompts-instead-manual-trial-e</guid>
-      <category>AI &amp; LLM</category>
-      <pubDate>Thu, 03 Dec 2026 15:36:33 +0000</pubDate>
-      <description><![CDATA[<p>DSPy replaces manual prompt writing with clean Python code. You define what inputs and outputs you want using a Signature, and an Optimizer automatically tests and picks the best prompt instructions and...</p><p><strong>Category:</strong> AI &amp; LLM</p><p><a href="https://forum.a1lab.tech/post/880/use-dspy-signatures-optimizers-automatically-tune-prompts-instead-manual-trial-e">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you store and replay full LLM conversation trees with branching edits like ChatGPT?</title>
-      <link>https://forum.a1lab.tech/post/879/store-replay-full-llm-conversation-trees-branching-edits-like-chatgpt</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/879/store-replay-full-llm-conversation-trees-branching-edits-like-chatgpt</guid>
-      <category>AI &amp; LLM</category>
-      <pubDate>Thu, 03 Dec 2026 14:55:36 +0000</pubDate>
-      <description><![CDATA[<p>To store and replay branching chats like ChatGPT, save every message as a node in a tree instead of a flat list.</p><p><strong>Category:</strong> AI &amp; LLM</p><p><a href="https://forum.a1lab.tech/post/879/store-replay-full-llm-conversation-trees-branching-edits-like-chatgpt">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you implement multi-model voting (self-consistency) to improve accuracy on complex math and logic tasks?</title>
-      <link>https://forum.a1lab.tech/post/878/implement-multi-model-voting-self-consistency-improve-accuracy-complex-math-logi</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/878/implement-multi-model-voting-self-consistency-improve-accuracy-complex-math-logi</guid>
-      <category>AI &amp; LLM</category>
-      <pubDate>Thu, 03 Dec 2026 14:45:28 +0000</pubDate>
-      <description><![CDATA[<p>Multi-model voting (also called self-consistency) asks a few AI models the same math or logic question at the same time. Then, it picks the answer that gets the most votes.</p><p><strong>Category:</strong> AI &amp; LLM</p><p><a href="https://forum.a1lab.tech/post/878/implement-multi-model-voting-self-consistency-improve-accuracy-complex-math-logi">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you detect if a 9x9 Sudoku board is valid in a single pass using bitmasks instead of hash sets?</title>
-      <link>https://forum.a1lab.tech/post/877/detect-if-9x9-sudoku-board-valid-single-pass-using-bitmasks-instead-hash-sets</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/877/detect-if-9x9-sudoku-board-valid-single-pass-using-bitmasks-instead-hash-sets</guid>
-      <category>DSA</category>
-      <pubDate>Tue, 01 Dec 2026 14:50:24 +0000</pubDate>
-      <description><![CDATA[<p>Jab aap 9x9 Sudoku board validate karte hain, to aam taur par log 9 row sets, 9 column sets, aur 9 box sets banate hain.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/877/detect-if-9x9-sudoku-board-valid-single-pass-using-bitmasks-instead-hash-sets">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you find the longest well-performing interval where tiring days strictly exceed non-tiring days?</title>
-      <link>https://forum.a1lab.tech/post/876/find-longest-well-performing-interval-tiring-days-strictly-exceed-non-tiring-day</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/876/find-longest-well-performing-interval-tiring-days-strictly-exceed-non-tiring-day</guid>
-      <category>DSA</category>
-      <pubDate>Tue, 01 Dec 2026 14:46:20 +0000</pubDate>
-      <description><![CDATA[<p>A well-performing interval is a contiguous subarray where tiring days strictly outnumber non-tiring days. Map each element x to:</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/876/find-longest-well-performing-interval-tiring-days-strictly-exceed-non-tiring-day">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you rearrange positive and negative integers alternately while preserving relative order?</title>
-      <link>https://forum.a1lab.tech/post/875/rearrange-positive-negative-integers-alternately-while-preserving-relative-order</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/875/rearrange-positive-negative-integers-alternately-while-preserving-relative-order</guid>
-      <category>DSA</category>
-      <pubDate>Tue, 01 Dec 2026 14:43:47 +0000</pubDate>
-      <description><![CDATA[<p>Rearranging positive and negative integers alternately (pos, neg, pos, neg, ... or starting with neg) while preserving relative order (stability) has two distinct cases depending on constraints:</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/875/rearrange-positive-negative-integers-alternately-while-preserving-relative-order">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you find the equilibrium pivot index where left prefix sum equals right suffix sum in O(1) space?</title>
-      <link>https://forum.a1lab.tech/post/874/find-equilibrium-pivot-index-left-prefix-sum-equals-right-suffix-sum-o-1-space</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/874/find-equilibrium-pivot-index-left-prefix-sum-equals-right-suffix-sum-o-1-space</guid>
-      <category>DSA</category>
-      <pubDate>Tue, 01 Dec 2026 14:41:29 +0000</pubDate>
-      <description><![CDATA[<p>An equilibrium pivot index is an index i where the sum of all elements strictly to the left of i equals the sum of all elements strictly to the right of i:</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/874/find-equilibrium-pivot-index-left-prefix-sum-equals-right-suffix-sum-o-1-space">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you find the equilibrium pivot index where left prefix sum equals right suffix sum in O(1) space?</title>
-      <link>https://forum.a1lab.tech/post/873/find-equilibrium-pivot-index-left-prefix-sum-equals-right-suffix-sum-o-1-space</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/873/find-equilibrium-pivot-index-left-prefix-sum-equals-right-suffix-sum-o-1-space</guid>
-      <category>DSA</category>
-      <pubDate>Tue, 01 Dec 2026 14:41:10 +0000</pubDate>
-      <description><![CDATA[<p>An equilibrium pivot index is an index i where the sum of all elements strictly to the left of i equals the sum of all elements strictly to the right of i:</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/873/find-equilibrium-pivot-index-left-prefix-sum-equals-right-suffix-sum-o-1-space">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you count pairs with absolute difference K in O(n) time while handling duplicate values accurately?</title>
-      <link>https://forum.a1lab.tech/post/872/count-pairs-absolute-difference-k-o-n-time-while-handling-duplicate-values-accur</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/872/count-pairs-absolute-difference-k-o-n-time-while-handling-duplicate-values-accur</guid>
-      <category>DSA</category>
-      <pubDate>Tue, 01 Dec 2026 14:40:09 +0000</pubDate>
-      <description><![CDATA[<p>To count pairs $(i, j)$ with $i &lt; j$ (or unordered value pairs, depending on problem convention) such that $\vert{}a - b\vert{} = K$ in $O(n)$ time:</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/872/count-pairs-absolute-difference-k-o-n-time-while-handling-duplicate-values-accur">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you find the maximum product subarray when negative numbers flip minimum products into maximums?</title>
-      <link>https://forum.a1lab.tech/post/871/find-maximum-product-subarray-negative-numbers-flip-minimum-products-maximums</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/871/find-maximum-product-subarray-negative-numbers-flip-minimum-products-maximums</guid>
-      <category>DSA</category>
-      <pubDate>Tue, 01 Dec 2026 14:38:02 +0000</pubDate>
-      <description><![CDATA[<p>Unlike maximum subarray sum (where Kadane&#x27;s algorithm only tracks a single running sum), multiplication with negative numbers flips signs:</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/871/find-maximum-product-subarray-negative-numbers-flip-minimum-products-maximums">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you implement RandomizedSet with O(1) insert, delete, and getRandom using an array and index hash map?</title>
-      <link>https://forum.a1lab.tech/post/870/implement-randomizedset-o-1-insert-delete-getrandom-using-array-index-hash-map</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/870/implement-randomizedset-o-1-insert-delete-getrandom-using-array-index-hash-map</guid>
-      <category>DSA</category>
-      <pubDate>Tue, 01 Dec 2026 14:36:25 +0000</pubDate>
-      <description><![CDATA[<p>A standard array gives $O(1)$ random access (getRandom) and $O(1)$ amortized push/pop at the back, but deleting an arbitrary element takes $O(n)$ because later elements must shift.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/870/implement-randomizedset-o-1-insert-delete-getrandom-using-array-index-hash-map">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you find the duplicate number in an array of n+1 integers in O(1) space without modifying the input array?</title>
-      <link>https://forum.a1lab.tech/post/869/find-duplicate-number-array-n-1-integers-o-1-space-without-modifying-input-array</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/869/find-duplicate-number-array-n-1-integers-o-1-space-without-modifying-input-array</guid>
-      <category>DSA</category>
-      <pubDate>Tue, 01 Dec 2026 14:35:22 +0000</pubDate>
-      <description><![CDATA[<p>Jab aap ke paas $n + 1$ integers ka array ho jahan har number $1$ se $n$ ke darmiyan ho (Pigeonhole Principle ki wajah se kam az kam aik number duplicate hoga), aur aap input array ko modify nahi kar sakte aur...</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/869/find-duplicate-number-array-n-1-integers-o-1-space-without-modifying-input-array">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
-    </item>
-    <item>
-      <title>How do you design a custom hash function for custom objects in C++ unordered_map and Java HashMap?</title>
-      <link>https://forum.a1lab.tech/post/868/design-custom-hash-function-custom-objects-c-unordered-map-java-hashmap</link>
-      <guid isPermaLink="true">https://forum.a1lab.tech/post/868/design-custom-hash-function-custom-objects-c-unordered-map-java-hashmap</guid>
-      <category>DSA</category>
-      <pubDate>Tue, 01 Dec 2026 14:14:11 +0000</pubDate>
-      <description><![CDATA[<p>Jab kisi custom class ya struct ko hash table ki key banana ho, to hash function aur equality comparison dono ka synchronized hona zaroori hai.</p><p><strong>Category:</strong> DSA</p><p><a href="https://forum.a1lab.tech/post/868/design-custom-hash-function-custom-objects-c-unordered-map-java-hashmap">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>]]></description>
+      <title>10 SQL Queries Every Developer Must Know for Technical Interviews (With Real Examples)</title>
+      <link>https://community.a1lab.tech/t/10-sql-queries-every-developer-must-know-for-technical-interviews-with-real-examples/20</link>
+      <guid isPermaLink="true">https://community.a1lab.tech/t/10-sql-queries-every-developer-must-know-for-technical-interviews-with-real-examples/20</guid>
+      <category>SQL &amp; Databases</category>
+      <pubDate>Wed, 16 Dec 2026 12:29:59 +0000</pubDate>
+      <description><![CDATA[<p>10 SQL Queries Every Developer Must Know for Technical Interviews (With Real Examples)</p><p><strong>Category:</strong> SQL &amp; Databases</p><p><a href="https://community.a1lab.tech/t/10-sql-queries-every-developer-must-know-for-technical-interviews-with-real-examples/20">Read Full Runnable Code &amp; Solution on A1Lab Community &rarr;</a></p>]]></description>
     </item>
   </channel>
 </rss>
