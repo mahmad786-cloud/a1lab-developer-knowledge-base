@@ -1,19 +1,12 @@
-<div align="center">
-
 # 🚀 A1Lab Developer Knowledge Base
 
 ### Live Q&A, Code Solutions & Engineering Index
 
 Automatically synchronized index of practical programming solutions, tutorials, and technical discussions from **[A1Lab Developer Community](https://community.a1lab.tech)** — part of the **[A1Lab Ecosystem](https://a1lab.tech)**.
 
-[![A1Lab Community](https://img.shields.io/badge/A1Lab_Community-community.a1lab.tech-04AA6D?style=for-the-badge)](https://community.a1lab.tech)
-[![Main Platform](https://img.shields.io/badge/Tutorials_%26_Tools-a1lab.tech-111827?style=for-the-badge)](https://a1lab.tech)
-[![Indexed Guides](https://img.shields.io/badge/Indexed_Guides-2-0A66C2?style=for-the-badge)](https://community.a1lab.tech)
-[![Auto Sync](https://img.shields.io/badge/Auto_Sync-Every_24h-6366F1?style=for-the-badge)](https://raw.githubusercontent.com/mahmad786-cloud/a1lab-developer-knowledge-base/main/feed.xml)
+[![A1Lab Community](https://img.shields.io/badge/A1Lab_Community-community.a1lab.tech-04AA6D?style=for-the-badge)](https://community.a1lab.tech) [![Main Platform](https://img.shields.io/badge/Tutorials_%26_Tools-a1lab.tech-111827?style=for-the-badge)](https://a1lab.tech) [![Indexed Guides](https://img.shields.io/badge/Indexed_Guides-2-0A66C2?style=for-the-badge)](https://community.a1lab.tech) [![Auto Sync](https://img.shields.io/badge/Auto_Sync-Every_24h-6366F1?style=for-the-badge)](https://raw.githubusercontent.com/mahmad786-cloud/a1lab-developer-knowledge-base/main/feed.xml)
 
-**Last Synced:** `2026-12-17 07:56 UTC` &nbsp;•&nbsp; **Categories:** `2` &nbsp;•&nbsp; **RSS Feed:** [feed.xml](feed.xml) &nbsp;•&nbsp; **LLM Index:** [llms.txt](llms.txt)
-
-</div>
+**Last Synced:** `2026-12-17 08:22 UTC` • **Categories:** `2` • **RSS Feed:** [feed.xml](feed.xml) • **LLM Index:** [llms.txt](llms.txt)
 
 ---
 
@@ -59,6 +52,4 @@ Automatically synchronized index of practical programming solutions, tutorials, 
 - **Structured Dataset:** [`data/a1lab_developer_qa.csv`](data/a1lab_developer_qa.csv) · [`data/a1lab_developer_qa.jsonl`](data/a1lab_developer_qa.jsonl)
 - **RSS Feed:** [`feed.xml`](feed.xml) · **AI / RAG Index:** [`llms.txt`](llms.txt)
 
-<div align="center">
-<sub>Automatically maintained every 24 hours by <b>A1Lab Sync Bot</b> • Visit <a href="https://community.a1lab.tech">community.a1lab.tech</a></sub>
-</div>
+*Automatically maintained every 24 hours by **A1Lab Sync Bot** • Visit [community.a1lab.tech](https://community.a1lab.tech)*
