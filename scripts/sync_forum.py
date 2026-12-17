@@ -10,7 +10,7 @@ from datetime import datetime, timezone
 from email.utils import format_datetime
 from pathlib import Path
 
-SITE_URL = "https://forum.a1lab.tech"
+SITE_URL = "https://community.a1lab.tech"
 MAIN_SITE_URL = "https://a1lab.tech"
 API_BASE = f"{SITE_URL}/api/v3/post/list"
 INDEXNOW_ENDPOINT = "https://api.indexnow.org/indexnow"
@@ -51,7 +51,7 @@ def fetch_all_posts() -> list[dict]:
         req = urllib.request.Request(
             url,
             headers={
-                "User-Agent": "A1Lab-KnowledgeBase-Sync/4.0 (+https://forum.a1lab.tech)",
+                "User-Agent": "A1Lab-KnowledgeBase-Sync/5.0 (+https://community.a1lab.tech)",
                 "Accept": "application/json",
             },
         )
@@ -134,7 +134,7 @@ def export_structured_dataset(recent_posts: list[dict]) -> None:
                 "published_date": p["published"],
                 "canonical_url": p["url"],
                 "comments_count": p["comments"],
-                "source": "A1Lab Developer Forum ([https://forum.a1lab.tech](https://forum.a1lab.tech))",
+                "source": "A1Lab Developer Community ([https://community.a1lab.tech](https://community.a1lab.tech))",
             }
             writer.writerow(row)
             jf.write(json.dumps(row, ensure_ascii=False) + "\n")
@@ -154,7 +154,7 @@ def generate_rss_feed(recent_posts: list[dict]) -> None:
         desc_html = (
             f"<p>{teaser_esc}</p>"
             f"<p><strong>Category:</strong> {cat_esc}</p>"
-            f"<p><a href=\"{url_esc}\">Read Full Runnable Code &amp; Solution on A1Lab Forum &rarr;</a></p>"
+            f"<p><a href=\"{url_esc}\">Read Full Runnable Code &amp; Solution on A1Lab Community &rarr;</a></p>"
         )
         try:
             dt = datetime.fromisoformat(p["published_iso"].replace("Z", "+00:00"))
@@ -180,7 +180,7 @@ def generate_rss_feed(recent_posts: list[dict]) -> None:
         "    <title>A1Lab Engineering Digest — Developer Q&amp;A</title>\n"
         f"    <link>{SITE_URL}</link>\n"
         f"    <atom:link href=\"{GITHUB_RAW_FEED_URL}\" rel=\"self\" type=\"application/rss+xml\" />\n"
-        "    <description>Curated programming solutions, debugging guides, and system design discussions from A1Lab Developer Forum.</description>\n"
+        "    <description>Curated programming solutions, debugging guides, and system design discussions from A1Lab Developer Community.</description>\n"
         "    <language>en-us</language>\n"
         f"    <lastBuildDate>{now_rfc}</lastBuildDate>\n"
         + "\n".join(items_xml)
@@ -221,7 +221,7 @@ def telegraph_post(endpoint: str, params: dict) -> dict:
         data=encoded,
         headers={
             "Content-Type": "application/x-www-form-urlencoded; charset=utf-8",
-            "User-Agent": "A1Lab-KnowledgeBase-Sync/4.0",
+            "User-Agent": "A1Lab-KnowledgeBase-Sync/5.0",
         },
         method="POST",
     )
@@ -237,7 +237,7 @@ def get_or_create_telegraph_token(state: dict) -> str:
         "createAccount",
         {
             "short_name": "A1Lab",
-            "author_name": "A1Lab Developer Forum",
+            "author_name": "A1Lab Developer Community",
             "author_url": SITE_URL,
         },
     )
@@ -259,8 +259,8 @@ def publish_to_telegraph(token: str, issue_num: int, batch: list[dict], total_po
             "tag": "p",
             "children": [
                 "Curated roundup of the latest programming solutions, debugging workflows, and code examples from ",
-                {"tag": "a", "attrs": {"href": SITE_URL}, "children": ["A1Lab Developer Forum"]},
-                f" (now indexing {total_posts}+ technical guides).",
+                {"tag": "a", "attrs": {"href": SITE_URL}, "children": ["A1Lab Developer Community"]},
+                f" (now indexing {total_posts} technical guides).",
             ],
         },
         {"tag": "hr"},
@@ -291,7 +291,7 @@ def publish_to_telegraph(token: str, issue_num: int, batch: list[dict], total_po
                         {
                             "tag": "a",
                             "attrs": {"href": p["url"]},
-                            "children": ["Read Full Code & Solution on A1Lab Forum →"],
+                            "children": ["Read Full Code & Solution on A1Lab Community →"],
                         }
                     ],
                 }
@@ -304,7 +304,7 @@ def publish_to_telegraph(token: str, issue_num: int, batch: list[dict], total_po
             "tag": "p",
             "children": [
                 "Browse all ",
-                {"tag": "a", "attrs": {"href": SITE_URL}, "children": [f"{total_posts}+ Technical Q&As"]},
+                {"tag": "a", "attrs": {"href": SITE_URL}, "children": [f"{total_posts} Technical Q&As"]},
                 " or explore developer tools on ",
                 {"tag": "a", "attrs": {"href": MAIN_SITE_URL}, "children": ["A1Lab"]},
                 ".",
@@ -317,7 +317,7 @@ def publish_to_telegraph(token: str, issue_num: int, batch: list[dict], total_po
         {
             "access_token": token,
             "title": title,
-            "author_name": "A1Lab Developer Forum",
+            "author_name": "A1Lab Developer Community",
             "author_url": SITE_URL,
             "content": json.dumps(nodes, ensure_ascii=False),
             "return_content": "false",
@@ -336,7 +336,7 @@ def submit_to_indexnow(urls: list[str]) -> None:
         return
     try:
         payload = json.dumps({
-            "host": "forum.a1lab.tech",
+            "host": "community.a1lab.tech",
             "key": INDEXNOW_KEY,
             "keyLocation": f"{SITE_URL}/{INDEXNOW_KEY}.txt",
             "urlList": urls[:100],
@@ -375,7 +375,7 @@ def sync_to_huggingface(recent_posts: list[dict], now_utc: str) -> None:
                     "category": p["community"],
                     "published_date": p["published"],
                     "canonical_url": p["url"],
-                    "source": "A1Lab Developer Forum (forum.a1lab.tech)",
+                    "source": "A1Lab Developer Community (community.a1lab.tech)",
                 }
                 f.write(json.dumps(record, ensure_ascii=False) + "\n")
 
@@ -396,9 +396,9 @@ def sync_to_huggingface(recent_posts: list[dict], now_utc: str) -> None:
             "",
             "# A1Lab Developer Q&A & Engineering Knowledge Dataset",
             "",
-            f"Continuously updated index of **{len(recent_posts)}** curated programming questions, debugging guides, and system design discussions from **[A1Lab Developer Forum]({SITE_URL})** (part of **[A1Lab]({MAIN_SITE_URL})**).",
+            f"Continuously updated index of **{len(recent_posts)}** curated programming questions, debugging guides, and system design discussions from **[A1Lab Developer Community]({SITE_URL})** (part of **[A1Lab]({MAIN_SITE_URL})**).",
             "",
-            f"- **Canonical Forum:** {SITE_URL}",
+            f"- **Canonical Community:** {SITE_URL}",
             f"- **Last Synced:** `{now_utc}`",
             f"- **Total Indexed Threads:** `{len(recent_posts)}`",
             "",
@@ -488,7 +488,7 @@ def main() -> None:
             cat_lines = [
                 f"# 📂 {cname} — A1Lab Developer Knowledge Base (Part {shard_idx + 1}/{total_shards})",
                 "",
-                f"> Live Forum Category: **[{cname} on A1Lab Forum]({c_url})** | Guides in this part: **{len(chunk)}** / **{len(c_entries)}** | Last Synced: `{now_utc}`",
+                f"> Live Community Category: **[{cname} on A1Lab Community]({c_url})** | Guides in this part: **{len(chunk)}** / **{len(c_entries)}** | Last Synced: `{now_utc}`",
                 "",
             ]
             if total_shards > 1:
@@ -511,13 +511,13 @@ def main() -> None:
     lines = [
         "# 🚀 A1Lab Developer Knowledge Base — Live Q&A & Engineering Index",
         "",
-        f"An automatically synchronized technical index of actionable programming solutions, code examples, and developer discussions published on **[A1Lab Developer Forum]({SITE_URL})** (part of the **[A1Lab Ecosystem]({MAIN_SITE_URL})**).",
+        f"An automatically synchronized technical index of actionable programming solutions, code examples, and developer discussions published on **[A1Lab Developer Community]({SITE_URL})** (part of the **[A1Lab Ecosystem]({MAIN_SITE_URL})**).",
         "",
-        f"[![Explore Forum](https://img.shields.io/badge/A1Lab_Forum-forum.a1lab.tech-04AA6D?style=flat-square)]({SITE_URL}) "
+        f"[![Explore Community](https://img.shields.io/badge/A1Lab_Community-community.a1lab.tech-04AA6D?style=flat-square)]({SITE_URL}) "
         f"[![Courses & Tools](https://img.shields.io/badge/Main_Platform-a1lab.tech-111827?style=flat-square)]({MAIN_SITE_URL}) "
         f"[![Indexed Guides](https://img.shields.io/badge/Indexed_Guides-{total_posts}-0A66C2?style=flat-square)]({SITE_URL})",
         "",
-        f"> **Auto-Synced Every 6 Hours** | Last Updated: `{now_utc}` | Full runnable code & discussions: [{SITE_URL}]({SITE_URL})",
+        f"> **Auto-Synced Every 24 Hours** | Last Updated: `{now_utc}` | Full runnable code & discussions: [{SITE_URL}]({SITE_URL})",
         "",
         "---",
         "",
@@ -531,7 +531,7 @@ def main() -> None:
         shard_links = " · ".join(
             f"[Part {i + 1}](docs/{fname})" for i, fname in enumerate(category_shard_map[cname])
         )
-        lines.append(f"- **{cname} ({len(c_entries)} Guides):** {shard_links} — [Live Forum]({c_url})")
+        lines.append(f"- **{cname} ({len(c_entries)} Guides):** {shard_links} — [Live Community]({c_url})")
 
     lines.extend([
         "",
@@ -552,7 +552,7 @@ def main() -> None:
         first_shard = category_shard_map[cname][0]
         lines.append(f"## 📂 {cname}")
         lines.append("")
-        lines.append(f"View all **{len(c_entries)} guides** in **[docs/{first_shard}](docs/{first_shard})** or live on **[{cname} Forum]({c_url})**:")
+        lines.append(f"View all **{len(c_entries)} guides** in **[docs/{first_shard}](docs/{first_shard})** or live on **[{cname} Community]({c_url})**:")
         lines.append("")
         for p in c_entries[:20]:
             lines.append(f"- **[{p['title']}]({p['url']})** *({p['published']})*")
@@ -563,7 +563,7 @@ def main() -> None:
     Path("README.md").write_text("\n".join(lines).strip() + "\n", encoding="utf-8")
 
     llms_lines = [
-        "# A1Lab Developer Forum — Curated Technical Knowledge Index",
+        "# A1Lab Developer Community — Curated Technical Knowledge Index",
         f"> Canonical Source: {SITE_URL}",
         f"> Ecosystem Platform: {MAIN_SITE_URL}",
         "",
