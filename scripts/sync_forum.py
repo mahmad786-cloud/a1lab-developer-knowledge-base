@@ -12,7 +12,8 @@ from pathlib import Path
 
 SITE_URL = "https://community.a1lab.tech"
 MAIN_SITE_URL = "https://a1lab.tech"
-API_BASE = f"{SITE_URL}/api/v3/post/list"
+API_LATEST = f"{SITE_URL}/latest.json"
+API_CATEGORIES = f"{SITE_URL}/categories.json"
 INDEXNOW_ENDPOINT = "https://api.indexnow.org/indexnow"
 INDEXNOW_KEY = "a3071ef3c90e4c4f8dc77102aba3d500"
 LINKS_PER_SHARD = 500
@@ -25,83 +26,74 @@ HF_DATASET_REPO = os.environ.get("HF_DATASET_REPO", "").strip()
 
 STATE_FILE = Path("data/syndication_state.json")
 
-STOP_WORDS = {
-    "a", "an", "the", "is", "are", "was", "were", "do", "does", "did",
-    "how", "to", "in", "of", "for", "on", "with", "at", "by", "from",
-    "and", "or", "can", "you", "your", "i", "we", "it", "this", "that",
-    "what", "when", "where", "why", "which", "who", "as", "into", "about"
+HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "Accept": "application/json, text/plain, */*",
+    "Accept-Language": "en-US,en;q=0.9",
+    "Referer": f"{SITE_URL}/",
 }
 
 
-def make_canonical_slug(title: str) -> str:
-    words = re.findall(r"[a-z0-9]+", title.lower())
-    filtered = [w for w in words if w not in STOP_WORDS]
-    chosen = filtered if len(filtered) >= 2 else words
-    slug = "-".join(chosen)[:80].strip("-")
-    return slug or "post"
+def fetch_json(url: str) -> dict:
+    req = urllib.request.Request(url, headers=HEADERS)
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        return json.loads(resp.read().decode("utf-8"))
 
 
-def fetch_all_posts() -> list[dict]:
-    all_posts = []
+def fetch_categories_map() -> dict[int, tuple[str, str]]:
+    """Returns {category_id: (category_name, category_slug)} from Discourse."""
+    cat_map: dict[int, tuple[str, str]] = {}
+    try:
+        data = fetch_json(API_CATEGORIES)
+        for cat in data.get("category_list", {}).get("categories", []):
+            cid = cat.get("id")
+            if cid is not None:
+                cat_map[cid] = (
+                    (cat.get("name") or "General").strip(),
+                    (cat.get("slug") or "general").strip(),
+                )
+    except Exception as e:
+        print(f"Category fetch skipped: {e}")
+    return cat_map
+
+
+def fetch_all_topics() -> list[dict]:
+    """Fetches all public topics from Discourse /latest.json pagination."""
+    all_topics = []
     seen_ids = set()
-    page = 1
+    page = 0
 
     while True:
-        url = f"{API_BASE}?sort=New&limit=50&page={page}"
-        req = urllib.request.Request(
-            url,
-            headers={
-                "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-                "Accept": "application/json, text/plain, */*",
-                "Accept-Language": "en-US,en;q=0.9",
-                "Referer": f"{SITE_URL}/",
-            },
-        )
-        with urllib.request.urlopen(req, timeout=30) as resp:
-            payload = json.loads(resp.read().decode("utf-8"))
+        url = f"{API_LATEST}?page={page}"
+        try:
+            payload = fetch_json(url)
+        except Exception as e:
+            print(f"Error fetching page {page}: {e}")
+            break
 
-        batch = payload.get("posts", [])
+        topic_list = payload.get("topic_list", {})
+        batch = topic_list.get("topics", [])
         if not batch:
             break
 
         new_in_batch = 0
-        for item in batch:
-            post = item.get("post", {})
-            pid = post.get("id")
-            if not pid or pid in seen_ids:
+        for topic in batch:
+            tid = topic.get("id")
+            if not tid or tid in seen_ids:
                 continue
-            if post.get("removed") or post.get("deleted"):
-                continue
-            seen_ids.add(pid)
-            all_posts.append(item)
+            if topic.get("unlisted") or topic.get("pinned_globally"):
+                # Pinned global topics (like Discourse welcome post) skip karna ho to uncomment karein:
+                # continue
+                pass
+            seen_ids.add(tid)
+            all_topics.append(topic)
             new_in_batch += 1
 
-        if new_in_batch == 0 or len(batch) < 50:
+        if new_in_batch == 0 or not topic_list.get("more_topics_url"):
             break
         page += 1
 
-    return all_posts
-
-
-def extract_clean_teaser(body: str, max_len: int = 210) -> str:
-    for raw_line in body.splitlines():
-        line = raw_line.strip()
-        if not line or line.startswith(("#", "```", "---", "|", ">", "!", "- ", "* ")):
-            continue
-        clean = re.sub(r"`([^`]+)`", r"\1", line)
-        clean = re.sub(r"\*\*([^*]+)\*\*", r"\1", clean)
-        clean = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", clean)
-        clean = re.sub(r"\s+", " ", clean).strip()
-        if len(clean) < 35:
-            continue
-        if len(clean) <= max_len:
-            return clean
-        cut = clean[:max_len]
-        last_period = cut.rfind(". ")
-        if last_period > 80:
-            return cut[: last_period + 1]
-        return cut.rsplit(" ", 1)[0].rstrip(" ,;:") + "..."
-    return ""
+    return all_topics
 
 
 def export_structured_dataset(recent_posts: list[dict]) -> None:
@@ -136,7 +128,7 @@ def export_structured_dataset(recent_posts: list[dict]) -> None:
                 "published_date": p["published"],
                 "canonical_url": p["url"],
                 "comments_count": p["comments"],
-                "source": "A1Lab Developer Community ([https://community.a1lab.tech](https://community.a1lab.tech))",
+                "source": "A1Lab Developer Community (https://community.a1lab.tech)",
             }
             writer.writerow(row)
             jf.write(json.dumps(row, ensure_ascii=False) + "\n")
@@ -177,7 +169,7 @@ def generate_rss_feed(recent_posts: list[dict]) -> None:
 
     rss_content = (
         "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n"
-        "<rss version=\"2.0\" xmlns:atom=\"[http://www.w3.org/2005/Atom](http://www.w3.org/2005/Atom)\">\n"
+        "<rss version=\"2.0\" xmlns:atom=\"http://www.w3.org/2005/Atom\">\n"
         "  <channel>\n"
         "    <title>A1Lab Engineering Digest — Developer Q&amp;A</title>\n"
         f"    <link>{SITE_URL}</link>\n"
@@ -428,30 +420,27 @@ def sync_to_huggingface(recent_posts: list[dict], now_utc: str) -> None:
 
 
 def main() -> None:
-    items = fetch_all_posts()
+    cat_map = fetch_categories_map()
+    topics = fetch_all_topics()
     by_community: dict[str, list[dict]] = {}
     recent_posts: list[dict] = []
 
-    for item in items:
-        post = item.get("post", {})
-        comm = item.get("community", {})
-        counts = item.get("counts", {})
+    for topic in topics:
+        tid = topic["id"]
+        title = (topic.get("title") or topic.get("fancy_title") or "").strip()
+        slug = (topic.get("slug") or "topic").strip()
+        cid = topic.get("category_id")
+        cname, cslug = cat_map.get(cid, ("General", "general"))
 
-        pid = post["id"]
-        title = (post.get("name") or "").strip()
-        body = (post.get("body") or "").strip()
-        cname = (comm.get("title") or comm.get("name") or "General").strip()
-        cslug = (comm.get("name") or "general").strip()
-
-        slug = make_canonical_slug(title)
-        canonical_url = f"{SITE_URL}/post/{pid}/{slug}"
-        teaser = extract_clean_teaser(body)
-        published_iso = post.get("published") or ""
+        canonical_url = f"{SITE_URL}/t/{slug}/{tid}"
+        published_iso = topic.get("created_at") or ""
         published = published_iso[:10]
-        comments_count = counts.get("comments", 0)
+        comments_count = max(0, int(topic.get("posts_count", 1)) - 1)
+        teaser = (topic.get("excerpt") or "").strip()
+        teaser = re.sub(r"<[^>]+>", "", teaser).strip()
 
         entry = {
-            "id": pid,
+            "id": tid,
             "title": title,
             "url": canonical_url,
             "teaser": teaser,
@@ -579,12 +568,12 @@ def main() -> None:
     Path("llms.txt").write_text("\n".join(llms_lines).strip() + "\n", encoding="utf-8")
     export_structured_dataset(recent_posts)
     generate_rss_feed(recent_posts)
-    print(f"Successfully synced {total_posts} posts across {len(by_community)} communities (feed.xml updated).")
+    print(f"Successfully synced {total_posts} topics across {len(by_community)} categories (feed.xml updated).")
 
     submit_to_indexnow([p["url"] for p in recent_posts])
     sync_to_huggingface(recent_posts, now_utc)
 
-    # Telegra.ph Auto-Digest Publishing (100% Free, Zero Manual Key Required)
+    # Telegra.ph Auto-Digest Publishing
     try:
         state = load_state()
         tg_ids = set(state.get("telegraph_digested_ids", []))
