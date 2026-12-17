@@ -227,7 +227,7 @@ def telegraph_post(endpoint: str, params: dict) -> dict:
         data=encoded,
         headers={
             "Content-Type": "application/x-www-form-urlencoded; charset=utf-8",
-            "User-Agent": "A1Lab-KnowledgeBase-Sync/6.0",
+            "User-Agent": "A1Lab-KnowledgeBase-Sync/7.0",
         },
         method="POST",
     )
@@ -436,22 +436,18 @@ def build_readme(by_community: dict, recent_posts: list[dict], category_shard_ma
     total_cats = len(by_community)
 
     lines = [
-        '<div align="center">',
-        "",
         "# 🚀 A1Lab Developer Knowledge Base",
         "",
         "### Live Q&A, Code Solutions & Engineering Index",
         "",
         f"Automatically synchronized index of practical programming solutions, tutorials, and technical discussions from **[A1Lab Developer Community]({SITE_URL})** — part of the **[A1Lab Ecosystem]({MAIN_SITE_URL})**.",
         "",
-        f"[![A1Lab Community](https://img.shields.io/badge/A1Lab_Community-community.a1lab.tech-04AA6D?style=for-the-badge)]({SITE_URL})",
-        f"[![Main Platform](https://img.shields.io/badge/Tutorials_%26_Tools-a1lab.tech-111827?style=for-the-badge)]({MAIN_SITE_URL})",
-        f"[![Indexed Guides](https://img.shields.io/badge/Indexed_Guides-{total_posts}-0A66C2?style=for-the-badge)]({SITE_URL})",
+        f"[![A1Lab Community](https://img.shields.io/badge/A1Lab_Community-community.a1lab.tech-04AA6D?style=for-the-badge)]({SITE_URL}) "
+        f"[![Main Platform](https://img.shields.io/badge/Tutorials_%26_Tools-a1lab.tech-111827?style=for-the-badge)]({MAIN_SITE_URL}) "
+        f"[![Indexed Guides](https://img.shields.io/badge/Indexed_Guides-{total_posts}-0A66C2?style=for-the-badge)]({SITE_URL}) "
         f"[![Auto Sync](https://img.shields.io/badge/Auto_Sync-Every_24h-6366F1?style=for-the-badge)]({GITHUB_RAW_FEED_URL})",
         "",
-        f"**Last Synced:** `{now_utc}` &nbsp;•&nbsp; **Categories:** `{total_cats}` &nbsp;•&nbsp; **RSS Feed:** [feed.xml](feed.xml) &nbsp;•&nbsp; **LLM Index:** [llms.txt](llms.txt)",
-        "",
-        "</div>",
+        f"**Last Synced:** `{now_utc}` • **Categories:** `{total_cats}` • **RSS Feed:** [feed.xml](feed.xml) • **LLM Index:** [llms.txt](llms.txt)",
         "",
         "---",
         "",
@@ -515,9 +511,7 @@ def build_readme(by_community: dict, recent_posts: list[dict], category_shard_ma
         "- **Structured Dataset:** [`data/a1lab_developer_qa.csv`](data/a1lab_developer_qa.csv) · [`data/a1lab_developer_qa.jsonl`](data/a1lab_developer_qa.jsonl)",
         "- **RSS Feed:** [`feed.xml`](feed.xml) · **AI / RAG Index:** [`llms.txt`](llms.txt)",
         "",
-        '<div align="center">',
-        f"<sub>Automatically maintained every 24 hours by <b>A1Lab Sync Bot</b> • Visit <a href=\"{SITE_URL}\">community.a1lab.tech</a></sub>",
-        "</div>",
+        f"*Automatically maintained every 24 hours by **A1Lab Sync Bot** • Visit [community.a1lab.tech]({SITE_URL})*",
         "",
     ])
 
