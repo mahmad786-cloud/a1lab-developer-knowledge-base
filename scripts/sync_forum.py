@@ -40,8 +40,23 @@ def fetch_json(url: str) -> dict:
         return json.loads(resp.read().decode("utf-8"))
 
 
+def clean_text(raw: str, max_len: int = 180) -> str:
+    """Strips HTML tags, decodes entities like &hellip;, and flattens whitespace."""
+    if not raw:
+        return ""
+    text = re.sub(r"<[^>]+>", " ", raw)
+    text = html.unescape(text)
+    text = re.sub(r"\s+", " ", text).strip()
+    if len(text) <= max_len:
+        return text
+    return text[:max_len].rsplit(" ", 1)[0].rstrip(" ,;:") + "..."
+
+
+def plural_guide(n: int) -> str:
+    return f"{n} guide" if n == 1 else f"{n} guides"
+
+
 def fetch_categories_map() -> dict[int, tuple[str, str]]:
-    """Returns {category_id: (category_name, category_slug)} from Discourse."""
     cat_map: dict[int, tuple[str, str]] = {}
     try:
         data = fetch_json(API_CATEGORIES)
@@ -58,7 +73,6 @@ def fetch_categories_map() -> dict[int, tuple[str, str]]:
 
 
 def fetch_all_topics() -> list[dict]:
-    """Fetches all public topics from Discourse /latest.json pagination."""
     all_topics = []
     seen_ids = set()
     page = 0
@@ -81,10 +95,8 @@ def fetch_all_topics() -> list[dict]:
             tid = topic.get("id")
             if not tid or tid in seen_ids:
                 continue
-            if topic.get("unlisted") or topic.get("pinned_globally"):
-                # Pinned global topics (like Discourse welcome post) skip karna ho to uncomment karein:
-                # continue
-                pass
+            if topic.get("unlisted"):
+                continue
             seen_ids.add(tid)
             all_topics.append(topic)
             new_in_batch += 1
@@ -215,7 +227,7 @@ def telegraph_post(endpoint: str, params: dict) -> dict:
         data=encoded,
         headers={
             "Content-Type": "application/x-www-form-urlencoded; charset=utf-8",
-            "User-Agent": "A1Lab-KnowledgeBase-Sync/5.0",
+            "User-Agent": "A1Lab-KnowledgeBase-Sync/6.0",
         },
         method="POST",
     )
@@ -419,6 +431,99 @@ def sync_to_huggingface(recent_posts: list[dict], now_utc: str) -> None:
         print(f"Hugging Face sync error: {e}")
 
 
+def build_readme(by_community: dict, recent_posts: list[dict], category_shard_map: dict, now_utc: str) -> str:
+    total_posts = len(recent_posts)
+    total_cats = len(by_community)
+
+    lines = [
+        '<div align="center">',
+        "",
+        "# 🚀 A1Lab Developer Knowledge Base",
+        "",
+        "### Live Q&A, Code Solutions & Engineering Index",
+        "",
+        f"Automatically synchronized index of practical programming solutions, tutorials, and technical discussions from **[A1Lab Developer Community]({SITE_URL})** — part of the **[A1Lab Ecosystem]({MAIN_SITE_URL})**.",
+        "",
+        f"[![A1Lab Community](https://img.shields.io/badge/A1Lab_Community-community.a1lab.tech-04AA6D?style=for-the-badge)]({SITE_URL})",
+        f"[![Main Platform](https://img.shields.io/badge/Tutorials_%26_Tools-a1lab.tech-111827?style=for-the-badge)]({MAIN_SITE_URL})",
+        f"[![Indexed Guides](https://img.shields.io/badge/Indexed_Guides-{total_posts}-0A66C2?style=for-the-badge)]({SITE_URL})",
+        f"[![Auto Sync](https://img.shields.io/badge/Auto_Sync-Every_24h-6366F1?style=for-the-badge)]({GITHUB_RAW_FEED_URL})",
+        "",
+        f"**Last Synced:** `{now_utc}` &nbsp;•&nbsp; **Categories:** `{total_cats}` &nbsp;•&nbsp; **RSS Feed:** [feed.xml](feed.xml) &nbsp;•&nbsp; **LLM Index:** [llms.txt](llms.txt)",
+        "",
+        "</div>",
+        "",
+        "---",
+        "",
+        "## 📊 Knowledge Base Archives",
+        "",
+        "| Category | Guides | Markdown Archive | Live Community |",
+        "| :--- | :---: | :---: | :--- |",
+    ]
+
+    for cname in sorted(by_community.keys()):
+        c_entries = by_community[cname]
+        c_url = c_entries[0]["community_url"]
+        shard_links = " · ".join(
+            f"[Part {i + 1}](docs/{fname})" for i, fname in enumerate(category_shard_map[cname])
+        )
+        lines.append(f"| **{cname}** | `{len(c_entries)}` | {shard_links} | [Browse →]({c_url}) |")
+
+    lines.extend([
+        "",
+        "---",
+        "",
+        "## 🆕 Latest Published Technical Guides",
+        "",
+        "| Published | Topic | Category |",
+        "| :---: | :--- | :---: |",
+    ])
+
+    for p in recent_posts[:25]:
+        safe_title = p["title"].replace("|", "\\|")
+        lines.append(f"| `{p['published']}` | **[{safe_title}]({p['url']})** | *{p['community']}* |")
+
+    lines.extend([
+        "",
+        "---",
+        "",
+        "## 📂 Browse by Category",
+        "",
+    ])
+
+    for cname in sorted(by_community.keys()):
+        c_entries = by_community[cname]
+        c_url = c_entries[0]["community_url"]
+        first_shard = category_shard_map[cname][0]
+        lines.append(f"### {cname} (`{plural_guide(len(c_entries))}`)")
+        lines.append("")
+        lines.append(f"> View archive in **[docs/{first_shard}](docs/{first_shard})** or join discussions on **[{cname}]({c_url})**.")
+        lines.append("")
+        for p in c_entries[:20]:
+            lines.append(f"- **[{p['title']}]({p['url']})** — `{p['published']}`")
+            if p["teaser"]:
+                lines.append(f"  > {p['teaser']}")
+        lines.append("")
+
+    lines.extend([
+        "---",
+        "",
+        "## 🌐 A1Lab Ecosystem & Syndication",
+        "",
+        f"- **Interactive Coding Tutorials:** [{MAIN_SITE_URL}]({MAIN_SITE_URL})",
+        f"- **Developer Q&A Community:** [{SITE_URL}]({SITE_URL})",
+        "- **Structured Dataset:** [`data/a1lab_developer_qa.csv`](data/a1lab_developer_qa.csv) · [`data/a1lab_developer_qa.jsonl`](data/a1lab_developer_qa.jsonl)",
+        "- **RSS Feed:** [`feed.xml`](feed.xml) · **AI / RAG Index:** [`llms.txt`](llms.txt)",
+        "",
+        '<div align="center">',
+        f"<sub>Automatically maintained every 24 hours by <b>A1Lab Sync Bot</b> • Visit <a href=\"{SITE_URL}\">community.a1lab.tech</a></sub>",
+        "</div>",
+        "",
+    ])
+
+    return "\n".join(lines).strip() + "\n"
+
+
 def main() -> None:
     cat_map = fetch_categories_map()
     topics = fetch_all_topics()
@@ -427,7 +532,7 @@ def main() -> None:
 
     for topic in topics:
         tid = topic["id"]
-        title = (topic.get("title") or topic.get("fancy_title") or "").strip()
+        title = clean_text(topic.get("title") or topic.get("fancy_title") or "", max_len=200)
         slug = (topic.get("slug") or "topic").strip()
         cid = topic.get("category_id")
         cname, cslug = cat_map.get(cid, ("General", "general"))
@@ -436,8 +541,7 @@ def main() -> None:
         published_iso = topic.get("created_at") or ""
         published = published_iso[:10]
         comments_count = max(0, int(topic.get("posts_count", 1)) - 1)
-        teaser = (topic.get("excerpt") or "").strip()
-        teaser = re.sub(r"<[^>]+>", "", teaser).strip()
+        teaser = clean_text(topic.get("excerpt") or "", max_len=180)
 
         entry = {
             "id": tid,
@@ -453,6 +557,11 @@ def main() -> None:
         }
         by_community.setdefault(cname, []).append(entry)
         recent_posts.append(entry)
+
+    # Sort newest first
+    recent_posts.sort(key=lambda x: x["published_iso"], reverse=True)
+    for cname in by_community:
+        by_community[cname].sort(key=lambda x: x["published_iso"], reverse=True)
 
     total_posts = len(recent_posts)
     now_utc = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
@@ -479,7 +588,7 @@ def main() -> None:
             cat_lines = [
                 f"# 📂 {cname} — A1Lab Developer Knowledge Base (Part {shard_idx + 1}/{total_shards})",
                 "",
-                f"> Live Community Category: **[{cname} on A1Lab Community]({c_url})** | Guides in this part: **{len(chunk)}** / **{len(c_entries)}** | Last Synced: `{now_utc}`",
+                f"> Live Category: **[{cname} on A1Lab Community]({c_url})** | Showing **{plural_guide(len(chunk))}** / **{len(c_entries)}** | Last Synced: `{now_utc}`",
                 "",
             ]
             if total_shards > 1:
@@ -492,66 +601,17 @@ def main() -> None:
 
             cat_lines.extend(["---", ""])
             for p in chunk:
-                cat_lines.append(f"- **[{p['title']}]({p['url']})** *({p['published']})*")
+                cat_lines.append(f"- **[{p['title']}]({p['url']})** — `{p['published']}`")
                 if p["teaser"]:
                     cat_lines.append(f"  > {p['teaser']}")
             (docs_dir / filename).write_text("\n".join(cat_lines).strip() + "\n", encoding="utf-8")
 
         category_shard_map[cname] = shard_files
 
-    lines = [
-        "# 🚀 A1Lab Developer Knowledge Base — Live Q&A & Engineering Index",
-        "",
-        f"An automatically synchronized technical index of actionable programming solutions, code examples, and developer discussions published on **[A1Lab Developer Community]({SITE_URL})** (part of the **[A1Lab Ecosystem]({MAIN_SITE_URL})**).",
-        "",
-        f"[![Explore Community](https://img.shields.io/badge/A1Lab_Community-community.a1lab.tech-04AA6D?style=flat-square)]({SITE_URL}) "
-        f"[![Courses & Tools](https://img.shields.io/badge/Main_Platform-a1lab.tech-111827?style=flat-square)]({MAIN_SITE_URL}) "
-        f"[![Indexed Guides](https://img.shields.io/badge/Indexed_Guides-{total_posts}-0A66C2?style=flat-square)]({SITE_URL})",
-        "",
-        f"> **Auto-Synced Every 24 Hours** | Last Updated: `{now_utc}` | Full runnable code & discussions: [{SITE_URL}]({SITE_URL})",
-        "",
-        "---",
-        "",
-        "## 📌 Complete Knowledge Base Archives",
-        "",
-    ]
-
-    for cname in sorted(by_community.keys()):
-        c_entries = by_community[cname]
-        c_url = c_entries[0]["community_url"]
-        shard_links = " · ".join(
-            f"[Part {i + 1}](docs/{fname})" for i, fname in enumerate(category_shard_map[cname])
-        )
-        lines.append(f"- **{cname} ({len(c_entries)} Guides):** {shard_links} — [Live Community]({c_url})")
-
-    lines.extend([
-        "",
-        "---",
-        "",
-        "## 🆕 Latest 25 Published Technical Guides",
-        "",
-    ])
-
-    for p in recent_posts[:25]:
-        lines.append(f"- **[{p['title']}]({p['url']})** — *{p['community']}* (`{p['published']}`)")
-
-    lines.extend(["", "---", ""])
-
-    for cname in sorted(by_community.keys()):
-        c_entries = by_community[cname]
-        c_url = c_entries[0]["community_url"]
-        first_shard = category_shard_map[cname][0]
-        lines.append(f"## 📂 {cname}")
-        lines.append("")
-        lines.append(f"View all **{len(c_entries)} guides** in **[docs/{first_shard}](docs/{first_shard})** or live on **[{cname} Community]({c_url})**:")
-        lines.append("")
-        for p in c_entries[:20]:
-            lines.append(f"- **[{p['title']}]({p['url']})** *({p['published']})*")
-            if p["teaser"]:
-                lines.append(f"  > {p['teaser']}")
-        lines.append("")
-
-    Path("README.md").write_text("\n".join(lines).strip() + "\n", encoding="utf-8")
+    Path("README.md").write_text(
+        build_readme(by_community, recent_posts, category_shard_map, now_utc),
+        encoding="utf-8",
+    )
 
     llms_lines = [
         "# A1Lab Developer Community — Curated Technical Knowledge Index",
