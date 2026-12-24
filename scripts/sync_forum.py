@@ -20,8 +20,14 @@ LINKS_PER_SHARD = 500
 DIGEST_BATCH_SIZE = 10
 GITHUB_RAW_FEED_URL = "https://raw.githubusercontent.com/mahmad786-cloud/a1lab-developer-knowledge-base/main/feed.xml"
 TELEGRAPH_API_BASE = "https://api.telegra.ph"
+
 ZENODO_DOI = "10.5281/zenodo.25614170"
 ZENODO_URL = f"https://doi.org/{ZENODO_DOI}"
+FIGSHARE_KB_DOI = "10.6084/m9.figshare.35492131"
+FIGSHARE_KB_URL = f"https://doi.org/{FIGSHARE_KB_DOI}"
+FIGSHARE_LR_DOI = "10.6084/m9.figshare.35492134"
+FIGSHARE_LR_URL = f"https://doi.org/{FIGSHARE_LR_DOI}"
+SOURCEFORGE_URL = "https://sourceforge.net/projects/a1lab-developer-knowledge-base/"
 
 # A1Lab main tutorials source (GitHub raw course indexes — Legal excluded)
 TUTORIALS_REPO_RAW = "https://raw.githubusercontent.com/mahmad786-cloud/a1lab-learning-resources/main"
@@ -580,6 +586,9 @@ def build_readme(by_community: dict, recent_posts: list[dict], category_shard_ma
         f"- **Interactive Coding Tutorials ({tutorial_count} lessons):** [{MAIN_SITE_URL}]({MAIN_SITE_URL})",
         f"- **Developer Q&A Community ({total_posts} threads):** [{SITE_URL}]({SITE_URL})",
         f"- **Zenodo Archive (Permanent DOI):** [{ZENODO_URL}]({ZENODO_URL})",
+        f"- **Figshare Archive — Knowledge Base (DOI):** [{FIGSHARE_KB_URL}]({FIGSHARE_KB_URL})",
+        f"- **Figshare Archive — Learning Resources (DOI):** [{FIGSHARE_LR_URL}]({FIGSHARE_LR_URL})",
+        f"- **SourceForge Mirror:** [{SOURCEFORGE_URL}]({SOURCEFORGE_URL})",
         "- **Unified Dataset:** [`data/a1lab_developer_qa.csv`](data/a1lab_developer_qa.csv) · [`data/a1lab_developer_qa.jsonl`](data/a1lab_developer_qa.jsonl)",
         "- **RSS Feed:** [`feed.xml`](feed.xml) · **AI / RAG Index:** [`llms.txt`](llms.txt)",
         "",
