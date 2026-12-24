@@ -6,7 +6,7 @@ Automatically synchronized index combining **[A1Lab Developer Community](https:/
 
 [![A1Lab Community](https://img.shields.io/badge/A1Lab_Community-community.a1lab.tech-04AA6D?style=for-the-badge)](https://community.a1lab.tech) [![Main Platform](https://img.shields.io/badge/Tutorials_%26_Tools-a1lab.tech-111827?style=for-the-badge)](https://a1lab.tech) [![Unified Dataset](https://img.shields.io/badge/Unified_Records-1604-0A66C2?style=for-the-badge)](https://a1lab.tech) [![Auto Sync](https://img.shields.io/badge/Auto_Sync-Every_24h-6366F1?style=for-the-badge)](https://raw.githubusercontent.com/mahmad786-cloud/a1lab-developer-knowledge-base/main/feed.xml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25614170.svg)](https://doi.org/10.5281/zenodo.25614170)
 
-**Last Synced:** `2026-12-24 21:14 UTC` • **Categories:** `8` • **RSS Feed:** [feed.xml](feed.xml) • **LLM Index:** [llms.txt](llms.txt)
+**Last Synced:** `2026-12-24 22:29 UTC` • **Categories:** `8` • **RSS Feed:** [feed.xml](feed.xml) • **LLM Index:** [llms.txt](llms.txt)
 
 ---
 
@@ -39,6 +39,9 @@ Automatically synchronized index combining **[A1Lab Developer Community](https:/
 - **Interactive Coding Tutorials (1602 lessons):** [https://a1lab.tech](https://a1lab.tech)
 - **Developer Q&A Community (2 threads):** [https://community.a1lab.tech](https://community.a1lab.tech)
 - **Zenodo Archive (Permanent DOI):** [https://doi.org/10.5281/zenodo.25614170](https://doi.org/10.5281/zenodo.25614170)
+- **Figshare Archive — Knowledge Base (DOI):** [https://doi.org/10.6084/m9.figshare.35492131](https://doi.org/10.6084/m9.figshare.35492131)
+- **Figshare Archive — Learning Resources (DOI):** [https://doi.org/10.6084/m9.figshare.35492134](https://doi.org/10.6084/m9.figshare.35492134)
+- **SourceForge Mirror:** [https://sourceforge.net/projects/a1lab-developer-knowledge-base/](https://sourceforge.net/projects/a1lab-developer-knowledge-base/)
 - **Unified Dataset:** [`data/a1lab_developer_qa.csv`](data/a1lab_developer_qa.csv) · [`data/a1lab_developer_qa.jsonl`](data/a1lab_developer_qa.jsonl)
 - **RSS Feed:** [`feed.xml`](feed.xml) · **AI / RAG Index:** [`llms.txt`](llms.txt)
 
