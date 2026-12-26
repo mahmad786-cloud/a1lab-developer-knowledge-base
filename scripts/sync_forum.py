@@ -4,12 +4,10 @@ import json
 import math
 import os
 import re
-import time
 import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 from email.utils import format_datetime
-from html.parser import HTMLParser
 from pathlib import Path
 
 SITE_URL = "https://community.a1lab.tech"
@@ -40,13 +38,8 @@ TUTORIAL_COURSES = [
     ("cpp-course-index.md", "C++", "cpp"),
     ("html-course-index.md", "HTML", "html"),
     ("sql-course-index.md", "SQL", "sql"),
-    ("css-course-index.md", "CSS", "css"),
-    ("react-course-index.md", "React", "react"),
-    ("nextjs-course-index.md", "Next.js", "nextjs"),
-    ("java-course-index.md", "Java", "java"),
 ]
 TUTORIAL_ID_START = 10001
-PAGE_CACHE_FILE = Path("data/page_meta.json")
 
 HF_TOKEN = os.environ.get("HF_TOKEN", "").strip()
 HF_DATASET_REPO = os.environ.get("HF_DATASET_REPO", "").strip()
@@ -101,100 +94,41 @@ def normalize_url(url: str) -> str:
     ))
 
 
-class PageMeta(HTMLParser):
-    """Reads <title>, meta description and canonical link from a lesson page."""
-
-    def __init__(self) -> None:
-        super().__init__()
-        self.title = ""
-        self.description = ""
-        self.canonical = ""
-        self._in_title = False
-
-    def handle_starttag(self, tag, attrs):
-        a = dict(attrs)
-        if tag == "title" and not self.title:
-            self._in_title = True
-        elif tag == "meta" and (a.get("name") or "").lower() == "description":
-            self.description = a.get("content") or ""
-        elif tag == "link" and (a.get("rel") or "").lower() == "canonical":
-            self.canonical = a.get("href") or ""
-
-    def handle_endtag(self, tag):
-        if tag == "title":
-            self._in_title = False
-
-    def handle_data(self, data):
-        if self._in_title:
-            self.title += data
-
-
-def fetch_page_meta(url: str) -> dict:
-    parser = PageMeta()
-    parser.feed(fetch_text(url))
-    canonical = parser.canonical
-    if not canonical.lower().startswith(f"{MAIN_SITE_URL}/"):
-        canonical = url
-    return {
-        "title": clean_text(parser.title.split("|")[0], max_len=180),
-        "teaser": clean_text(parser.description, max_len=180),
-        "url": normalize_url(canonical),
-    }
-
-
 def fetch_a1lab_tutorials() -> list[dict]:
-    """Reads lesson links from the course indexes, then real titles from each page."""
-    cache: dict = {}
-    if PAGE_CACHE_FILE.exists():
-        cache = json.loads(PAGE_CACHE_FILE.read_text(encoding="utf-8"))
-
+    """Fetches coding tutorial links from a1lab-learning-resources course indexes."""
     tutorials: list[dict] = []
     seen_urls: set[str] = set()
-    now = datetime.now(timezone.utc)
-    next_id = max((v["id"] for v in cache.values()), default=TUTORIAL_ID_START - 1) + 1
-    link_pattern = re.compile(r"\]\((https?://a1lab\.tech/[^)\s]+)\)", re.IGNORECASE)
+    today_date = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    today_iso = datetime.now(timezone.utc).isoformat()
+    next_id = TUTORIAL_ID_START
+
+    link_pattern = re.compile(r"\[([^\]]+)\]\((https?://a1lab\.tech/[^)\s]+)\)", re.IGNORECASE)
 
     for filename, cname, cslug in TUTORIAL_COURSES:
+        raw_url = f"{TUTORIALS_REPO_RAW}/courses/{filename}"
         try:
-            content = fetch_text(f"{TUTORIALS_REPO_RAW}/courses/{filename}")
+            content = fetch_text(raw_url)
         except Exception as e:
             print(f"Tutorial fetch skipped for {filename}: {e}")
             continue
 
-        for raw_link in link_pattern.findall(content):
-            link = normalize_url(raw_link)
-            path = urllib.parse.urlsplit(link).path
-            # Lesson pages only: /course/lesson
-            if not path.startswith(f"/{cslug}/"):
+        for raw_title, raw_link in link_pattern.findall(content):
+            norm_url = normalize_url(raw_link)
+            if "/legal/" in norm_url or norm_url in seen_urls:
                 continue
 
-            entry = cache.get(link)
-            if entry is None:
-                try:
-                    meta = fetch_page_meta(link)
-                    time.sleep(0.3)
-                except Exception as e:
-                    print(f"Page skipped: {link}: {e}")
-                    continue
-                if not meta["title"]:
-                    print(f"No title, skipped: {link}")
-                    continue
-                entry = {**meta, "id": next_id, "first_seen": now.isoformat()}
-                cache[link] = entry
-                next_id += 1
-
-            if entry["url"] in seen_urls:
+            title = clean_text(raw_title.replace("→", "").replace("Start", "").strip(), max_len=180)
+            if not title or title.lower() in {"open tutorial", "home", "problems"}:
                 continue
-            seen_urls.add(entry["url"])
 
-            title = entry["title"]
+            seen_urls.add(norm_url)
             tutorials.append({
-                "id": entry["id"],
-                "title": title if cname.lower() in title.lower() else f"{cname}: {title}",
-                "url": entry["url"],
-                "teaser": entry["teaser"],
-                "published": entry["first_seen"][:10],
-                "published_iso": entry["first_seen"],
+                "id": next_id,
+                "title": f"{cname}: {title}" if not title.lower().startswith(cname.lower()) else title,
+                "url": norm_url,
+                "teaser": f"Structured {cname} tutorial covering {title} with clear explanations and practical examples on A1Lab.",
+                "published": today_date,
+                "published_iso": today_iso,
                 "community": cname,
                 "community_slug": cslug,
                 "community_url": f"{MAIN_SITE_URL}/{cslug}",
@@ -202,10 +136,9 @@ def fetch_a1lab_tutorials() -> list[dict]:
                 "source_label": "A1Lab Tutorials (https://a1lab.tech)",
                 "is_community": False,
             })
+            next_id += 1
 
-    PAGE_CACHE_FILE.parent.mkdir(parents=True, exist_ok=True)
-    PAGE_CACHE_FILE.write_text(json.dumps(cache, indent=1, ensure_ascii=False), encoding="utf-8")
-    print(f"Fetched {len(tutorials)} tutorials.")
+    print(f"Fetched {len(tutorials)} tutorials from a1lab-learning-resources.")
     return tutorials
 
 
@@ -542,30 +475,42 @@ def sync_to_huggingface(all_records: list[dict], community_count: int, tutorial_
             "---",
             "license: cc-by-4.0",
             "task_categories:",
+            "- question-answering",
             "- text-retrieval",
             "language:",
             "- en",
             "tags:",
             "- programming",
             "- software-engineering",
+            "- developer-qa",
             "- coding-tutorials",
             "- a1lab",
             "---",
             "",
-            "# A1Lab: Learn to Code Step by Step",
+            "# A1Lab Developer Q&A & Coding Tutorials Dataset",
             "",
-            f"Titles, short summaries and links for **{tutorial_count}** beginner-friendly lessons on **[a1lab.tech]({MAIN_SITE_URL})**.",
+            f"Continuously updated unified index of **{len(all_records)}** records (**{community_count}** Q&A threads from **[A1Lab Developer Community]({SITE_URL})** + **{tutorial_count}** coding tutorials from **[A1Lab]({MAIN_SITE_URL})**).",
             "",
-            f"**[Start learning]({MAIN_SITE_URL})** · [Practice problems]({MAIN_SITE_URL}/problems) · [Community]({SITE_URL})",
+            f"- **Main Coding Tutorials Platform:** {MAIN_SITE_URL}",
+            f"- **Canonical Community:** {SITE_URL}",
+            f"- **Last Synced:** `{now_utc}`",
+            f"- **Total Indexed Records:** `{len(all_records)}`",
             "",
-            "## Courses",
+            "## Latest Indexed Community Guides",
             "",
         ]
+        for p in [r for r in all_records if r.get("is_community")][:25]:
+            readme_lines.append(f"- **[{p['title']}]({p['url']})** *({p['community']}, {p['published']})*")
+            if p["teaser"]:
+                readme_lines.append(f"  - {p['teaser']}")
+
+        readme_lines.extend([
+            "",
+            "## Coding Tutorials Tracks on A1Lab",
+            "",
+        ])
         for _, cname, cslug in TUTORIAL_COURSES:
-            lessons = [r for r in all_records if r["community"] == cname and not r["is_community"]]
-            if lessons:
-                readme_lines.append(f"- **[{cname}]({starter_url(cslug, lessons)})**: {len(lessons)} lessons")
-        readme_lines.extend(["", f"Last updated: {now_utc}"])
+            readme_lines.append(f"- **[{cname} Tutorials on A1Lab]({MAIN_SITE_URL}/{cslug})**")
 
         readme_path = hf_dir / "README.md"
         readme_path.write_text("\n".join(readme_lines).strip() + "\n", encoding="utf-8")
@@ -582,66 +527,73 @@ def sync_to_huggingface(all_records: list[dict], community_count: int, tutorial_
         print(f"Hugging Face sync error: {e}")
 
 
-def starter_url(cslug: str, lessons: list[dict]) -> str:
-    """Returns the course's introduction lesson, or the course page if none is listed."""
-    urls = {p["url"] for p in lessons}
-    for name in ("introduction", f"introduction-to-{cslug}", f"{cslug}-introduction"):
-        url = f"{MAIN_SITE_URL}/{cslug}/{name}"
-        if url in urls:
-            return url
-    return f"{MAIN_SITE_URL}/{cslug}"
-
-
 def build_readme(by_community: dict, recent_posts: list[dict], category_shard_map: dict, tutorial_count: int, now_utc: str) -> str:
+    total_posts = len(recent_posts)
+    total_cats = len(by_community)
+    total_unified = total_posts + tutorial_count
+
     lines = [
-        "# A1Lab: Learn to Code Step by Step",
+        "# 🚀 A1Lab Developer Knowledge Base",
         "",
-        "Beginner-friendly programming tutorials with code examples. "
-        "Pick a course, open the first lesson and start typing.",
+        "### Unified Q&A, Tutorials, Code Solutions & Engineering Index",
         "",
-        f"**[Start learning on a1lab.tech]({MAIN_SITE_URL})** · "
-        f"[Practice problems]({MAIN_SITE_URL}/problems) · "
-        f"[Ask the community]({SITE_URL})",
+        f"Automatically synchronized index combining **[A1Lab Developer Community]({SITE_URL})** Q&As and **[A1Lab]({MAIN_SITE_URL})** coding tutorials (**{total_unified}** total records).",
         "",
-        "## Choose your course",
+        f"[![A1Lab Community](https://img.shields.io/badge/A1Lab_Community-community.a1lab.tech-04AA6D?style=for-the-badge)]({SITE_URL}) "
+        f"[![Main Platform](https://img.shields.io/badge/Tutorials_%26_Tools-a1lab.tech-111827?style=for-the-badge)]({MAIN_SITE_URL}) "
+        f"[![Unified Dataset](https://img.shields.io/badge/Unified_Records-{total_unified}-0A66C2?style=for-the-badge)]({MAIN_SITE_URL}) "
+        f"[![Auto Sync](https://img.shields.io/badge/Auto_Sync-Every_24h-6366F1?style=for-the-badge)]({GITHUB_RAW_FEED_URL}) "
+        f"[![DOI](https://zenodo.org/badge/DOI/{ZENODO_DOI}.svg)]({ZENODO_URL})",
         "",
-        "| Course | Lessons | Start here | Full lesson list |",
-        "| :--- | ---: | :--- | :--- |",
+        f"**Last Synced:** `{now_utc}` • **Categories:** `{total_cats}` • **RSS Feed:** [feed.xml](feed.xml) • **LLM Index:** [llms.txt](llms.txt)",
+        "",
+        "---",
+        "",
+        "## 📊 Knowledge Base Archives",
+        "",
+        "| Category | Guides | Markdown Archive | Live Source |",
+        "| :--- | :---: | :---: | :--- |",
     ]
 
-    for _, cname, cslug in TUTORIAL_COURSES:
-        lessons = [p for p in by_community.get(cname, []) if not p["is_community"]]
-        if not lessons:
-            continue
-        parts = " · ".join(
+    for cname in sorted(by_community.keys()):
+        c_entries = by_community[cname]
+        c_url = c_entries[0]["community_url"]
+        shard_links = " · ".join(
             f"[Part {i + 1}](docs/{fname})" for i, fname in enumerate(category_shard_map[cname])
         )
-        lines.append(f"| **{cname}** | {len(lessons)} | [Begin {cname}]({starter_url(cslug, lessons)}) | {parts} |")
+        lines.append(f"| **{cname}** | `{len(c_entries)}` | {shard_links} | [Browse →]({c_url}) |")
 
     lines.extend([
         "",
-        "## Not sure where to begin?",
+        "---",
         "",
-        "- **I want to build web pages:** HTML, then CSS, then JavaScript",
-        "- **I am new to programming:** Python",
-        "- **I want to work with data:** SQL",
+        "## 🆕 Latest Published Technical Guides (Community)",
         "",
+        "| Published | Topic | Category |",
+        "| :---: | :--- | :---: |",
     ])
 
-    if recent_posts:
-        lines.extend(["## From the community", ""])
-        for p in recent_posts[:10]:
-            lines.append(f"- [{p['title']}]({p['url']})")
-        lines.append("")
+    for p in recent_posts[:25]:
+        safe_title = p["title"].replace("|", "\\|")
+        lines.append(f"| `{p['published']}` | **[{safe_title}]({p['url']})** | *{p['community']}* |")
 
     lines.extend([
-        "## About this repository",
         "",
-        f"An automatically updated index of {tutorial_count} A1Lab lessons. "
-        "Also available as [CSV](data/a1lab_developer_qa.csv), "
-        "[JSONL](data/a1lab_developer_qa.jsonl), [RSS](feed.xml) and [llms.txt](llms.txt).",
+        "---",
         "",
-        f"Archive: [Zenodo DOI]({ZENODO_URL}) · Last updated: {now_utc}",
+        "## 🌐 A1Lab Ecosystem & Syndication",
+        "",
+        f"- **Interactive Coding Tutorials ({tutorial_count} lessons):** [{MAIN_SITE_URL}]({MAIN_SITE_URL})",
+        f"- **Developer Q&A Community ({total_posts} threads):** [{SITE_URL}]({SITE_URL})",
+        f"- **Zenodo Archive (Permanent DOI):** [{ZENODO_URL}]({ZENODO_URL})",
+        f"- **Figshare Archive — Knowledge Base (DOI):** [{FIGSHARE_KB_URL}]({FIGSHARE_KB_URL})",
+        f"- **Figshare Archive — Learning Resources (DOI):** [{FIGSHARE_LR_URL}]({FIGSHARE_LR_URL})",
+        f"- **SourceForge Mirror:** [{SOURCEFORGE_URL}]({SOURCEFORGE_URL})",
+        "- **Unified Dataset:** [`data/a1lab_developer_qa.csv`](data/a1lab_developer_qa.csv) · [`data/a1lab_developer_qa.jsonl`](data/a1lab_developer_qa.jsonl)",
+        "- **RSS Feed:** [`feed.xml`](feed.xml) · **AI / RAG Index:** [`llms.txt`](llms.txt)",
+        "",
+        f"*Automatically maintained every 24 hours by **A1Lab Sync Bot** • Visit [a1lab.tech]({MAIN_SITE_URL})*",
+        "",
     ])
 
     return "\n".join(lines).strip() + "\n"
