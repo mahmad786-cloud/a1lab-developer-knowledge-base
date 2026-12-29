@@ -4,6 +4,8 @@
 
 ## Canonical Q&A & Tutorial Links
 
+- [Trey Nyoni FC 27 Card: Stats & How to Get](https://community.a1lab.tech/t/trey-nyoni-fc-27-card-stats-how-to-get/23)
+- [Hello from a new member](https://community.a1lab.tech/t/hello-from-a-new-member/22)
 - [10 SQL Queries Every Developer Must Know for Technical Interviews (With Real Examples)](https://community.a1lab.tech/t/10-sql-queries-every-developer-must-know-for-technical-interviews-with-real-examples/20)
 - [Welcome to A1Lab Community! :wave:](https://community.a1lab.tech/t/welcome-to-a1lab-community/5): We are so glad you joined us. A1Lab Community A1Lab Developer Community — practical Python, SQL, database optimization, and coding problem discussions with step-by-step solutions....
 - [Python: A1Lab Python Track](https://a1lab.tech/python/csv-introduction): Structured Python tutorial covering A1Lab Python Track with clear explanations and practical examples on A1Lab.
